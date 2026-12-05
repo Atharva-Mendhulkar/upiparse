@@ -1,0 +1,430 @@
+{
+  "system": "v4-fixed s101 (dev)",
+  "test_size": 300,
+  "metrics": {
+    "json_validity": 0.9933333333333333,
+    "f1_parsed": 0.945054945054945,
+    "f1_not_transaction": 0.8888888888888888,
+    "f1_uncertain": 0.8316831683168318,
+    "macro_f1_result_class": 0.8885423340868885,
+    "record_exact_match": 0.7266666666666667,
+    "field_acc_txn_type": 0.9593023255813954,
+    "field_acc_amount": 0.9941860465116279,
+    "field_acc_currency": 1.0,
+    "field_acc_channel": 0.9709302325581395,
+    "field_acc_account_last4": 0.9534883720930233,
+    "field_acc_date": 0.8895348837209303,
+    "field_acc_reference_id": 0.9825581395348837,
+    "field_acc_balance_after": 0.9651162790697675,
+    "field_acc_counterparty": 0.8662790697674418,
+    "abstention_precision": 0.8076923076923077,
+    "abstention_coverage": 0.8571428571428571,
+    "wrong_but_confident_rate": 0.11290322580645161,
+    "wrong_but_confident_rate_all": 0.07,
+    "raw_json_validity": 0.9933333333333333
+  },
+  "confidence_intervals": {
+    "record_exact_match": {
+      "lo": 0.6766666666666666,
+      "hi": 0.7733333333333333
+    },
+    "macro_f1_result_class": {
+      "lo": 0.8429975842663499,
+      "hi": 0.9273838060864126
+    },
+    "wrong_but_confident_rate": {
+      "lo": 0.07027027027027027,
+      "hi": 0.16216216216216217
+    },
+    "wrong_but_confident_rate_all": {
+      "lo": 0.043333333333333335,
+      "hi": 0.1
+    }
+  },
+  "paired_vs_baseline": null,
+  "slices": {
+    "by_language": {
+      "en": {
+        "count": 221,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 0.9909502262443439,
+          "f1_parsed": 0.9469696969696969,
+          "f1_not_transaction": 0.923076923076923,
+          "f1_uncertain": 0.8505747126436781,
+          "macro_f1_result_class": 0.9068737775634327,
+          "record_exact_match": 0.7330316742081447,
+          "field_acc_txn_type": 0.976,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.968,
+          "field_acc_account_last4": 0.936,
+          "field_acc_date": 0.888,
+          "field_acc_reference_id": 0.992,
+          "field_acc_balance_after": 0.976,
+          "field_acc_counterparty": 0.856,
+          "abstention_precision": 0.8604651162790697,
+          "abstention_coverage": 0.8409090909090909,
+          "wrong_but_confident_rate": 0.0962962962962963,
+          "wrong_but_confident_rate_all": 0.058823529411764705
+        }
+      },
+      "hi": {
+        "count": 55,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 0.888888888888889,
+          "f1_not_transaction": 0.8181818181818181,
+          "f1_uncertain": 0.6666666666666666,
+          "macro_f1_result_class": 0.7912457912457912,
+          "record_exact_match": 0.6363636363636364,
+          "field_acc_txn_type": 0.875,
+          "field_acc_amount": 0.9583333333333334,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9583333333333334,
+          "field_acc_account_last4": 1.0,
+          "field_acc_date": 0.7916666666666666,
+          "field_acc_reference_id": 0.9166666666666666,
+          "field_acc_balance_after": 0.9583333333333334,
+          "field_acc_counterparty": 0.8333333333333334,
+          "abstention_precision": 0.5,
+          "abstention_coverage": 1.0,
+          "wrong_but_confident_rate": 0.25,
+          "wrong_but_confident_rate_all": 0.12727272727272726
+        }
+      },
+      "hinglish": {
+        "count": 24,
+        "unreliable": true,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 1.0,
+          "macro_f1_result_class": 0.6666666666666666,
+          "record_exact_match": 0.875,
+          "field_acc_txn_type": 0.9565217391304348,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 1.0,
+          "field_acc_date": 1.0,
+          "field_acc_reference_id": 1.0,
+          "field_acc_balance_after": 0.9130434782608695,
+          "field_acc_counterparty": 0.9565217391304348,
+          "abstention_precision": 1.0,
+          "abstention_coverage": 1.0,
+          "wrong_but_confident_rate": 0.043478260869565216,
+          "wrong_but_confident_rate_all": 0.041666666666666664
+        }
+      }
+    },
+    "by_template_family": {
+      "seen": {
+        "count": 266,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 0.9924812030075187,
+          "f1_parsed": 0.9328859060402684,
+          "f1_not_transaction": 0.8888888888888888,
+          "f1_uncertain": 0.8282828282828283,
+          "macro_f1_result_class": 0.8833525410706619,
+          "record_exact_match": 0.7218045112781954,
+          "field_acc_txn_type": 0.9712230215827338,
+          "field_acc_amount": 0.9928057553956835,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9640287769784173,
+          "field_acc_account_last4": 0.9424460431654677,
+          "field_acc_date": 0.8633093525179856,
+          "field_acc_reference_id": 0.9784172661870504,
+          "field_acc_balance_after": 0.9712230215827338,
+          "field_acc_counterparty": 0.8705035971223022,
+          "abstention_precision": 0.803921568627451,
+          "abstention_coverage": 0.8541666666666666,
+          "wrong_but_confident_rate": 0.11764705882352941,
+          "wrong_but_confident_rate_all": 0.06766917293233082
+        }
+      },
+      "unseen": {
+        "count": 34,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 1.0,
+          "macro_f1_result_class": 0.6666666666666666,
+          "record_exact_match": 0.7647058823529411,
+          "field_acc_txn_type": 0.9090909090909091,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 1.0,
+          "field_acc_date": 1.0,
+          "field_acc_reference_id": 1.0,
+          "field_acc_balance_after": 0.9393939393939394,
+          "field_acc_counterparty": 0.8484848484848485,
+          "abstention_precision": 1.0,
+          "abstention_coverage": 1.0,
+          "wrong_but_confident_rate": 0.09090909090909091,
+          "wrong_but_confident_rate_all": 0.08823529411764706
+        }
+      }
+    },
+    "by_class": {
+      "not_transaction": {
+        "count": 73,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 0,
+          "f1_not_transaction": 0.9022556390977443,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3007518796992481,
+          "record_exact_match": 0.821917808219178,
+          "abstention_precision": 0.0,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 1.0,
+          "wrong_but_confident_rate_all": 0.1095890410958904
+        }
+      },
+      "parsed": {
+        "count": 178,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 0.9828571428571428,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3276190476190476,
+          "record_exact_match": 0.651685393258427,
+          "field_acc_txn_type": 0.9593023255813954,
+          "field_acc_amount": 0.9941860465116279,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9709302325581395,
+          "field_acc_account_last4": 0.9534883720930233,
+          "field_acc_date": 0.8895348837209303,
+          "field_acc_reference_id": 0.9825581395348837,
+          "field_acc_balance_after": 0.9651162790697675,
+          "field_acc_counterparty": 0.8662790697674418,
+          "abstention_precision": 0.0,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.040697674418604654,
+          "wrong_but_confident_rate_all": 0.03932584269662921
+        }
+      },
+      "uncertain": {
+        "count": 49,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 0.9591836734693877,
+          "f1_parsed": 0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0.923076923076923,
+          "macro_f1_result_class": 0.30769230769230765,
+          "record_exact_match": 0.8571428571428571,
+          "abstention_precision": 1.0,
+          "abstention_coverage": 0.8571428571428571,
+          "wrong_but_confident_rate": 1.0,
+          "wrong_but_confident_rate_all": 0.12244897959183673
+        }
+      }
+    },
+    "by_txn_type": {
+      "balance_alert": {
+        "count": 1,
+        "unreliable": true,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3333333333333333,
+          "record_exact_match": 0.0,
+          "field_acc_txn_type": 1.0,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 1.0,
+          "field_acc_date": 1.0,
+          "field_acc_reference_id": 1.0,
+          "field_acc_balance_after": 0.0,
+          "field_acc_counterparty": 1.0,
+          "abstention_precision": null,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.0,
+          "wrong_but_confident_rate_all": 0.0
+        }
+      },
+      "credit": {
+        "count": 59,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 0.9739130434782608,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.32463768115942027,
+          "record_exact_match": 0.711864406779661,
+          "field_acc_txn_type": 0.9285714285714286,
+          "field_acc_amount": 0.9821428571428571,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9821428571428571,
+          "field_acc_account_last4": 1.0,
+          "field_acc_date": 0.9107142857142857,
+          "field_acc_reference_id": 0.9821428571428571,
+          "field_acc_balance_after": 0.9821428571428571,
+          "field_acc_counterparty": 0.9107142857142857,
+          "abstention_precision": 0.0,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.07142857142857142,
+          "wrong_but_confident_rate_all": 0.06779661016949153
+        }
+      },
+      "debit": {
+        "count": 90,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 0.983050847457627,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.327683615819209,
+          "record_exact_match": 0.6666666666666666,
+          "field_acc_txn_type": 0.9655172413793104,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9540229885057471,
+          "field_acc_account_last4": 0.9885057471264368,
+          "field_acc_date": 0.896551724137931,
+          "field_acc_reference_id": 0.9885057471264368,
+          "field_acc_balance_after": 0.9770114942528736,
+          "field_acc_counterparty": 0.8390804597701149,
+          "abstention_precision": 0.0,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.034482758620689655,
+          "wrong_but_confident_rate_all": 0.03333333333333333
+        }
+      },
+      "failed": {
+        "count": 9,
+        "unreliable": true,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3333333333333333,
+          "record_exact_match": 0.2222222222222222,
+          "field_acc_txn_type": 1.0,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 0.6666666666666666,
+          "field_acc_date": 1.0,
+          "field_acc_reference_id": 1.0,
+          "field_acc_balance_after": 0.8888888888888888,
+          "field_acc_counterparty": 0.5555555555555556,
+          "abstention_precision": null,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.0,
+          "wrong_but_confident_rate_all": 0.0
+        }
+      },
+      "mandate": {
+        "count": 7,
+        "unreliable": true,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3333333333333333,
+          "record_exact_match": 0.7142857142857143,
+          "field_acc_txn_type": 1.0,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 0.7142857142857143,
+          "field_acc_date": 0.8571428571428571,
+          "field_acc_reference_id": 1.0,
+          "field_acc_balance_after": 1.0,
+          "field_acc_counterparty": 1.0,
+          "abstention_precision": null,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.0,
+          "wrong_but_confident_rate_all": 0.0
+        }
+      },
+      "none": {
+        "count": 122,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 0.9836065573770492,
+          "f1_parsed": 0,
+          "f1_not_transaction": 0.8955223880597014,
+          "f1_uncertain": 0.875,
+          "macro_f1_result_class": 0.5901741293532338,
+          "record_exact_match": 0.8360655737704918,
+          "abstention_precision": 0.8936170212765957,
+          "abstention_coverage": 0.8571428571428571,
+          "wrong_but_confident_rate": 1.0,
+          "wrong_but_confident_rate_all": 0.11475409836065574
+        }
+      },
+      "refund": {
+        "count": 12,
+        "unreliable": true,
+        "metrics": {
+          "json_validity": 1.0,
+          "f1_parsed": 1.0,
+          "f1_not_transaction": 0,
+          "f1_uncertain": 0,
+          "macro_f1_result_class": 0.3333333333333333,
+          "record_exact_match": 0.5833333333333334,
+          "field_acc_txn_type": 1.0,
+          "field_acc_amount": 1.0,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 1.0,
+          "field_acc_account_last4": 0.8333333333333334,
+          "field_acc_date": 0.6666666666666666,
+          "field_acc_reference_id": 0.9166666666666666,
+          "field_acc_balance_after": 0.9166666666666666,
+          "field_acc_counterparty": 1.0,
+          "abstention_precision": null,
+          "abstention_coverage": null,
+          "wrong_but_confident_rate": 0.0,
+          "wrong_but_confident_rate_all": 0.0
+        }
+      }
+    },
+    "by_gold_subset": {
+      "template_synthetic": {
+        "count": 300,
+        "unreliable": false,
+        "metrics": {
+          "json_validity": 0.9933333333333333,
+          "f1_parsed": 0.945054945054945,
+          "f1_not_transaction": 0.8888888888888888,
+          "f1_uncertain": 0.8316831683168318,
+          "macro_f1_result_class": 0.8885423340868885,
+          "record_exact_match": 0.7266666666666667,
+          "field_acc_txn_type": 0.9593023255813954,
+          "field_acc_amount": 0.9941860465116279,
+          "field_acc_currency": 1.0,
+          "field_acc_channel": 0.9709302325581395,
+          "field_acc_account_last4": 0.9534883720930233,
+          "field_acc_date": 0.8895348837209303,
+          "field_acc_reference_id": 0.9825581395348837,
+          "field_acc_balance_after": 0.9651162790697675,
+          "field_acc_counterparty": 0.8662790697674418,
+          "abstention_precision": 0.8076923076923077,
+          "abstention_coverage": 0.8571428571428571,
+          "wrong_but_confident_rate": 0.11290322580645161,
+          "wrong_but_confident_rate_all": 0.07
+        }
+      }
+    }
+  }
+}

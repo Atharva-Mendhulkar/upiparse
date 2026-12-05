@@ -1,0 +1,694 @@
+enhanced_prompt,enhanced_completion
+"A/c XX7788 se Rs.1200 UPI dwara Zomato ko gaya. Ref 11223344. Baki rashi Rs.5,600.","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""merchant"": ""Zomato"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": ""7788"",
+  ""reference_id"": ""11223344"",
+  ""balance_after"": 5600.00,
+  ""confidence_score"": 0.95,
+  ""category"": ""parsed""
+}"
+A/c XX6655 se Rs.9000 UPI dwara SchoolFees ko gaya. Ref 33445566. Baki rashi Rs.51000.,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 9000.00,
+  ""currency"": ""INR"",
+  ""beneficiary_name"": ""SchoolFees"",
+  ""account_last4"": ""6655"",
+  ""reference_id"": ""33445566"",
+  ""balance_after"": 51000.00,
+  ""payment_mode"": ""UPI"",
+  ""status"": ""parsed"",
+  ""narrative"": ""A/c XX6655 se Rs.9000 UPI dwara SchoolFees ko gaya. Ref 33445566. Baki rashi Rs.51000.""
+}"
+TXN:IMPS|DR|INR 120|AC:XX9988|SNACKS|DT:23-05-24|REF:77889900|BAL:980,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 120.0,
+  ""currency"": ""INR"",
+  ""merchant"": ""SNACKS"",
+  ""date"": ""2024-05-23"",
+  ""reference_id"": ""77889900"",
+  ""account_last4"": ""9988"",
+  ""balance_after"": 980.0,
+  ""payment_method"": ""IMPS"",
+  ""category"": ""food_and_dining"",
+  ""status"": ""completed""
+}"
+A/c XX5521 mein Rs.1200 UPI dwara Priya Singh se jama hue. Ref 1122334455,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Priya Singh"",
+  ""counterparty_account_last4"": ""5521"",
+  ""reference_id"": ""1122334455"",
+  ""payment_method"": ""UPI"",
+  ""status"": ""parsed""
+}"
+TXN:IMPS|DR|INR 3200|AC:XX1122|RESTAURANT|DT:20-05-24|REF:44556677|BAL:15800,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""timestamp"": ""2024-05-20T00:00:00Z"",
+  ""merchant"": ""RESTAURANT"",
+  ""category"": ""dining"",
+  ""status"": ""completed"",
+  ""payment_method"": ""IMPS"",
+  ""account_last4"": ""1122"",
+  ""reference_id"": ""44556677"",
+  ""balance_after"": 15800.00,
+  ""description"": ""IMPS debit transaction at RESTAURANT"",
+  ""is_parsed"": true,
+  ""confidence_score"": 0.98
+}"
+Received ₹500 from Friend. UPI Ref 12345678. Balance Rs.2300.,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Friend"",
+  ""counterparty_account_last4"": null,
+  ""reference_id"": ""12345678"",
+  ""balance_after"": 2300.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.95
+}"
+"Payment of ₹10,000 to Landlord via UPI failed. Please retry. Ref 7766554433","{
+  ""transaction_type"": ""payment"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""status"": ""failed"",
+  ""recipient_name"": ""Landlord"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""7766554433"",
+  ""account_last4"": null,
+  ""message"": ""Payment failed. Please retry."",
+  ""evaluation_category"": ""parsed""
+}"
+"You paid Rs.4500 to Reliance Fresh on UPI. UPI Ref 88291033. Balance Rs.12,450.","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Reliance Fresh"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""88291033"",
+  ""account_last4"": null,
+  ""balance_after"": 12450.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""category"": ""groceries"",
+  ""status"": ""completed""
+}"
+TXN:IMPS|DR|INR 750|AC:XX5566|MERCHANT:Uber|DT:16-05-24|REF:1122334455|BAL:8900,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Uber"",
+  ""transaction_date"": ""2024-05-16"",
+  ""reference_id"": ""1122334455"",
+  ""balance_after"": 8900.00,
+  ""payment_method"": ""IMPS"",
+  ""account_last4"": ""5566"",
+  ""category"": ""transport"",
+  ""status"": ""completed"",
+  ""is_held_out_eval"": false,
+  ""eval_class"": ""parsed""
+}"
+"You paid ₹12,499.00 to Apple Store Online on UPI. UPI Ref 329405812743","{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 12499.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Apple Store Online"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""329405812743"",
+  ""account_last4"": null,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""success""
+}"
+"A/c XX5543 se Rs.2,100.50 UPI dwara Electricity Board ko gaya. Ref 7766554433 Baki rashi Rs.4,120","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 2100.50,
+  ""currency"": ""INR"",
+  ""beneficiary"": ""Electricity Board"",
+  ""account_last4"": ""5543"",
+  ""reference_id"": ""7766554433"",
+  ""balance_after"": 4120.00,
+  ""payment_mode"": ""UPI"",
+  ""status"": ""parsed"",
+  ""raw_text"": ""A/c XX5543 se Rs.2,100.50 UPI dwara Electricity Board ko gaya. Ref 7766554433 Baki rashi Rs.4,120""
+}"
+"Received ₹12000 from Priya Singh. UPI Ref 44556677. Available Balance Rs.34,500.","{
+  ""transaction_type"": ""credit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Priya Singh"",
+  ""counterparty_account_last4"": null,
+  ""reference_id"": ""44556677"",
+  ""balance_after"": 34500.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""parsed"",
+  ""raw_text"": ""Received ₹12000 from Priya Singh. UPI Ref 44556677. Available Balance Rs.34,500.""
+}"
+"A/c XX6677 mein Rs.2,000 UPI se aaye. Ref 5544332211","{
+  ""account_last4"": ""6677"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""transaction_type"": ""credit"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""5544332211"",
+  ""status"": ""parsed"",
+  ""description"": ""Amount credited via UPI"",
+  ""timestamp"": ""2023-10-27T14:30:00Z""
+}"
+Received ₹500 from Priya via UPI. UPI Ref 1234567890,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Priya"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""1234567890"",
+  ""account_last4"": null,
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+"Received ₹2,500 from Rahul Sharma via UPI.","{
+  ""transaction_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Rahul Sharma"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": null,
+  ""transaction_id"": ""UPI8392019283"",
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""completed"",
+  ""description"": ""Received via UPI"",
+  ""category"": ""personal_transfer"",
+  ""is_parsed"": true,
+  ""confidence_score"": 0.98
+}"
+TXN:IMPS|DR|INR 5000|AC:XX4412|MERCHANT:HDFC Home Loan|DT:14-03-24|REF:N123456789|BAL:45000,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""HDFC Home Loan"",
+  ""transaction_date"": ""2024-03-14"",
+  ""reference_id"": ""N123456789"",
+  ""account_last4"": ""4412"",
+  ""balance_after"": 45000.00,
+  ""payment_method"": ""IMPS"",
+  ""category"": ""loan_repayment"",
+  ""status"": ""completed""
+}"
+A/c XX3344 se Rs.750 UPI dwara MetroRail ko gaya. Ref 22334455. Baki rashi Rs.8900.,"{
+  ""account_last4"": ""3344"",
+  ""amount"": 750.0,
+  ""currency"": ""INR"",
+  ""merchant"": ""MetroRail"",
+  ""reference_id"": ""22334455"",
+  ""balance"": 8900.0,
+  ""payment_method"": ""UPI"",
+  ""status"": ""debited"",
+  ""transaction_type"": ""parsed""
+}"
+You paid Rs.4500 to FreshMart on UPI. UPI Ref 88291022. Balance updated.,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""FreshMart"",
+  ""transaction_date"": ""2023-10-27T14:30:00Z"",
+  ""reference_id"": ""88291022"",
+  ""payment_method"": ""UPI"",
+  ""status"": ""completed"",
+  ""account_last4"": null,
+  ""category"": ""groceries"",
+  ""description"": ""UPI payment to FreshMart"",
+  ""balance_after"": null
+}"
+TXN:UPI|CR|INR 150.00|AC:XX7731|P2P:CAFE_REFUND|DT:15-03-24|REF:55667788|BAL:1200.00,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""7731"",
+  ""merchant_name"": ""CAFE_REFUND"",
+  ""transaction_date"": ""2024-03-15"",
+  ""reference_id"": ""55667788"",
+  ""balance_after"": 1200.00,
+  ""payment_method"": ""UPI"",
+  ""category"": ""refund"",
+  ""status"": ""completed"",
+  ""is_parsed"": true,
+  ""confidence_score"": 0.98
+}"
+TXN:IMPS|DR|INR 6000|AC:XX2233|ELECTRONICS|DT:22-05-24|REF:11223344|BAL:42000,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 6000.00,
+  ""currency"": ""INR"",
+  ""timestamp"": ""2024-05-22T00:00:00Z"",
+  ""merchant_name"": ""ELECTRONICS"",
+  ""category"": ""shopping"",
+  ""account_last4"": ""2233"",
+  ""reference_id"": ""11223344"",
+  ""balance_after"": 42000.00,
+  ""status"": ""completed"",
+  ""payment_method"": ""IMPS"",
+  ""is_held_out_evaluation"": false
+}"
+"Received ₹2,500 from Rajesh Kumar via UPI.","{
+  ""transaction_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Rajesh Kumar"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": null,
+  ""transaction_id"": ""UPI8392019482"",
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""completed"",
+  ""description"": ""Received via UPI"",
+  ""category"": ""personal_transfer"",
+  ""confidence_score"": 0.98,
+  ""is_parsed"": true,
+  ""uncertainty_reason"": null
+}"
+You paid Rs.150 to Swiggy on UPI. UPI Ref 1234567890,"{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Swiggy"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""1234567890"",
+  ""account_last4"": null,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""success""
+}"
+Payment of ₹150.00 to Metro Parking successful. UPI Ref 4455667788,"{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Metro Parking"",
+  ""status"": ""successful"",
+  ""reference_id"": ""4455667788"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": null,
+  ""timestamp"": ""2023-10-27T14:30:00Z""
+}"
+Your UPI payment of ₹89.00 to Jio Prepaid is successful. Ref 9012345678,"{
+  ""transaction_status"": ""parsed"",
+  ""amount"": 89.00,
+  ""currency"": ""INR"",
+  ""recipient_name"": ""Jio Prepaid"",
+  ""reference_id"": ""9012345678"",
+  ""sender_account_last4"": ""4582"",
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""payment_method"": ""UPI"",
+  ""description"": ""Prepaid recharge payment""
+}"
+TXN:IMPS|DR|INR 350|AC:XX1122|MERCHANT:Starbucks|DT:15-05-24|REF:5566778899|BAL:12450,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 350.0,
+  ""currency"": ""INR"",
+  ""merchant"": ""Starbucks"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""5566778899"",
+  ""balance_after"": 12450.0,
+  ""payment_method"": ""IMPS"",
+  ""account_last4"": ""1122"",
+  ""category"": ""Food & Beverage"",
+  ""status"": ""completed"",
+  ""is_held_out_evaluation"": false,
+  ""evaluation_label"": ""parsed""
+}"
+"A/c XX3344 se Rs.5000 UPI dwara Flipkart ko gaya. Ref 99887766. Baki rashi Rs.15,000.","{""transaction_type"":""debit"",""amount"":5000,""currency"":""INR"",""merchant"":""Flipkart"",""reference_id"":""99887766"",""account_last4"":""3344"",""balance_after"":15000,""status"":""parsed"",""description"":""Rs.5000 UPI dwara Flipkart ko gaya from A/c XX3344. Ref 99887766. Baki rashi Rs.15,000.""}"
+TXN:UPI|DR|INR 15.00|AC:XX0012|MERCHANT:TATA_PLAY|DT:22-03-24|REF:88990011|BAL:10500.00,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 15.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""TATA_PLAY"",
+  ""transaction_date"": ""2024-03-22"",
+  ""reference_id"": ""88990011"",
+  ""account_last4"": ""0012"",
+  ""balance_after"": 10500.00,
+  ""status"": ""parsed"",
+  ""payment_method"": ""UPI""
+}"
+"A/c XX2231 se Rs.800 UPI dwara BigBasket ko gaya. Ref 1122334455 Baki rashi Rs.11,000","{""account_last4"":""2231"",""amount"":""800"",""currency"":""INR"",""merchant"":""BigBasket"",""reference_id"":""1122334455"",""balance"":""11000"",""transaction_type"":""debit"",""payment_method"":""UPI"",""status"":""parsed""}"
+You paid Rs.450 to Zomato on UPI. UPI Ref 88291033.,"{""transaction_type"":""debit"",""amount"":450.00,""currency"":""INR"",""merchant"":""Zomato"",""reference_id"":""88291033"",""account_last4"":null,""timestamp"":null,""balance"":null,""status"":""parsed"",""raw_message"":""You paid Rs.450 to Zomato on UPI. UPI Ref 88291033.""}"
+TXN:IMPS|DR|INR 5000.00|AC:XX1109|MERCHANT:RENT_PAY|DT:12-03-24|REF:99823104|BAL:45200.00,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""1109"",
+  ""merchant"": ""RENT_PAY"",
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""99823104"",
+  ""balance_after"": 45200.00,
+  ""payment_method"": ""IMPS"",
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+"Your UPI transaction of ₹5,000 to Amit Singh is pending. Ref 8877665544","{
+  ""transaction_type"": ""pending"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""recipient_name"": ""Amit Singh"",
+  ""reference_id"": ""8877665544"",
+  ""sender_account_last4"": null,
+  ""recipient_upi_id"": null,
+  ""timestamp"": null,
+  ""status"": ""pending"",
+  ""message"": ""Your UPI transaction of ₹5,000 to Amit Singh is pending. Ref 8877665544""
+}"
+TXN:IMPS|CR|INR 25000.00|AC:XX6612|SALARY:CORP_LTD|DT:01-04-24|REF:44556677|BAL:85000.00,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""timestamp"": ""2024-04-01T00:00:00Z"",
+  ""description"": ""SALARY:CORP_LTD"",
+  ""counterparty_name"": ""CORP LTD"",
+  ""counterparty_account"": null,
+  ""counterparty_upi"": null,
+  ""counterparty_ifsc"": null,
+  ""account_last4"": ""6612"",
+  ""balance_after"": 85000.00,
+  ""reference_id"": ""44556677"",
+  ""status"": ""parsed"",
+  ""category"": ""income"",
+  ""is_recurring"": false
+}"
+"A/c XX2233 se Rs.8000 UPI dwara Airtel ko gaya. Ref 33445566. Baki rashi Rs.19,500.","{""transaction_type"":""debit"",""amount"":8000.0,""currency"":""INR"",""merchant"":""Airtel"",""account_last4"":""2233"",""reference_id"":""33445566"",""balance_after"":19500.0,""payment_method"":""UPI"",""status"":""parsed"",""description"":""A/c XX2233 se Rs.8000 UPI dwara Airtel ko gaya. Ref 33445566. Baki rashi Rs.19,500.""}"
+You paid Rs.15000 to Landlord via UPI. UPI Ref 99887766. Transaction successful.,"{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""recipient_name"": ""Landlord"",
+  ""recipient_account_last4"": null,
+  ""upi_reference_id"": ""99887766"",
+  ""status"": ""successful"",
+  ""payment_method"": ""UPI"",
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""description"": ""Rent payment via UPI""
+}"
+"A/c XX9921 se Rs.250 UPI dwara Swiggy ko gaya. Ref 77382910. Baki rashi Rs.8,300.","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""merchant"": ""Swiggy"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": ""9921"",
+  ""reference_id"": ""77382910"",
+  ""balance_after"": 8300.00,
+  ""status"": ""parsed"",
+  ""raw_text"": ""A/c XX9921 se Rs.250 UPI dwara Swiggy ko gaya. Ref 77382910. Baki rashi Rs.8,300.""
+}"
+A/c XX9921 se Rs.1200 UPI dwara ElectricCo ko gaya. Ref 77382910. Baki rashi Rs.45000.,"{
+  ""account_last4"": ""9921"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""recipient"": ""ElectricCo"",
+  ""reference_id"": ""77382910"",
+  ""transaction_type"": ""debit"",
+  ""payment_method"": ""UPI"",
+  ""balance_after"": 45000.00,
+  ""status"": ""parsed"",
+  ""raw_text"": ""A/c XX9921 se Rs.1200 UPI dwara ElectricCo ko gaya. Ref 77382910. Baki rashi Rs.45000.""
+}"
+"You paid ₹12,499.00 to Apple Online Store on UPI. UPI Ref 329847561023","{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 12499.00,
+  ""currency"": ""INR"",
+  ""merchant"": ""Apple Online Store"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""329847561023"",
+  ""account_last4"": ""8492"",
+  ""timestamp"": ""2023-10-27T14:32:11Z"",
+  ""status"": ""success""
+}"
+TXN:UPI|CR|INR 1200|AC:XX3301|SENDER:Suman Sharma|DT:22-05-24|REF:UPI1234567|BAL:8900,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""3301"",
+  ""counterparty_name"": ""Suman Sharma"",
+  ""transaction_date"": ""2024-05-22"",
+  ""reference_id"": ""UPI1234567"",
+  ""balance_after"": 8900.00,
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+Received ₹25000 from Rahul Kumar. UPI Ref 11223344. Available balance Rs.67000.,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Rahul Kumar"",
+  ""counterparty_account_last4"": null,
+  ""reference_id"": ""11223344"",
+  ""balance_after"": 67000.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""completed"",
+  ""description"": ""Received via UPI"",
+  ""category"": ""transfer_in"",
+  ""is_fake_data"": true
+}"
+A/c XX9012 se Rs.5000 UPI dwara HDFC Loan EMI ko gaya. Ref 8877665544 Baki rashi Rs.890.00,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""beneficiary"": ""HDFC Loan EMI"",
+  ""account_last4"": ""9012"",
+  ""reference_id"": ""8877665544"",
+  ""balance_after"": 890.00,
+  ""payment_method"": ""UPI"",
+  ""status"": ""parsed""
+}"
+"A/c XX8899 se Rs.450 UPI dwara McDonalds ko gaya. Ref 22334455. Baki rashi Rs.6,750.","{""transaction_type"":""debit"",""amount"":450.0,""currency"":""INR"",""merchant"":""McDonalds"",""account_last4"":""8899"",""reference_id"":""22334455"",""balance_after"":6750.0,""payment_method"":""UPI"",""status"":""parsed"",""confidence"":0.95}"
+"You paid Rs.299 to Netflix on UPI. UPI Ref 66554433. Balance Rs.9,800.","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 299.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Netflix"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""66554433"",
+  ""account_last4"": null,
+  ""balance_after"": 9800.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""success"",
+  ""category"": ""entertainment"",
+  ""raw_text"": ""You paid Rs.299 to Netflix on UPI. UPI Ref 66554433. Balance Rs.9,800.""
+}"
+"A/c XX8821 se Rs.450 UPI dwara Zomato ko gaya. Ref 1029384756 Baki rashi Rs.12,400.50","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""merchant"": ""Zomato"",
+  ""payment_method"": ""UPI"",
+  ""account_last4"": ""8821"",
+  ""reference_id"": ""1029384756"",
+  ""balance_after"": 12400.50,
+  ""status"": ""parsed"",
+  ""raw_text"": ""A/c XX8821 se Rs.450 UPI dwara Zomato ko gaya. Ref 1029384756 Baki rashi Rs.12,400.50""
+}"
+TXN:IMPS|DR|INR 10000|AC:XX7788|MERCHANT:Axis Bank Loan|DT:10-04-24|REF:L99887766|BAL:2200,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Axis Bank Loan"",
+  ""transaction_date"": ""2024-04-10"",
+  ""reference_id"": ""L99887766"",
+  ""account_last4"": ""7788"",
+  ""balance_after"": 2200.00,
+  ""payment_method"": ""IMPS"",
+  ""category"": ""loan_repayment"",
+  ""is_parsed"": true,
+  ""confidence_score"": 0.98
+}"
+TXN:IMPS|DR|INR 450|AC:XX5566|COFFEE_SHOP|DT:21-05-24|REF:66778899|BAL:5400,"{
+  ""transaction_type"": ""parsed"",
+  ""method"": ""IMPS"",
+  ""direction"": ""DR"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""5566"",
+  ""merchant"": ""COFFEE_SHOP"",
+  ""date"": ""2024-05-21"",
+  ""reference_id"": ""66778899"",
+  ""balance"": 5400.00,
+  ""confidence_score"": 0.98
+}"
+TXN:UPI|DR|INR 1250.50|AC:XX4432|MERCHANT:AMAZON_IN|DT:20-03-24|REF:10203040|BAL:15400.20,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 1250.50,
+  ""currency"": ""INR"",
+  ""account_last4"": ""4432"",
+  ""merchant"": ""AMAZON_IN"",
+  ""date"": ""2024-03-20"",
+  ""reference_id"": ""10203040"",
+  ""balance_after"": 15400.20,
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+You paid Rs.350 to AutoDriver on UPI. UPI Ref 55443322. Payment confirmed.,"{
+  ""transaction_id"": ""55443322"",
+  ""amount"": 350.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""AutoDriver"",
+  ""payment_method"": ""UPI"",
+  ""status"": ""confirmed"",
+  ""account_last4"": null,
+  ""category"": ""parsed""
+}"
+A/c XX8899 se Rs.2000 UPI dwara Pharmacy ko gaya. Ref 98765432. Baki rashi Rs.18000.,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 2000.0,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Pharmacy"",
+  ""account_last4"": ""8899"",
+  ""reference_id"": ""98765432"",
+  ""balance_after"": 18000.0,
+  ""payment_method"": ""UPI"",
+  ""confidence_score"": 0.95,
+  ""category"": ""parsed""
+}"
+TXN:UPI|DR|INR 45.00|AC:XX1122|MERCHANT:Tea Stall|DT:15-05-24|REF:UPI887766|BAL:450,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 45.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""1122"",
+  ""merchant_name"": ""Tea Stall"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""UPI887766"",
+  ""balance_after"": 450.00,
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+TXN:UPI|DR|INR 250|AC:XX9910|MERCHANT:Netflix|DT:01-06-24|REF:TXN99001122|BAL:15600,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""merchant"": ""Netflix"",
+  ""date"": ""2024-06-01"",
+  ""reference_id"": ""TXN99001122"",
+  ""account_last4"": ""9910"",
+  ""balance_after"": 15600.00,
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+"Received ₹8500 from Rahul Sharma. UPI Ref 33445566. Available Balance Rs.22,100.","{
+  ""transaction_type"": ""credit"",
+  ""amount"": 8500,
+  ""currency"": ""INR"",
+  ""counterparty_name"": ""Rahul Sharma"",
+  ""counterparty_account_last4"": null,
+  ""reference_id"": ""33445566"",
+  ""balance_after"": 22100,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""success"",
+  ""narrative"": ""Received ₹8500 from Rahul Sharma. UPI Ref 33445566. Available Balance Rs.22,100.""
+}"
+"A/c XX1092 mein Rs.15,000 UPI ke zariye credit hue. Ref 9988776655","{
+  ""transaction_type"": ""credit"",
+  ""amount"": 15000,
+  ""currency"": ""INR"",
+  ""account_last4"": ""1092"",
+  ""reference_id"": ""9988776655"",
+  ""payment_method"": ""UPI"",
+  ""status"": ""parsed"",
+  ""description"": ""Credit of Rs.15,000 via UPI to account ending in 1092"",
+  ""timestamp"": ""2023-10-27T10:30:00Z""
+}"
+TXN:IMPS|DR|INR 850|AC:XX4432|GROCERY_STORE|DT:14-05-24|REF:99283746|BAL:22450,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""GROCERY_STORE"",
+  ""transaction_date"": ""2024-05-14"",
+  ""reference_id"": ""99283746"",
+  ""account_last4"": ""4432"",
+  ""balance_after"": 22450.00,
+  ""payment_method"": ""IMPS"",
+  ""category"": ""groceries"",
+  ""status"": ""completed""
+}"
+"You paid Rs.600 to Blinkit on UPI. UPI Ref 77889900. Balance Rs.4,200.","{
+  ""transaction_type"": ""parsed"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Blinkit"",
+  ""payment_method"": ""UPI"",
+  ""reference_id"": ""77889900"",
+  ""account_last4"": null,
+  ""balance_after"": 4200.00,
+  ""timestamp"": ""2023-10-27T14:30:00Z"",
+  ""status"": ""success""
+}"
+A/c XX7788 se Rs.500 UPI dwara TeaStall ko gaya. Ref 55667788. Baki rashi Rs.1200.,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 500.0,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""TeaStall"",
+  ""account_last4"": ""7788"",
+  ""reference_id"": ""55667788"",
+  ""balance_after"": 1200.0,
+  ""payment_mode"": ""UPI"",
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.95
+}"
+TXN:IMPS|DR|INR 15000|AC:XX4455|MERCHANT:Amazon Pay|DT:14-05-24|REF:9988776655|BAL:45200,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""4455"",
+  ""merchant_name"": ""Amazon Pay"",
+  ""transaction_date"": ""2024-05-14"",
+  ""reference_id"": ""9988776655"",
+  ""balance_after"": 45200.00,
+  ""payment_method"": ""IMPS"",
+  ""status"": ""parsed""
+}"
+A/c XX3310 mein Rs.500 UPI dwara Amit Kumar se prapt hue. Ref 9900112233 Baki rashi Rs.2100.00,"{
+  ""transaction_type"": ""credit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""account_last4"": ""3310"",
+  ""counterparty_name"": ""Amit Kumar"",
+  ""reference_id"": ""9900112233"",
+  ""balance_after"": 2100.00,
+  ""payment_method"": ""UPI"",
+  ""parsing_status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+TXN:IMPS|DR|INR 2200|AC:XX6677|MERCHANT:Myntra|DT:17-05-24|REF:6677889900|BAL:21300,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""merchant_name"": ""Myntra"",
+  ""transaction_date"": ""2024-05-17"",
+  ""reference_id"": ""6677889900"",
+  ""account_last4"": ""6677"",
+  ""balance_after"": 21300.00,
+  ""payment_mode"": ""IMPS"",
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"
+A/c XX2291 se Rs.2000 UPI dwara Electricity Board ko gaya. Ref 5544332211 Baki rashi Rs.4500.00,"{
+  ""transaction_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""beneficiary"": ""Electricity Board"",
+  ""account_last4"": ""2291"",
+  ""reference_id"": ""5544332211"",
+  ""balance_after"": 4500.00,
+  ""payment_mode"": ""UPI"",
+  ""status"": ""parsed"",
+  ""narrative"": ""A/c XX2291 se Rs.2000 UPI dwara Electricity Board ko gaya. Ref 5544332211 Baki rashi Rs.4500.00""
+}"
+"A/c XX8842 se Rs.450.00 UPI dwara Zomato Hyperpure ko gaya. Ref 4002918374 Baki rashi Rs.12,400.50","{
+  ""transaction_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""recipient"": ""Zomato Hyperpure"",
+  ""account_last4"": ""8842"",
+  ""reference_id"": ""4002918374"",
+  ""balance_after"": 12400.50,
+  ""payment_method"": ""UPI"",
+  ""status"": ""parsed"",
+  ""confidence_score"": 0.98
+}"

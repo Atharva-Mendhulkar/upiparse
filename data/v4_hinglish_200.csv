@@ -1,0 +1,1641 @@
+enhanced_prompt,enhanced_completion
+"Aapke A/c 6612 mein Rs.4,000 credit hua hai via UPI. Sender: Megha. Bal: Rs.11,200.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction with amount, channel, sender, account last 4 digits, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 4000,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6612"",
+  ""counterparty"": ""Megha"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""UPI231027MGH4000"",
+  ""balance_after"": 11200
+}"
+"Alert: Aapke A/c XX2211 se Rs.1,500 debit hua hai via ATM. Balance: Rs.8,200.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction alert with amount, channel, account last 4 digits, and balance provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1500,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""ATM Withdrawal"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""ATM99887766"",
+  ""balance_after"": 8200
+}"
+"Alert: A/c XX3311 se Rs.4,500 debit hua hai via NetBanking. Ref: NB4455.","{""result"":""parsed"",""reason"":""Clear debit transaction alert with amount, channel, reference and account last4"",""txn_type"":""debit"",""amount"":4500,""currency"":""INR"",""channel"":""NETBANKING"",""account_last4"":""3311"",""counterparty"":""Unknown Merchant"",""date"":""2023-10-27"",""reference_id"":""NB4455"",""balance_after"":12345.67}"
+XX7878 se Rs.2000 UPI se nikala. Paane wala: GROCERY SHOP. Shesh: Rs.450. Ref: UPI55667788.,"{""result"":""parsed"",""reason"":""Transaction details clearly specified with amount, channel, recipient, balance and reference ID."",""txn_type"":""debit"",""amount"":2000,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""7878"",""counterparty"":""GROCERY SHOP"",""date"":""2023-10-25"",""reference_id"":""UPI55667788"",""balance_after"":450}"
+XX7676 se Rs.1800 UPI se debit. Paane wala: ELECTRICITY BILL. Shesh: Rs.3200. Ref: UPI66778899.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified with amount, channel, counterparty, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1800,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7676"",
+  ""counterparty"": ""ELECTRICITY BILL"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""UPI66778899"",
+  ""balance_after"": 3200
+}"
+"Khata XX3434 mein Rs.15000 credit hua loan disbursement ke roop mein. Date: 2023-10-02. Balance: Rs.15,000.","{""result"": ""parsed"", ""reason"": ""Loan disbursement credit detected in account XX3434"", ""txn_type"": ""credit"", ""amount"": 15000, ""currency"": ""INR"", ""channel"": ""NEFT"", ""account_last4"": ""3434"", ""counterparty"": ""Bank Loan Dept"", ""date"": ""2023-10-02"", ""reference_id"": ""LOAN987654"", ""balance_after"": 15000}"
+A/c XX8822 se Rs.400 debit hua hai for Annual Card Fee. Ref: FEE2023.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction for an annual fee with specific account last 4 digits and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 400,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""8822"",
+  ""counterparty"": ""Card Issuer Bank"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""FEE2023"",
+  ""balance_after"": 15600
+}"
+Rs.950 ATM se nikala XX8080 se. Location: PUNE STATION. Shesh: Rs.6050. Ref: ATM66778899.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""ATM withdrawal transaction detected with amount, location, balance, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 950.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8080"",
+  ""counterparty"": ""PUNE STATION ATM"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""ATM66778899"",
+  ""balance_after"": 6050.00
+}"
+Aapke card XX8181 par domestic transaction of Rs.1800 hua hai. Location: Pune. Date: 2023-10-04.,"{""result"":""parsed"",""reason"":""Card transaction details extracted successfully"",""txn_type"":""debit"",""amount"":1800,""currency"":""INR"",""channel"":""CARD"",""account_last4"":null,""counterparty"":""Pune Merchant"",""date"":""2023-10-04"",""reference_id"":""DOM8181PUNE"",""balance_after"":45200}"
+"Khata XX4455 mein Rs.5,000 credit hua hai. Ref: 44332211. Aapka naya balance Rs.18,000 hai.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction with specific amount, reference ID, and updated balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Unknown"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""44332211"",
+  ""balance_after"": 18000
+}"
+Aapke A/c XX8921 se Rs.1250 UPI dwara debit hua. Paane wala: RAHUL KUMAR. Baki rashi Rs.43200. Ref: UPI2405150982.,"{""result"": ""parsed"", ""reason"": ""Standard debit SMS with all required fields present"", ""txn_type"": ""debit"", ""amount"": 1250, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8921"", ""counterparty"": ""RAHUL KUMAR"", ""date"": ""2024-05-15"", ""reference_id"": ""UPI2405150982"", ""balance_after"": 43200}"
+Aapka loan application Ref: LN8822 approve ho gaya hai. Amount Rs.2Lakh credit hoga jald.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message confirms loan approval but states amount 'will be credited soon' (hoga jald), indicating the actual transaction has not occurred yet."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Loan Provider"",
+  ""date"": null,
+  ""reference_id"": ""LN8822"",
+  ""balance_after"": null
+}"
+Failed: Rs.1200 transfer XX6767 se. Insufficient funds. Kripya try again later. Ref: FAIL223344.,"{""result"": ""parsed"", ""reason"": ""Transaction failed due to insufficient funds as per message"", ""txn_type"": ""failed"", ""amount"": 1200.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""6767"", ""counterparty"": ""Unknown"", ""date"": ""2023-10-27"", ""reference_id"": ""FAIL223344"", ""balance_after"": null}"
+"Aapke account XX9933 mein Rs.8,000 credit hua hai via IMPS. Ref: IMPS1122.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction detected with amount, channel, reference ID and partial account number."",
+  ""txn_type"": ""credit"",
+  ""amount"": 8000,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""9933"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IMPS1122"",
+  ""balance_after"": 45200
+}"
+"Khata XX8899 mein Rs.1,200.00 credit hua. Ref: 112233. Bal: Rs.4,500.50","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, reference, and balance"",""txn_type"":""credit"",""amount"":1200.00,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""8899"",""counterparty"":""Unknown"",""date"":""2023-10-27"",""reference_id"":""112233"",""balance_after"":4500.50}"
+"Khata XX9942 mein Rs.25000 credit hua hai salary ke roop mein. Date: 2023-10-01. Balance: Rs.45,200. Ref: SAL1023.","{""result"":""parsed"",""reason"":""Salary credit transaction detected with amount, date, balance and reference ID"",""txn_type"":""credit"",""amount"":25000,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""9942"",""counterparty"":""Employer Salary Dept"",""date"":""2023-10-01"",""reference_id"":""SAL1023"",""balance_after"":45200}"
+"Credit of Rs.350 received in A/c XX6868 as referral bonus. Date: 2023-10-05. Balance: Rs.2,850.","{""result"":""parsed"",""reason"":""Credit transaction identified with amount, date, account last 4 digits, and balance after."",""txn_type"":""credit"",""amount"":350,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""6868"",""counterparty"":""Referral Bonus Program"",""date"":""2023-10-05"",""reference_id"":""REF20231005001"",""balance_after"":2850}"
+Aapke XX1010 se Rs.450 CARD se kata. Merchant: STARBUCKS. Shesh: Rs.7800. Ref: TXN55443322.,"{""result"":""parsed"",""reason"":""Card debit transaction detected with amount, merchant, balance and reference"",""txn_type"":""debit"",""amount"":450,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""1010"",""counterparty"":""STARBUCKS"",""date"":""2023-10-27"",""reference_id"":""TXN55443322"",""balance_after"":7800}"
+"Aapke A/c XX5050 se Rs.300 debit hua GST charges ke liye. Date: 2023-10-04. Balance: Rs.6,700.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message mein clear debit transaction, amount, date, account last 4 digits aur balance after ki jaankari di gayi hai."",
+  ""txn_type"": ""debit"",
+  ""amount"": 300,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5050"",
+  ""counterparty"": ""GST Department"",
+  ""date"": ""2023-10-04"",
+  ""reference_id"": ""GST202310045050"",
+  ""balance_after"": 6700
+}"
+OTP 778899 hai fund transfer ke liye. Expiry: 5 mins. Keep it secret.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf OTP verification ke liye hai, koi actual fund transfer ya transaction complete nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP778899GEN"",
+  ""balance_after"": null
+}"
+Aapka account XX9900 mein minimum balance maintain nahi hai. Rs.100 penalty debit hui.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message indicates a penalty debit due to low minimum balance, containing specific amount and account details."",
+  ""txn_type"": ""debit"",
+  ""amount"": 100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""Bank Penalty Charges"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""PEN9900271023"",
+  ""balance_after"": 450.50
+}"
+"A/c XX5511 se Rs.1,800 debit hua hai via UPI. Ref: 77665544. Bal: Rs.3,200.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction with specific amount, channel, reference ID, and closing balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5511"",
+  ""counterparty"": ""Unknown Merchant"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""77665544"",
+  ""balance_after"": 3200.00
+}"
+Refund Rs.400 aaya XX6565 mein. Reason: RETURN ITEM. Shesh: Rs.6700. Ref: REF998877.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Refund transaction detected with specific amount, reference ID, and balance update."",
+  ""txn_type"": ""refund"",
+  ""amount"": 400,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6565"",
+  ""counterparty"": ""XX6565"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""REF998877"",
+  ""balance_after"": 6700
+}"
+Aapka OTP 778899 hai password reset ke liye. Valid for 5 mins. -BoB. Keep secure.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf OTP verification ke liye hai, koi financial transaction ya balance update nahi dikh raha."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP-778899-BOB"",
+  ""balance_after"": null
+}"
+"Rs.1100 refund credit hua A/c XX7171 mein. Merchant: Travel Agency. Date: 2023-10-05. Balance: Rs.8,200.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear refund credit message with amount, account last 4 digits, merchant name, date, and balance provided."",
+  ""txn_type"": ""refund"",
+  ""amount"": 1100,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7171"",
+  ""counterparty"": ""Travel Agency"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""REF9876543210"",
+  ""balance_after"": 8200
+}"
+Aapke XX1212 se Rs.250 NETBANKING se debit. Biller: WATER DEPT. Shesh: Rs.5600. Ref: NB776655.,"{""result"":""parsed"",""reason"":""Clear debit transaction with amount, channel, counterparty, balance and reference."",""txn_type"":""debit"",""amount"":250,""currency"":""INR"",""channel"":""NETBANKING"",""account_last4"":""1212"",""counterparty"":""WATER DEPT"",""date"":""2023-10-27"",""reference_id"":""NB776655"",""balance_after"":5600}"
+Rs.8000 credit hua XX8181 mein. Source: FD MATURITY. Shesh: Rs.18000. Ref: FD998877.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction from FD maturity with specific amount, account suffix, reference ID, and closing balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 8000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8181"",
+  ""counterparty"": ""FD MATURITY"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""FD998877"",
+  ""balance_after"": 18000
+}"
+"Aapke A/c XX8821 se Rs.4500 debit hua hai NEFT ke through. Beneficiary: Rahul Sharma. Date: 2023-10-05. Balance: Rs.12,300.","{""result"": ""parsed"", ""reason"": ""Clear debit transaction details provided with amount, date, channel, and balance."", ""txn_type"": ""debit"", ""amount"": 4500.00, ""currency"": ""INR"", ""channel"": ""NEFT"", ""account_last4"": ""8821"", ""counterparty"": ""Rahul Sharma"", ""date"": ""2023-10-05"", ""reference_id"": ""NEFT2310058821001"", ""balance_after"": 12300.00}"
+A/c XX5454 se Rs.900 IMPS gaya. Paane wala: AMIT. Shesh: Rs.1100. Ref: I9988776655.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified including amount, channel, recipient, balance, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 900,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""5454"",
+  ""counterparty"": ""AMIT"",
+  ""date"": ""2023-10-25"",
+  ""reference_id"": ""I9988776655"",
+  ""balance_after"": 1100
+}"
+Rs.250 debit hua XX4848 se. Channel: ANNUAL FEE. Shesh: Rs.9750. Ref: FEE11223344.,"{""result"":""parsed"",""reason"":""Debit transaction detected for annual fee with remaining balance provided"",""txn_type"":""debit"",""amount"":250,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""4848"",""counterparty"":""BANK ANNUAL FEE"",""date"":""2023-10-27"",""reference_id"":""FEE11223344"",""balance_after"":9750}"
+"Aapke A/c XX1122 se Rs.1,200 debit hua hai for Mobile Recharge. Ref: 776655. Balance: Rs.4,500.","{""result"":""parsed"",""reason"":""Debit transaction for mobile recharge detected with amount, reference, and balance."",""txn_type"":""debit"",""amount"":1200,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1122"",""counterparty"":""Mobile Recharge Service"",""date"":""2023-10-27"",""reference_id"":""776655"",""balance_after"":4500}"
+"Dear Customer, Aapki loan application XX9912 approve ho gayi hai. Amount: Rs.5,00,000.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message loan approval ki notification hai, koi actual debit ya credit transaction nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""XX9912"",
+  ""balance_after"": null
+}"
+Aapka OTP 112233 hai for password change. Is OTP ko secret rakhein. Bank of Baroda.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf password change ke liye OTP verification hai, koi financial transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Bank of Baroda"",
+  ""date"": null,
+  ""reference_id"": ""OTP112233BOB"",
+  ""balance_after"": null
+}"
+Mandate stop ho gaya XX8989 par. Amount Rs.1000. Beneficiary: INSURANCE CO. Date: 15-Sep.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Mandate stop instruction detected for specific account ending in 8989 with amount and beneficiary details."",
+  ""txn_type"": ""mandate"",
+  ""amount"": 1000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8989"",
+  ""counterparty"": ""INSURANCE CO"",
+  ""date"": ""2023-09-15"",
+  ""reference_id"": ""MANDSTOP89891509"",
+  ""balance_after"": 45200
+}"
+"Rs.7500 credit hua A/c XX4040 mein UPI se. Sender: Amit Kumar. Date: 2023-10-05. Balance: Rs.22,100.","{""result"":""parsed"",""reason"":""Credit transaction detected via UPI with clear amount, date, and balance info"",""txn_type"":""credit"",""amount"":7500,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""4040"",""counterparty"":""Amit Kumar"",""date"":""2023-10-05"",""reference_id"":""UPI231005AK7500"",""balance_after"":22100}"
+"Aapke A/c 4451 se Rs.3,000 debit hua hai via ATM. Date: 19-Oct-23. Bal: Rs.12,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided with account number, amount, channel, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 3000,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4451"",
+  ""counterparty"": ""ATM Withdrawal"",
+  ""date"": ""2023-10-19"",
+  ""reference_id"": ""ATM987654321"",
+  ""balance_after"": 12500
+}"
+"A/c XX2210 se Rs.100.00 debit hua hai for ATM charge. Date: 18-Oct-23. Bal: Rs.12,450.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction for ATM charge with date, amount, and balance provided"",
+  ""txn_type"": ""debit"",
+  ""amount"": 100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""ATM Charge"",
+  ""date"": ""2023-10-18"",
+  ""reference_id"": ""ATM2310180092"",
+  ""balance_after"": 12450.00
+}"
+A/c XX0303 se Rs.600 UPI se gaya. Paane wala: AUTO RICKSHAW. Shesh: Rs.2400. Ref: UPI44668800.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified: debit of 600 INR via UPI from account ending 0303 to AUTO RICKSHAW, with balance 2400 and reference UPI44668800."",
+  ""txn_type"": ""debit"",
+  ""amount"": 600,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""0303"",
+  ""counterparty"": ""AUTO RICKSHAW"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""UPI44668800"",
+  ""balance_after"": 2400
+}"
+Aapka OTP 882104 hai. Isse kisi ke saath share na karein. Valid for 10 mins.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi financial transaction nahi."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP882104FAKE"",
+  ""balance_after"": null
+}"
+"Aapke khate XX9912 mein Rs.3,000 credit hua hai. Sender: S.K. Enterprises. Bal: Rs.14,200. 12-Oct.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, sender, balance, and date."",""txn_type"":""credit"",""amount"":3000,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""9912"",""counterparty"":""S.K. Enterprises"",""date"":""2023-10-12"",""reference_id"":""FAKE99887766"",""balance_after"":14200}"
+"A/c XX1199 mein Rs.6,000 credit hua hai via NEFT. Ref: N998877. Bal: Rs.21,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction with specific amount, channel, reference ID, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 6000,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""1199"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""N998877"",
+  ""balance_after"": 21000
+}"
+"A/c XX1212 se Rs.8000 UPI debit hua. Payee: Electricity Bill. Date: 2023-10-05. Balance: Rs.14,300.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message mein clear transaction details hain jaise amount, date, channel aur balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1212"",
+  ""counterparty"": ""Electricity Bill"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""UPI2310058899XX"",
+  ""balance_after"": 14300.00
+}"
+"Aapke A/c 4421 se Rs.12,500.00 debit hua hai via IMPS. Ref No: 3200123456. Bal: Rs.45,200.10. Dhanyawad.","{""result"":""parsed"",""reason"":""Clear debit transaction message with amount, channel, reference, and balance."",""txn_type"":""debit"",""amount"":12500.00,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""4421"",""counterparty"":""Unknown Beneficiary"",""date"":""2023-10-27"",""reference_id"":""3200123456"",""balance_after"":45200.10}"
+Balance alert: XX7979 mein Rs.500 bacha hai. Low balance warning. Please recharge.,"{""result"":""parsed"",""reason"":""Message explicitly states low balance warning and remaining amount for account ending 7979"",""txn_type"":""balance_alert"",""amount"":500,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""7979"",""counterparty"":null,""date"":null,""reference_id"":""BALWRN7979001"",""balance_after"":500}"
+"Rs.900 refund credit hua A/c XX7878 mein. Merchant: Online Store. Date: 2023-10-05. Balance: Rs.5,600.","{""result"":""parsed"",""reason"":""Refund credit message detected with amount, account last 4 digits, merchant name, date, and balance."",""txn_type"":""refund"",""amount"":900,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""7878"",""counterparty"":""Online Store"",""date"":""2023-10-05"",""reference_id"":""REF90023OS"",""balance_after"":5600}"
+XX4646 se Rs.2200 UPI se nikala. Paane wala: MEDICAL STORE. Shesh: Rs.3800. Ref: UPI33557799.,"{""result"":""parsed"",""reason"":""Transaction details clearly identified with amount, channel, counterparty, and balance."",""txn_type"":""debit"",""amount"":2200,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""4646"",""counterparty"":""MEDICAL STORE"",""date"":""2023-10-27"",""reference_id"":""UPI33557799"",""balance_after"":3800}"
+Rs.750 CARD se debit hua XX3344 se. Merchant: AMAZON IN. Shesh: Rs.8900. Ref: TXN445566.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified: debit via card, amount, merchant, balance, and reference ID present."",
+  ""txn_type"": ""debit"",
+  ""amount"": 750,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""AMAZON IN"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""TXN445566"",
+  ""balance_after"": 8900
+}"
+"Debit alert: Rs.2200 nikala gaya A/c XX5757 se ATM se. Location: Bangalore. Date: 2023-10-04. Balance: Rs.6,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided including amount, account last 4 digits, channel, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 2200,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""5757"",
+  ""counterparty"": ""ATM Withdrawal Bangalore"",
+  ""date"": ""2023-10-04"",
+  ""reference_id"": ""ATM2310045757BLR"",
+  ""balance_after"": 6500
+}"
+"Khata XX2288 se Rs.1,200 debit hua hai for Insurance Premium. Ref: INS99.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly mention debit amount, account last 4 digits, purpose, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2288"",
+  ""counterparty"": ""Insurance Premium"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""INS99"",
+  ""balance_after"": 45800.50
+}"
+"Aapke A/c XX1155 se Rs.2,000 debit hua hai via NetBanking. Ref: NB1122.","{""result"":""parsed"",""reason"":""Debit transaction detected via NetBanking with clear amount, reference, and account details."",""txn_type"":""debit"",""amount"":2000,""currency"":""INR"",""channel"":""NETBANKING"",""account_last4"":""1155"",""counterparty"":""Self Transfer"",""date"":""2023-10-27"",""reference_id"":""NB1122"",""balance_after"":45000}"
+A/c XX5656 se Rs.800 debit hua. Merchant: SWIGGY. Shesh: Rs.3300. Ref: CARD889900.,"{""result"":""parsed"",""reason"":""Clear debit transaction with amount, merchant, balance, and reference"",""txn_type"":""debit"",""amount"":800,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""5656"",""counterparty"":""SWIGGY"",""date"":""2023-10-27"",""reference_id"":""CARD889900"",""balance_after"":3300}"
+"Aapke khate XX5543 se Rs.1,500.00 debit hua hai via ATM withdrawal. Date: 2023-10-11. Bal: Rs.2,100.","{""result"":""parsed"",""reason"":""ATM withdrawal transaction detected with amount, date, and balance."",""txn_type"":""debit"",""amount"":1500.00,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""5543"",""counterparty"":""ATM Withdrawal"",""date"":""2023-10-11"",""reference_id"":""ATM882910XX"",""balance_after"":2100.00}"
+"Aapke A/c XX5566 mein Rs.500 refund credit hua hai merchant se. Date: 2023-10-04. Balance: Rs.8,900. Ref: REF9921.","{""result"":""parsed"",""reason"":""Refund credit message detected with amount, date, balance and reference ID"",""txn_type"":""refund"",""amount"":500,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""5566"",""counterparty"":""Merchant"",""date"":""2023-10-04"",""reference_id"":""REF9921"",""balance_after"":8900}"
+"Khata XX5510 mein Rs.2,000.00 credit kiya gaya. Sender: Rahul Sharma. Date: 14-Oct-23.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, sender, and date"",""txn_type"":""credit"",""amount"":2000.00,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""5510"",""counterparty"":""Rahul Sharma"",""date"":""2023-10-14"",""reference_id"":""FAKE882910XX"",""balance_after"":15430.50}"
+"A/c XX1144 se Rs.700 debit hua hai via UPI. Ref: 55443322. Bal: Rs.1,100.","{""result"":""parsed"",""reason"":""Transaction details clearly mentioned with debit amount, channel, reference, and balance."",""txn_type"":""debit"",""amount"":700,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1144"",""counterparty"":""Unknown Merchant"",""date"":""2023-10-27"",""reference_id"":""55443322"",""balance_after"":1100}"
+Khata XX6677 mein Rs.10000 credit hua. Source: LOAN DISBURSEMENT. Shesh: Rs.10000. Ref: LON998811.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message confirms a credit transaction of Rs.10000 via loan disbursement with updated balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 10000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""LOAN DISBURSEMENT"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""LON998811"",
+  ""balance_after"": 10000
+}"
+"Alert: A/c XX1100 se Rs.2,500 debit hua hai via ATM. Balance: Rs.11,200. Date: 16-Oct.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction alert with amount, channel, date and balance"",
+  ""txn_type"": ""debit"",
+  ""amount"": 2500,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1100"",
+  ""counterparty"": ""ATM Withdrawal"",
+  ""date"": ""2023-10-16"",
+  ""reference_id"": ""ATM882910XX"",
+  ""balance_after"": 11200
+}"
+"Dear User, Aapka A/c XX7711 balance Rs.54,000 hai. Kripya apna balance check karte rahein.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Yeh ek balance alert notification hai jisme account balance bataya gaya hai."",
+  ""txn_type"": ""balance_alert"",
+  ""amount"": 54000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""BANK"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""BAL99887766"",
+  ""balance_after"": 54000
+}"
+Alert: Aapke A/c XX2323 par Rs.600 annual maintenance charge debit hua. Date: 2023-10-04.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction message with amount, date, and account details provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2323"",
+  ""counterparty"": ""Bank Annual Maintenance"",
+  ""date"": ""2023-10-04"",
+  ""reference_id"": ""AMC202310042323"",
+  ""balance_after"": 45200.50
+}"
+"Aapke bank khate XX4412 mein Rs.12,500 credit hua hai 12-Oct-2023 ko. Ref No: 9988776655. Balance check karein app par.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction message with amount, date, account last 4 digits, and reference number."",
+  ""txn_type"": ""credit"",
+  ""amount"": 12500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""9988776655"",
+  ""balance_after"": 45230.50
+}"
+"Aapne A/c XX6969 se Rs.7000 NEFT bheja. Beneficiary: Supplier. Date: 2023-10-06. Balance: Rs.25,400.","{""result"": ""parsed"", ""reason"": ""NEFT debit transaction detected with all required fields present"", ""txn_type"": ""debit"", ""amount"": 7000, ""currency"": ""INR"", ""channel"": ""NEFT"", ""account_last4"": ""6969"", ""counterparty"": ""Supplier"", ""date"": ""2023-10-06"", ""reference_id"": ""NEFT23100600892"", ""balance_after"": 25400}"
+"A/c XX6654 mein Rs.1,500 credit hua hai via IMPS. Ref: IMPS8821. Balance: Rs.6,700. 20-Oct.","{""result"":""parsed"",""reason"":""Message clearly indicates a credit transaction with all required details."",""txn_type"":""credit"",""amount"":""1500.00"",""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""6654"",""counterparty"":""Unknown Sender"",""date"":""2023-10-20"",""reference_id"":""IMPS8821"",""balance_after"":""6700.00""}"
+Aapka OTP for transaction Rs.500 is 112233. Valid for 5 mins.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Yeh sirf OTP generate hone ka message hai, transaction abhi complete hua hai ya nahi yeh confirm nahi hai."",
+  ""txn_type"": null,
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Unknown Merchant"",
+  ""date"": null,
+  ""reference_id"": ""OTP112233REF"",
+  ""balance_after"": null
+}"
+"A/c XX3301 se Rs.1,000.00 debit hua hai via UPI. Receiver: Swiggy. Bal: Rs.8,900. 21-Oct.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided with amount, channel, receiver, balance, and date."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3301"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": ""2023-10-21"",
+  ""reference_id"": ""UPI23102100987654"",
+  ""balance_after"": 8900.00
+}"
+"Dear Customer, Aapka Credit Card XX1122 ka bill Rs.4,500 due hai. Last date 20 Oct hai. Kripya pay karein.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek bill reminder notification hai, koi actual financial transaction nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""REM889900"",
+  ""balance_after"": null
+}"
+Aapka OTP 784521 hai transaction verify karne ke liye. Valid for 5 mins. Do not share with anyone. -HDFC Bank,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi actual paisa transfer ya transaction record nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP-784521-HDFC"",
+  ""balance_after"": null
+}"
+"Aapke A/c 8821 mein Rs.50,000 credit hua hai via NEFT. Ref: NEFT00123. Balance: Rs.65,000.","{""result"":""parsed"",""reason"":""Credit transaction detected via NEFT with reference and balance update"",""txn_type"":""credit"",""amount"":50000,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""8821"",""counterparty"":""Unknown Sender"",""date"":""2023-10-27"",""reference_id"":""NEFT00123"",""balance_after"":65000}"
+Aapka OTP 556712 hai for mobile number update. Valid for 10 minutes. Do not share.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf OTP verification ke liye hai, koi financial transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP556712"",
+  ""balance_after"": null
+}"
+"Aapke account XX3322 mein Rs.7,500 credit hua hai via IMPS. Ref: IMPS223344.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction with specific amount, channel, reference ID, and partial account number."",
+  ""txn_type"": ""credit"",
+  ""amount"": 7500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IMPS223344"",
+  ""balance_after"": 45230.50
+}"
+Rs.600 debit hua XX2323 se. Channel: ATM. Location: MUMBAI AIRPORT. Shesh: Rs.2200. Ref: ATM112233.,"{""result"":""parsed"",""reason"":""Clear debit transaction details provided with amount, channel, location, balance, and reference."",""txn_type"":""debit"",""amount"":600,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""2323"",""counterparty"":""ATM MUMBAI AIRPORT"",""date"":""2023-10-27"",""reference_id"":""ATM112233"",""balance_after"":2200}"
+"Aapke A/c XX1109 se Rs.500.00 debit hua hai for Monthly Maintenance. Bal: Rs.4,200. Date: 15/10.","{""result"":""parsed"",""reason"":""SMS se clear debit transaction, maintenance charge ke liye."",""txn_type"":""debit"",""amount"":500.00,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""1109"",""counterparty"":""Bank Maintenance"",""date"":""2023-10-15"",""reference_id"":""MAINT500XYZ"",""balance_after"":4200.00}"
+Failed transaction XX9900 par. Rs.1000 debit nahi hua. Kripya balance check karein. Ref: FAIL554433.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message explicitly states transaction failed and no debit occurred, but contains structured transaction details like amount, reference ID, and intent."",
+  ""txn_type"": ""failed"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""Unknown Merchant"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""FAIL554433"",
+  ""balance_after"": 45230.50
+}"
+Aapke XX1313 se Rs.1100 CARD se debit. Merchant: FLIPKART. Shesh: Rs.8900. Ref: TXN778899.,"{""result"":""parsed"",""reason"":""CARD debit transaction detected with amount, merchant, balance and reference"",""txn_type"":""debit"",""amount"":1100,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""1313"",""counterparty"":""FLIPKART"",""date"":""2023-10-27"",""reference_id"":""TXN778899"",""balance_after"":8900}"
+"Alert: A/c XX6671 mein Rs.10,000 credit hua hai via IMPS. Sender: Amit Sharma. Bal: Rs.25,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified with amount, type, channel, sender, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 10000,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""6671"",
+  ""counterparty"": ""Amit Sharma"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IMPS231027009988"",
+  ""balance_after"": 25000
+}"
+A/c XX5566 se Rs.300 debit hua hai for Cheque Book charges. Ref: CHQ998.,"{""result"":""parsed"",""reason"":""Debit transaction identified for cheque book charges with specific account and reference."",""txn_type"":""debit"",""amount"":300,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""5566"",""counterparty"":""Bank Charges"",""date"":""2023-10-27"",""reference_id"":""CHQ998"",""balance_after"":45200}"
+"A/c XX7712 se Rs.1,200.00 debit hua hai for insurance premium. Bal: Rs.14,000. 14/10.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly mention debit amount, account last 4 digits, purpose, balance, and date."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""Insurance Provider"",
+  ""date"": ""2023-10-14"",
+  ""reference_id"": ""INS9988776655"",
+  ""balance_after"": 14000.00
+}"
+"Aapke A/c XX7788 mein Rs.1,500.00 credit hua hai via IMPS. Ref: IM772211. Bal: Rs.12,300.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction message with amount, channel, reference, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IM772211"",
+  ""balance_after"": 12300.00
+}"
+"Priya, aapka loan EMI Rs.4,200 A/c XX6655 se debit ho gaya hai. Date: 05-Oct-23.","{
+  ""result"": ""parsed"",
+  ""reason"": ""SMS confirms a loan EMI debit transaction with specific amount, date, and account details."",
+  ""txn_type"": ""debit"",
+  ""amount"": 4200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""Loan EMI"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""EMI2310056655"",
+  ""balance_after"": 15800.00
+}"
+Aapka OTP 334455 hai for login. Kripya ise share na karein. Valid for 2 mins.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf login ke liye OTP hai, isme koi financial transaction ya paise ka len-den shamil nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP334455"",
+  ""balance_after"": null
+}"
+"Khata XX3636 mein Rs.20000 credit hua FD maturity ke roop mein. Date: 2023-10-02. Balance: Rs.20,000.","{""result"":""parsed"",""reason"":""FD maturity se credit hua hai"",""txn_type"":""credit"",""amount"":20000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""3636"",""counterparty"":""FD Maturity"",""date"":""2023-10-02"",""reference_id"":""FDXX3636MAT"",""balance_after"":20000}"
+Failed: Rs.1000 debit attempt on A/c XX8989 failed. Reason: Invalid PIN. Date: 2023-10-06.,"{""result"":""parsed"",""reason"":""Transaction failure detected with specific amount, account, date and reason code"",""txn_type"":""failed"",""amount"":1000,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""8989"",""counterparty"":""ATM Withdrawal"",""date"":""2023-10-06"",""reference_id"":""FAIL8989001"",""balance_after"":null}"
+"Aapka Credit Card XX0011 ka bill Rs.8,400 due hai. Kripya 20-Oct tak pay karein.","{""result"":""not_transaction"",""reason"":""Yeh ek bill reminder notification hai, koi actual debit/credit transaction nahi hua."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":""Credit Card Dept"",""date"":null,""reference_id"":""REM-CC-0011"",""balance_after"":null}"
+Alert: A/c XX6060 par Rs.5000 ka mandate register hua hai. Payee: Mutual Fund SIP. Start date: 2023-10-10.,"{""result"":""parsed"",""reason"":""Mandate registration alert detected for SIP"",""txn_type"":""mandate"",""amount"":5000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""6060"",""counterparty"":""Mutual Fund SIP"",""date"":""2023-10-10"",""reference_id"":""MAND889900XX"",""balance_after"":null}"
+"A/c XX9012 se Rs.450.00 debit hua hai via ATM 15-Oct-2023. Ref: 123456. Avail Bal: Rs.15,200.40","{""result"":""parsed"",""reason"":""ATM debit transaction with amount, date, reference, and balance clearly mentioned."",""txn_type"":""debit"",""amount"":450.00,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""9012"",""counterparty"":""ATM Withdrawal"",""date"":""2023-10-15"",""reference_id"":""123456"",""balance_after"":15200.40}"
+A/c XX2233 se Rs.4500 IMPS se gaya. Paane wala: PRIYA. Shesh: Rs.1200. Ref: I230912888.,"{""result"":""parsed"",""reason"":""Transaction details clearly specified with amount, channel, beneficiary, balance, and reference ID."",""txn_type"":""debit"",""amount"":4500,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""2233"",""counterparty"":""PRIYA"",""date"":""2023-09-12"",""reference_id"":""I230912888"",""balance_after"":1200}"
+"Aapke A/c XX5544 mein Rs.12,000 credit hua hai. Ref: NEFT7788. Date: 17-Oct.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction detected with amount, reference, and date."",
+  ""txn_type"": ""credit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-17"",
+  ""reference_id"": ""NEFT7788"",
+  ""balance_after"": 45230.50
+}"
+Alert: Aapke A/c XX2525 par Rs.750 penalty charge debit hua late payment ke liye. Date: 2023-10-04.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction of Rs. 750 as a penalty charge on account ending 2525 with a specific date."",
+  ""txn_type"": ""debit"",
+  ""amount"": 750,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2525"",
+  ""counterparty"": ""Bank Penalty Dept"",
+  ""date"": ""2023-10-04"",
+  ""reference_id"": ""PEN202310042525"",
+  ""balance_after"": 12450
+}"
+Failed transaction XX0909 par. Rs.800. Technical error. Amount reverse ho jayega. Ref: FAIL5566.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction failed with technical error, reversal indicated"",
+  ""txn_type"": ""failed"",
+  ""amount"": 800,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""0909"",
+  ""counterparty"": ""Unknown Merchant"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""FAIL5566"",
+  ""balance_after"": 15400
+}"
+"A/c XX3388 mein Rs.4,000 credit hua hai. Ref: 55667788. Bal: Rs.14,000.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, reference, and balance"",""txn_type"":""credit"",""amount"":4000,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""3388"",""counterparty"":""Unknown Sender"",""date"":""2023-10-27"",""reference_id"":""55667788"",""balance_after"":14000}"
+"Aapke A/c 1123 se Rs.4,000 debit hua hai via UPI. Receiver: Amazon Pay. Bal: Rs.11,000. Date 19/10.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided with amount, channel, receiver, balance and date."",
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1123"",
+  ""counterparty"": ""Amazon Pay"",
+  ""date"": ""2023-10-19"",
+  ""reference_id"": ""UPI23101900887766"",
+  ""balance_after"": 11000.00
+}"
+"Aapke A/c XX4411 mein Rs.500 credit hua hai as interest. Period: Sept-Oct. Bal: Rs.12,400.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Interest credit message with clear amount, account last 4 digits, and closing balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4411"",
+  ""counterparty"": ""Bank Interest"",
+  ""date"": ""2023-10-31"",
+  ""reference_id"": ""INT20231031001"",
+  ""balance_after"": 12400
+}"
+"A/c XX7741 se Rs.2,000.00 debit hua hai via Card at Big Bazaar. Bal: Rs.18,000. 22/10.","{""result"":""parsed"",""reason"":""Transaction details extracted: debit of 2000 INR via card at Big Bazaar, balance updated to 18000 on 22 Oct."",""txn_type"":""debit"",""amount"":2000.00,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""7741"",""counterparty"":""Big Bazaar"",""date"":""2024-10-22"",""reference_id"":""FAKE99887766"",""balance_after"":18000.00}"
+"Alert: Aapke A/c 5561 se Rs.2,000 debit hua hai via ATM. Location: Mumbai. Bal: Rs.4,500. 17/10.","{""result"":""parsed"",""reason"":""ATM debit transaction detected with amount, location, balance, and date"",""txn_type"":""debit"",""amount"":2000,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""5561"",""counterparty"":""ATM Mumbai"",""date"":""2023-10-17"",""reference_id"":""ATM987654321"",""balance_after"":4500}"
+"Aapke A/c 7743 se Rs.600.00 debit hua hai via Card payment at Petrol Pump. Bal: Rs.12,100.","{""result"":""parsed"",""reason"":""Debit transaction detected via card with account and balance info"",""txn_type"":""debit"",""amount"":600.00,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""7743"",""counterparty"":""Petrol Pump"",""date"":""2023-10-25"",""reference_id"":""CARD987654321"",""balance_after"":12100.00}"
+Failed transaction: Rs.1500 debit attempt failed on A/c XX3030. Reason: Daily limit exceeded. Date: 2023-10-06.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction failure detected with specific amount, account, date and reason code."",
+  ""txn_type"": ""failed"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3030"",
+  ""counterparty"": ""Self"",
+  ""date"": ""2023-10-06"",
+  ""reference_id"": ""FL9988776655"",
+  ""balance_after"": null
+}"
+Khata XX9898 mein Rs.7000 credit. Sender: MOM. Shesh: Rs.14500. Ref: UPI11335577.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Credit transaction detected with sender, amount, balance, and reference ID clearly mentioned in Hinglish."",
+  ""txn_type"": ""credit"",
+  ""amount"": 7000,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9898"",
+  ""counterparty"": ""MOM"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""UPI11335577"",
+  ""balance_after"": 14500
+}"
+A/c XX1122 se Rs.300 ATM se nikala gaya. Location: DELHI MAIN. Shesh: Rs.2100. Ref: ATM998877.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear ATM withdrawal message with amount, location, balance, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 300,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""ATM DELHI MAIN"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""ATM998877"",
+  ""balance_after"": 2100
+}"
+"Rs.4000 credit hua A/c XX7979 mein salary ke roop mein. Date: 2023-10-01. Balance: Rs.12,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Salary credit of Rs.4000 detected in account ending 7979 on 2023-10-01 with closing balance Rs.12000"",
+  ""txn_type"": ""credit"",
+  ""amount"": 4000,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""7979"",
+  ""counterparty"": ""Employer Salary Dept"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""SAL202310017979"",
+  ""balance_after"": 12000
+}"
+"Aapke account XX2255 mein Rs.15,000 credit hua hai via UPI. Ref: 99880011.","{""result"":""parsed"",""reason"":""Credit transaction detected via UPI with amount and reference ID"",""txn_type"":""credit"",""amount"":15000,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""2255"",""counterparty"":""Unknown UPI Sender"",""date"":""2023-10-27"",""reference_id"":""99880011"",""balance_after"":45230}"
+"Khata XX7744 mein Rs.1,000 credit hua hai via IMPS. Ref: IMPS4455.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction of Rs. 1000 via IMPS to account ending in 7744 with a specific reference ID."",
+  ""txn_type"": ""credit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""7744"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IMPS4455"",
+  ""balance_after"": 15250.50
+}"
+"Credit of Rs.450 received in A/c XX8080 as cashback reward. Date: 2023-10-05. Balance: Rs.3,200.","{""result"":""parsed"",""reason"":""Clear credit transaction with amount, date, account last 4 digits, and balance provided."",""txn_type"":""credit"",""amount"":450,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""8080"",""counterparty"":""Cashback Reward Program"",""date"":""2023-10-05"",""reference_id"":""CB202310058080"",""balance_after"":3200}"
+"Credit alert: Rs.2000 jama hua A/c XX4545 mein cash ke through. Date: 2023-10-05. Balance: Rs.7,800.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a cash credit transaction with specific amount, date, account last 4 digits, and closing balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4545"",
+  ""counterparty"": ""Cash Deposit"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""CASH202310054545"",
+  ""balance_after"": 7800.00
+}"
+"Aapke A/c XX8821 se Rs.3450 debit hua hai via UPI ko Paytm Merchant. Balance Rs.12,550 hai. Ref ID: 998877. Date: 2023-10-25.","{""result"": ""parsed"", ""reason"": ""Clear debit transaction with all standard fields present in SMS"", ""txn_type"": ""debit"", ""amount"": 3450, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8821"", ""counterparty"": ""Paytm Merchant"", ""date"": ""2023-10-25"", ""reference_id"": ""998877"", ""balance_after"": 12550}"
+"Debit alert: Rs.400 nikala gaya A/c XX5656 se ATM se. Location: Mumbai. Date: 2023-10-06. Balance: Rs.2,100.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction alert with amount, account last 4 digits, channel, date, and balance provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 400,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""5656"",
+  ""counterparty"": ""ATM Withdrawal Mumbai"",
+  ""date"": ""2023-10-06"",
+  ""reference_id"": ""ATM231006MUM5656"",
+  ""balance_after"": 2100
+}"
+"Aapke A/c XX9292 se Rs.150 debit hua SMS alert charges ke liye. Date: 2023-10-05. Balance: Rs.4,850.","{""result"":""parsed"",""reason"":""SMS alert charge debit detected with account, amount, date, and balance"",""txn_type"":""debit"",""amount"":150,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""9292"",""counterparty"":""Bank SMS Services"",""date"":""2023-10-05"",""reference_id"":""SMS9292OCT05"",""balance_after"":4850}"
+Aapka OTP for mobile registration hai 776655. Valid for 2 mins.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message mobile registration ke liye OTP hai, koi financial transaction nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP776655"",
+  ""balance_after"": null
+}"
+"Debit alert: Rs.550 nikala gaya A/c XX5858 se ATM se. Location: Chennai. Date: 2023-10-06. Balance: Rs.3,150.","{""result"":""parsed"",""reason"":""ATM debit transaction detected with amount, account last 4 digits, date, and balance."",""txn_type"":""debit"",""amount"":550,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""5858"",""counterparty"":""ATM Chennai"",""date"":""2023-10-06"",""reference_id"":""ATM20231006CHN550"",""balance_after"":3150}"
+"A/c XX1122 se Rs.800 UPI dwara debit hua. Payee: Kirana Store. Date: 2023-10-06. Balance: Rs.5,400. Ref: UPI882910.","{""result"":""parsed"",""reason"":""Transaction details clearly provided with amount, date, channel, and balance."",""txn_type"":""debit"",""amount"":800,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1122"",""counterparty"":""Kirana Store"",""date"":""2023-10-06"",""reference_id"":""UPI882910"",""balance_after"":5400}"
+Rs.350 ATM se nikala XX2121 se. Location: BANGALORE. Shesh: Rs.4650. Ref: ATM44556677.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear ATM withdrawal transaction with amount, location, balance, and reference ID provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 350,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2121"",
+  ""counterparty"": ""ATM BANGALORE"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""ATM44556677"",
+  ""balance_after"": 4650
+}"
+"Dear Customer, Aapka A/c XX9910 balance Rs.2,100.50 hai. Date: 2023-10-22.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message confirms account balance update with specific amount and date."",
+  ""txn_type"": ""balance_alert"",
+  ""amount"": 2100.50,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9910"",
+  ""counterparty"": ""BANK"",
+  ""date"": ""2023-10-22"",
+  ""reference_id"": ""BAL991022OCT"",
+  ""balance_after"": 2100.50
+}"
+"A/c XX9393 se Rs.4500 debit hua IMPS ke through. Beneficiary: Friend. Date: 2023-10-01. Balance: Rs.13,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided with amount, channel, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 4500,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""9393"",
+  ""counterparty"": ""Friend"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""IMPS2310019393"",
+  ""balance_after"": 13500
+}"
+"A/c XX1414 se Rs.9500 UPI debit hua. Payee: Mobile Recharge. Date: 2023-10-05. Balance: Rs.7,600.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified with account, amount, type, channel, payee, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 9500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1414"",
+  ""counterparty"": ""Mobile Recharge"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""UPI231005987654321"",
+  ""balance_after"": 7600.00
+}"
+"Aapke A/c XX2233 mein Rs.10,000 credit hua hai via UPI. Ref: 3344556677.","{""result"":""parsed"",""reason"":""Credit transaction detected via UPI with amount, account last 4 digits, and reference ID."",""txn_type"":""credit"",""amount"":10000,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""2233"",""counterparty"":""Unknown UPI Sender"",""date"":""2023-10-27"",""reference_id"":""3344556677"",""balance_after"":45230}"
+A/c XX3344 se Rs.250.00 debit hua hai as SMS charges for Oct. Ref: SMS441.,"{""result"":""parsed"",""reason"":""SMS se clear debit transaction confirm hua hai with amount, account last 4 digits, aur reference ID."",""txn_type"":""debit"",""amount"":250.00,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""3344"",""counterparty"":""Bank SMS Services"",""date"":""2023-10-15"",""reference_id"":""SMS441"",""balance_after"":12340.50}"
+Aapka OTP for fund transfer is 334455. Valid for 10 mins.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi actual fund transfer ya transaction complete nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP-REQ-998877"",
+  ""balance_after"": null
+}"
+A/c XX2424 mein Rs.4000 credit IMPS se. Sender: FRIEND. Shesh: Rs.9000. Ref: I5566778899.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction details provided with IMPS channel, amount, sender, reference, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 4000,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""2424"",
+  ""counterparty"": ""FRIEND"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""I5566778899"",
+  ""balance_after"": 9000
+}"
+"Aapka account XX3341 balance Rs.1,205.50 hai as of 16-Oct-2023. Thanks for banking with us.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Yeh ek balance alert message hai jo account balance aur date bata raha hai."",
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-16"",
+  ""reference_id"": ""BAL8892001"",
+  ""balance_after"": 1205.50
+}"
+Failed: Rs.500 transfer XX2525 se. Invalid account number. Check details. Ref: FAIL9988.,"{""result"": ""parsed"", ""reason"": ""Transaction failed due to invalid account number as per message"", ""txn_type"": ""failed"", ""amount"": 500, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""2525"", ""counterparty"": ""XX2525"", ""date"": ""2023-10-27"", ""reference_id"": ""FAIL9988"", ""balance_after"": 12500}"
+"Khata XX3535 mein Rs.100 interest credit hua savings account par. Date: 2023-10-05. Balance: Rs.9,100.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message mein interest credit ka clear mention hai, amount, date aur balance after transaction specify kiya gaya hai."",
+  ""txn_type"": ""credit"",
+  ""amount"": 100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3535"",
+  ""counterparty"": ""Bank Interest"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""INT20231005XX3535"",
+  ""balance_after"": 9100.00
+}"
+OTP 334455 hai login ke liye. Secure rakhein. Bank staff kabhi nahi puchega.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf login ke liye OTP verify karne ka hai, isme koi paise ka len-den ya transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP334455LOGIN"",
+  ""balance_after"": null
+}"
+Aapka OTP 441290 hai for adding beneficiary. Kripya ise kisi ko na batayein. Valid for 5 mins.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf beneficiary add karne ke liye OTP verification message hai, koi actual paise ka len-den (transaction) nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP-GEN-8821"",
+  ""balance_after"": null
+}"
+A/c XX4545 mein Rs.3000 credit hua NEFT dwara. Sender: CLIENT PAYMENT. Shesh: Rs.18000. Ref: N99887766.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction via NEFT with all required details like amount, balance, reference ID, and counterparty."",
+  ""txn_type"": ""credit"",
+  ""amount"": 3000,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4545"",
+  ""counterparty"": ""CLIENT PAYMENT"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""N99887766"",
+  ""balance_after"": 18000
+}"
+Rs.150 debit hua XX9191 se. Channel: SMS CHARGES. Shesh: Rs.4850. Ref: CHG112233.,"{""result"":""parsed"",""reason"":""SMS charge debit detected with reference and balance"",""txn_type"":""debit"",""amount"":150,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""9191"",""counterparty"":""SMS CHARGES"",""date"":""2023-10-25"",""reference_id"":""CHG112233"",""balance_after"":4850}"
+"A/c XX5501 se Rs.15,000.00 debit hua hai via NEFT. Ref: N99881. Bal: Rs.5,000. 18-Oct.","{""result"":""parsed"",""reason"":""Transaction details clearly identified with amount, channel, reference, balance and date."",""txn_type"":""debit"",""amount"":15000.00,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""5501"",""counterparty"":""Unknown Beneficiary"",""date"":""2023-10-18"",""reference_id"":""N99881"",""balance_after"":5000.00}"
+A/c XX0202 se Rs.3500 NETBANKING se gaya. Biller: TAX DEPT. Shesh: Rs.12500. Ref: NB11223344.,"{""result"":""parsed"",""reason"":""Clear debit transaction via netbanking with all details provided"",""txn_type"":""debit"",""amount"":3500,""currency"":""INR"",""channel"":""NETBANKING"",""account_last4"":""0202"",""counterparty"":""TAX DEPT"",""date"":""2023-10-27"",""reference_id"":""NB11223344"",""balance_after"":12500}"
+Aapke XX6969 se Rs.1700 CARD se kata. Merchant: ZOMATO. Shesh: Rs.5300. Ref: TXN22334455.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""SMS se clear debit transaction confirm hai, saare details available hain."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1700,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""6969"",
+  ""counterparty"": ""ZOMATO"",
+  ""date"": ""2023-10-25"",
+  ""reference_id"": ""TXN22334455"",
+  ""balance_after"": 5300
+}"
+Aapka OTP 334455 hai registration ke liye. Valid for 10 mins. -Axis Bank. Do not disclose.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf OTP verification ke liye hai, koi paise ka len-den ya transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP334455AXIS"",
+  ""balance_after"": null
+}"
+A/c XX4343 se Rs.5500 NEFT se gaya. Beneficiary: RENT PAYMENT. Shesh: Rs.2000. Ref: N1122334455.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly indicate a NEFT debit with specific amount, beneficiary, balance, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 5500,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4343"",
+  ""counterparty"": ""RENT PAYMENT"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""N1122334455"",
+  ""balance_after"": 2000
+}"
+"A/c XX2288 mein Rs.10,000 credit hua hai. Sender: HDFC Bank. Bal: Rs.25,000. 15-Oct.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, date, balance and sender info"",""txn_type"":""credit"",""amount"":10000,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""2288"",""counterparty"":""HDFC Bank"",""date"":""2023-10-15"",""reference_id"":""FAKE99887766"",""balance_after"":25000}"
+"A/c XX4401 se Rs.25,000.00 debit hua hai via NEFT. Ref: N202311. Balance: Rs.1,200. 15-Oct.","{""result"":""parsed"",""reason"":""NEFT debit transaction detected with amount, reference, date and balance info"",""txn_type"":""debit"",""amount"":25000.00,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""4401"",""counterparty"":""Unknown Beneficiary"",""date"":""2023-10-15"",""reference_id"":""N202311"",""balance_after"":1200.00}"
+Aapka OTP 882104 hai. Isse kisi ke saath share na karein. Valid for 10 mins. Bank of India.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi financial transaction nahi hua."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Bank of India"",
+  ""date"": null,
+  ""reference_id"": ""OTP882104FAKE"",
+  ""balance_after"": null
+}"
+Aapka OTP 556677 hai fund transfer ke liye. Valid for 5 mins. -SBI. Keep it confidential.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi actual fund transfer ya transaction complete nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP556677SBI"",
+  ""balance_after"": null
+}"
+"Alert: Aapke account XX8833 mein Rs.50,000 credit hue hain via NEFT. Ref: N123456789.","{""result"":""parsed"",""reason"":""Credit transaction detected via NEFT with explicit amount and reference"",""txn_type"":""credit"",""amount"":50000,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""8833"",""counterparty"":""Unknown Sender"",""date"":""2023-10-27"",""reference_id"":""N123456789"",""balance_after"":125000}"
+Aapke A/c XX4521 se Rs.1250 debit hua hai UPI ke dwara. Paane wala: RAHUL STORE. Shesh: Rs.4320. Ref: UPI230912X99.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details with amount, channel, counterparty, reference, and balance provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1250,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4521"",
+  ""counterparty"": ""RAHUL STORE"",
+  ""date"": ""2023-09-12"",
+  ""reference_id"": ""UPI230912X99"",
+  ""balance_after"": 4320
+}"
+"Aapke A/c 2219 se Rs.2,000.00 debit hua hai via UPI. Receiver: Zomato. Balance: Rs.15,600. Date 14/10.","{""result"":""parsed"",""reason"":""Debit transaction detected via UPI with clear amount, date, and balance info."",""txn_type"":""debit"",""amount"":2000.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""2219"",""counterparty"":""Zomato"",""date"":""2023-10-14"",""reference_id"":""UPI231014ZOM8892"",""balance_after"":15600.00}"
+"Aapka loan EMI Rs.8,500 A/c XX4412 se auto-debit ho gaya hai. Ref: EMI9921. Baki balance: Rs.12,000.","{""result"":""parsed"",""reason"":""Loan EMI auto-debit notification with clear amount, account, reference, and balance"",""txn_type"":""debit"",""amount"":8500,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""4412"",""counterparty"":""Loan Provider"",""date"":""2023-10-27"",""reference_id"":""EMI9921"",""balance_after"":12000}"
+"Khata XX6622 mein Rs.2,000 credit hua hai. Ref: 88771122. Balance: Rs.9,000.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, reference, and balance info"",""txn_type"":""credit"",""amount"":2000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""6622"",""counterparty"":""Unknown"",""date"":""2023-10-27"",""reference_id"":""88771122"",""balance_after"":9000}"
+"Aapka OTP 991122 hai for transaction of Rs.5,000. Do not share this OTP. Bank alert.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message contains OTP aur transaction amount mention hai, lekin transaction successful hua ya failed, ye confirm nahi hai. Sirf OTP generate hone ka alert lag raha hai."",
+  ""txn_type"": null,
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": null,
+  ""counterparty"": ""Unknown"",
+  ""date"": null,
+  ""reference_id"": ""OTP991122GEN"",
+  ""balance_after"": null
+}"
+Rs.15000 credit hua XX3434 mein. Sender: FATHER. Shesh: Rs.16200. Ref: UPI11223344.,"{""result"":""parsed"",""reason"":""Credit transaction detected with sender, amount, reference and balance info"",""txn_type"":""credit"",""amount"":15000,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""3434"",""counterparty"":""FATHER"",""date"":""2023-10-25"",""reference_id"":""UPI11223344"",""balance_after"":16200}"
+A/c XX7711 se Rs.800 debit hua hai for Monthly Maintenance. Ref: MAINT01.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit instruction with account number, amount, purpose, and reference ID found in the message."",
+  ""txn_type"": ""debit"",
+  ""amount"": 800,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""Bank Maintenance Dept"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""MAINT01"",
+  ""balance_after"": 45200
+}"
+A/c XX8811 se Rs.100 debit hua hai as Quarterly Service Charge. Ref: SVC01.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction with account number, amount, purpose, and reference ID mentioned."",
+  ""txn_type"": ""debit"",
+  ""amount"": 100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8811"",
+  ""counterparty"": ""Bank Service Charge"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""SVC01"",
+  ""balance_after"": 45230.50
+}"
+"Aapke account XX4433 mein Rs.25,000 credit hua hai. Ref: 11992288.","{""result"":""parsed"",""reason"":""Credit transaction detected with amount, reference, and masked account number."",""txn_type"":""credit"",""amount"":25000,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":""4433"",""counterparty"":""Unknown Sender"",""date"":""2023-10-27"",""reference_id"":""11992288"",""balance_after"":125000}"
+"Aapke A/c XX7733 se Rs.2,200 debit hua hai via ATM. Ref: ATM4433. Date: 18-Oct.","{""result"":""parsed"",""reason"":""ATM debit transaction detected with amount, date, and reference ID"",""txn_type"":""debit"",""amount"":2200,""currency"":""INR"",""channel"":""ATM"",""account_last4"":""7733"",""counterparty"":""ATM Withdrawal"",""date"":""2023-10-18"",""reference_id"":""ATM4433"",""balance_after"":45800}"
+Aapka OTP for password change hai 990011. Kripya share na karein.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf password change ke liye OTP hai, koi financial transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP990011"",
+  ""balance_after"": null
+}"
+"Credit alert: Rs.3000 jama hua A/c XX4455 mein cash deposit ke through. Date: 2023-10-05. Balance: Rs.9,800.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit alert with amount, account last 4 digits, date, transaction type (cash deposit), and balance provided."",
+  ""txn_type"": ""credit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Cash Deposit"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""CASH202310054455"",
+  ""balance_after"": 9800.00
+}"
+"Aapke A/c XX3321 mein Rs.10,000 refund credit hua hai. Ref: RF9910. Bal: Rs.15,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a refund credit of Rs.10,000 to account ending in 3321 with reference ID RF9910 and updated balance."",
+  ""txn_type"": ""refund"",
+  ""amount"": 10000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""Merchant Services"",
+  ""date"": ""2023-10-25"",
+  ""reference_id"": ""RF9910"",
+  ""balance_after"": 15500
+}"
+"A/c XX4488 se Rs.3,000 debit hua hai for Loan Repayment. Ref: LN001.","{""result"":""parsed"",""reason"":""Clear debit instruction with amount, account last 4 digits, purpose and reference ID"",""txn_type"":""debit"",""amount"":3000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""4488"",""counterparty"":""Loan Repayment"",""date"":""2023-10-27"",""reference_id"":""LN001"",""balance_after"":45200}"
+"A/c XX6611 mein Rs.1,500 credit hua hai via NEFT. Ref: N1123. Bal: Rs.6,400. 16-Oct.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified with amount, type, channel, reference, balance, and date."",
+  ""txn_type"": ""credit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""6611"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-16"",
+  ""reference_id"": ""N1123"",
+  ""balance_after"": 6400.00
+}"
+Kripya apna KYC update karein varna A/c XX1123 block ho jayega. Branch visit karein.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek informational alert hai KYC update ke liye, koi financial transaction nahi hua."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1123"",
+  ""counterparty"": ""Bank Branch"",
+  ""date"": null,
+  ""reference_id"": ""KYC-REMINDER-9988"",
+  ""balance_after"": null
+}"
+Aapke XX5566 mein Rs.200 refund aaya hai. Reason: CANCELLED ORDER. Shesh: Rs.3400. Ref: REF12345.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Refund notification detected with amount, reason, balance, and reference ID."",
+  ""txn_type"": ""refund"",
+  ""amount"": 200,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""Merchant Refund"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""REF12345"",
+  ""balance_after"": 3400
+}"
+"Dear Customer, aapka account XX6677 freeze kar diya gaya hai. Kripya branch visit karein.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message account freeze hone ki jaankari de raha hai, koi financial transaction nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""Bank Branch"",
+  ""date"": null,
+  ""reference_id"": ""FZ-998877"",
+  ""balance_after"": null
+}"
+"Dear User, aapka account XX7722 mein Rs.1,200 credit hua hai. Ref: 665544.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a credit transaction of Rs. 1,200 to account ending in 7722 with a reference number."",
+  ""txn_type"": ""credit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7722"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""665544"",
+  ""balance_after"": 45300.50
+}"
+Alert: Aapke card XX3344 par Rs.1200 ka transaction failed ho gaya hai. Reason: Insufficient funds. Please try again.,"{""result"":""parsed"",""reason"":""Card transaction failure alert detected with specific amount and reason"",""txn_type"":""failed"",""amount"":1200,""currency"":""INR"",""channel"":""CARD"",""account_last4"":null,""counterparty"":""Unknown Merchant"",""date"":""2023-10-27"",""reference_id"":""FAIL99887766"",""balance_after"":null}"
+Rs.6000 credit hua XX3535 mein. Source: SALARY. Shesh: Rs.26000. Ref: SAL123456.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Credit transaction detected with salary source, reference ID, and updated balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 6000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3535"",
+  ""counterparty"": ""SALARY"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""SAL123456"",
+  ""balance_after"": 26000
+}"
+OTP 559921 hai registration ke liye. Valid for 10 mins. Do not share with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf registration ke liye OTP message hai, koi financial transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP559921"",
+  ""balance_after"": null
+}"
+"Credit alert: Rs.3000 jama hua A/c XX4747 mein cheque deposit ke through. Date: 2023-10-05. Balance: Rs.11,800.","{""result"":""parsed"",""reason"":""Credit transaction detected via cheque deposit with clear amount, date, and balance."",""txn_type"":""credit"",""amount"":3000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""4747"",""counterparty"":""Cheque Deposit"",""date"":""2023-10-05"",""reference_id"":""CHQ987654321"",""balance_after"":11800}"
+"Alert: Aapke A/c XX1101 mein Rs.2,500 credit hua hai via IMPS. Ref: I1122. Bal: Rs.8,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction alert with amount, channel, reference, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 2500,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""1101"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""I1122"",
+  ""balance_after"": 8000
+}"
+Aapka OTP 991827 hai login ke liye. Valid for 10 mins. -ICICI Bank. Do not share.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf login ke liye OTP hai, koi paise ka len-den ya transaction involve nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP991827"",
+  ""balance_after"": null
+}"
+"A/c XX4477 se Rs.1,100 debit hua hai. Ref: 778899. Balance check karein.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction with specific amount, reference ID, and account last 4 digits."",
+  ""txn_type"": ""debit"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4477"",
+  ""counterparty"": ""Unknown Merchant"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""778899"",
+  ""balance_after"": 45230.50
+}"
+"Aapke A/c XX3310 se Rs.450.00 debit hua hai via UPI. Receiver: Jio. Bal: Rs.3,100. 20/10.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction with amount, channel, receiver, date, and balance details."",
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3310"",
+  ""counterparty"": ""Jio"",
+  ""date"": ""2023-10-20"",
+  ""reference_id"": ""UPI23102099887766"",
+  ""balance_after"": 3100.00
+}"
+Balance alert: Aapke XX9090 mein kul Rs.9500 hai. Last txn: Credit Rs.500.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message contains explicit balance alert and details of the last credit transaction."",
+  ""txn_type"": ""balance_alert"",
+  ""amount"": 9500,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9090"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""BAL-ALERT-8821"",
+  ""balance_after"": 9500
+}"
+"Debit alert: Rs.650 nikala gaya ATM se A/c XX8899. Location: Delhi. Date: 2023-10-06. Balance: Rs.4,100.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction details provided with amount, channel, account last 4 digits, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 650,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""ATM Delhi"",
+  ""date"": ""2023-10-06"",
+  ""reference_id"": ""ATM2310068899"",
+  ""balance_after"": 4100
+}"
+Mandate active XX4747 par. Rs.800 monthly. Beneficiary: GYM MEMBERSHIP. Start: 01-Nov.,"{""result"":""parsed"",""reason"":""Mandate activation detected for monthly gym membership payment"",""txn_type"":""mandate"",""amount"":800,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""4747"",""counterparty"":""GYM MEMBERSHIP"",""date"":""2023-11-01"",""reference_id"":""MAND882910XX"",""balance_after"":45200}"
+A/c XX5757 se Rs.300 UPI se gaya. Paane wala: CHAI WALA. Shesh: Rs.1700. Ref: UPI22446688.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified: debit of 300 INR via UPI from account ending 5757 to CHAI WALA with reference UPI22446688 and closing balance 1700."",
+  ""txn_type"": ""debit"",
+  ""amount"": 300,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5757"",
+  ""counterparty"": ""CHAI WALA"",
+  ""date"": ""2023-10-25"",
+  ""reference_id"": ""UPI22446688"",
+  ""balance_after"": 1700
+}"
+"A/c XX1234 se Rs.15,000 debit hua hai via NetBanking. Ref: NB990011. Bal: Rs.2,100.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified with account, amount, channel, reference, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 15000,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""1234"",
+  ""counterparty"": ""NetBanking Payment"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""NB990011"",
+  ""balance_after"": 2100
+}"
+"A/c XX5512 se Rs.1,200.00 debit hua hai via Card payment at Reliance Digital. Bal: Rs.9,400.","{""result"":""parsed"",""reason"":""Transaction details clearly mentioned with account, amount, channel, merchant and balance"",""txn_type"":""debit"",""amount"":1200.00,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""5512"",""counterparty"":""Reliance Digital"",""date"":""2023-10-25"",""reference_id"":""CARD987654321"",""balance_after"":9400.00}"
+Aapka standing instruction of Rs.2000 execute hua A/c XX6677 se. Payee: LIC Premium. Date: 2023-10-01.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Standing instruction execute hua hai jo ek automated debit transaction hai."",
+  ""txn_type"": ""mandate"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""SI9988776655"",
+  ""balance_after"": 45320.50
+}"
+"A/c XX1010 se Rs.25000 NEFT debit hua. Beneficiary: Car Loan EMI. Date: 2023-10-05. Balance: Rs.1,200.","{""result"":""parsed"",""reason"":""NEFT debit transaction detected with clear amount, date, and balance info"",""txn_type"":""debit"",""amount"":25000,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""1010"",""counterparty"":""Car Loan EMI"",""date"":""2023-10-05"",""reference_id"":""NEFT23100500998877"",""balance_after"":1200}"
+Balance alert: XX2626 mein kul Rs.32000 hai. Last update: 12-Sep-2023 14:30.,"{""result"":""parsed"",""reason"":""Balance alert message detected with account last 4 digits and total amount"",""txn_type"":""balance_alert"",""amount"":32000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""2626"",""counterparty"":null,""date"":""2023-09-12"",""reference_id"":""BALUPD1209231430"",""balance_after"":32000}"
+"Mandatory debit of Rs.150 towards SMS charges from A/c XX7788. Date: 2023-10-05. Balance: Rs.2,350.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear debit transaction for SMS charges with account, amount, date, and balance details provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""Bank SMS Services"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""SMS202310057788"",
+  ""balance_after"": 2350.00
+}"
+Aapka OTP for login hai 445566. Kripya ise secret rakhein.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message sirf login ke liye OTP hai, koi financial transaction ya bank alert nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP-445566-FAKE"",
+  ""balance_after"": null
+}"
+Aapke card XX9090 par international transaction of Rs.2500 hua hai. Location: UK. Date: 2023-10-04.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message confirms a specific debit transaction on a card with amount, date, and location details."",
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": null,
+  ""counterparty"": ""International Merchant UK"",
+  ""date"": ""2023-10-04"",
+  ""reference_id"": ""INTL-TXN-9090-UK-001"",
+  ""balance_after"": 47500.00
+}"
+"A/c XX4646 se Rs.6000 debit hua NETBANKING se. Beneficiary: Vendor Payment. Date: 2023-10-03. Balance: Rs.19,200.","{""result"":""parsed"",""reason"":""Clear debit transaction details provided with amount, date, channel, and balance."",""txn_type"":""debit"",""amount"":6000,""currency"":""INR"",""channel"":""NETBANKING"",""account_last4"":""4646"",""counterparty"":""Vendor Payment"",""date"":""2023-10-03"",""reference_id"":""NB2310039876"",""balance_after"":19200}"
+"A/c XX8876 mein Rs.450.00 refund credit hua hai for failed transaction. Ref: RFN99812. Bal: Rs.3,400.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear refund credit message with amount, reference ID, and balance provided"",
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8876"",
+  ""counterparty"": ""Merchant Refund"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""RFN99812"",
+  ""balance_after"": 3400.00
+}"
+Mandate activate hua XX7788 par. Amount: Rs.500 monthly. Beneficiary: ELECTRIC BOARD. Start date: 01-Oct.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Mandate activation notification detected with specific amount, beneficiary, and start date."",
+  ""txn_type"": ""mandate"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""ELECTRIC BOARD"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""MAND-XX7788-OCT23"",
+  ""balance_after"": null
+}"
+"A/c XX8812 mein Rs.1,200 credit hua hai via UPI. Sender: Rahul Verma. Bal: Rs.3,400. 13-Oct.","{""result"":""parsed"",""reason"":""Transaction details clearly provided with amount, type, channel, sender, date, and balance."",""txn_type"":""credit"",""amount"":1200,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""8812"",""counterparty"":""Rahul Verma"",""date"":""2023-10-13"",""reference_id"":""UPI23101300998877"",""balance_after"":3400}"
+"Alert: Aapke A/c 7712 mein Rs.1,20,000 credit hua hai via NEFT. Ref: N2300122. Check balance in app.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Clear credit transaction alert with amount, channel, reference ID and account details."",
+  ""txn_type"": ""credit"",
+  ""amount"": 120000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""N2300122"",
+  ""balance_after"": 145000.00
+}"
+"Khata XX2020 mein Rs.500 interest credit hua. Date: 2023-10-05. Balance: Rs.10,500. Ref: INTQ323.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message mein interest credit ka clear mention hai, amount, date, balance aur reference ID provide ki gayi hai."",
+  ""txn_type"": ""credit"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2020"",
+  ""counterparty"": ""Bank Interest"",
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""INTQ323"",
+  ""balance_after"": 10500
+}"
+"Khata XX1133 mein Rs.2,500 credit hua hai via UPI. Ref: 88776655.","{""result"":""parsed"",""reason"":""Message clearly indicates a credit transaction with amount, channel, reference ID, and partial account number."",""txn_type"":""credit"",""amount"":2500,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1133"",""counterparty"":""Unknown UPI Sender"",""date"":""2023-10-27"",""reference_id"":""88776655"",""balance_after"":15750.00}"
+"Khata XX7782 mein Rs.2,500 credit hua hai via UPI. Sender: Priya Singh. Avail Bal: Rs.18,900.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly identified: credit amount, channel, sender, and balance provided."",
+  ""txn_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7782"",
+  ""counterparty"": ""Priya Singh"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""UPI23102799887766"",
+  ""balance_after"": 18900.00
+}"
+Aapka OTP 847291 hai. Isse kisi ke saath share na karein. Bank kabhi bhi OTP nahi mangta.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf OTP verification message hai, koi financial transaction nahi hua."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""OTP847291FAKE"",
+  ""balance_after"": null
+}"
+"Kripya dhyan dein, aapka A/c XX1010 temporarily freeze kar diya gaya hai. KYC update ke liye branch aayein.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh message account freeze aur KYC update ke baare mein hai, koi financial transaction nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1010"",
+  ""counterparty"": ""Bank Branch"",
+  ""date"": null,
+  ""reference_id"": ""FRZ-KYC-998877"",
+  ""balance_after"": null
+}"
+"A/c XX1313 se Rs.700 debit hua UPI se. Payee: Food Delivery. Date: 2023-10-05. Balance: Rs.3,400.","{""result"":""parsed"",""reason"":""Clear debit transaction details provided with amount, date, channel, and balance."",""txn_type"":""debit"",""amount"":700,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1313"",""counterparty"":""Food Delivery"",""date"":""2023-10-05"",""reference_id"":""UPI231005009821"",""balance_after"":3400}"
+"Khata XX4400 mein Rs.3,000 credit hua hai. Ref: 12123434. Bal: Rs.15,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message mein clear credit transaction, amount, reference ID aur balance after mention hai."",
+  ""txn_type"": ""credit"",
+  ""amount"": 3000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4400"",
+  ""counterparty"": ""Unknown"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""12123434"",
+  ""balance_after"": 15000
+}"
+"Khata XX2219 mein Rs.20,000 credit hua hai via IMPS. Ref: IMPS001. Bal: Rs.45,000.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly states a credit transaction of Rs. 20,000 via IMPS with reference ID and closing balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 20000,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""2219"",
+  ""counterparty"": ""Unknown Sender"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""IMPS001"",
+  ""balance_after"": 45000
+}"
+Mandate deduct hua XX8787 se. Rs.2000. Beneficiary: MUTUAL FUND. Shesh: Rs.15000. Ref: MND123.,"{""result"":""parsed"",""reason"":""Mandate deduction confirmed with amount, beneficiary, and reference ID."",""txn_type"":""mandate"",""amount"":2000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""8787"",""counterparty"":""MUTUAL FUND"",""date"":""2023-10-25"",""reference_id"":""MND123"",""balance_after"":15000}"
+"Khata XX9012 mein Rs.5,000 credit hua hai 12-Oct-2023 ko. Sender: Rajesh Kumar. Avail Bal: Rs.12,400.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly describes a credit transaction with amount, date, sender, and balance."",
+  ""txn_type"": ""credit"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""Rajesh Kumar"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""FAKE882910XX"",
+  ""balance_after"": 12400
+}"
+Khata XX6868 mein Rs.1500 refund aaya. Reason: DUPLICATE CHARGE. Shesh: Rs.11500. Ref: REF4455.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Refund transaction detected with specific amount, reason, reference ID, and closing balance mentioned in Hinglish."",
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6868"",
+  ""counterparty"": ""Khata Merchant"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""REF4455"",
+  ""balance_after"": 11500.00
+}"
+Alert: A/c XX2424 par Rs.8000 ka mandate set hua hai. Payee: Insurance Premium. Date: 2023-10-10.,"{""result"":""parsed"",""reason"":""Mandate setup alert detected for insurance premium"",""txn_type"":""mandate"",""amount"":8000,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""2424"",""counterparty"":""Insurance Premium"",""date"":""2023-10-10"",""reference_id"":""MAND987654321"",""balance_after"":null}"
+"A/c XX3312 se Rs.250.00 debit hua hai for SMS charges. Date: 15/10/23. Balance: Rs.8,120.45.","{
+  ""result"": ""parsed"",
+  ""reason"": ""SMS charges debit transaction detected with account number, amount, date, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""Bank SMS Service"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""SMS202310153312"",
+  ""balance_after"": 8120.45
+}"
+"A/c XX9191 se Rs.3500 debit hua IMPS ke through. Beneficiary: Rent Payment. Date: 2023-10-01. Balance: Rs.11,200.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction details clearly specified including amount, date, channel, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 3500,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""9191"",
+  ""counterparty"": ""Rent Payment"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""IMPS2310019191"",
+  ""balance_after"": 11200
+}"
+Alert: Aapke A/c XX3366 mein Rs.500 credit hua hai as Cashback. Ref: CB112.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Message confirms a credit transaction of Rs.500 as cashback to account ending in 3366 with reference CB112."",
+  ""txn_type"": ""credit"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3366"",
+  ""counterparty"": ""Cashback Provider"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""CB112"",
+  ""balance_after"": 12500
+}"
+Rs.2500 credit hua XX3232 mein. Source: INTEREST. Shesh: Rs.50500. Ref: INT12345678.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Credit transaction detected with interest source, amount, reference ID, and closing balance provided."",
+  ""txn_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3232"",
+  ""counterparty"": ""INTEREST"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""INT12345678"",
+  ""balance_after"": 50500.00
+}"
+"Aapne A/c XX6767 se Rs.5000 NEFT bheja. Beneficiary: Family Member. Date: 2023-10-06. Balance: Rs.18,900.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly describes a completed NEFT debit transaction with all required details like amount, date, beneficiary, and balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""6767"",
+  ""counterparty"": ""Family Member"",
+  ""date"": ""2023-10-06"",
+  ""reference_id"": ""NEFT231006009821"",
+  ""balance_after"": 18900
+}"
+A/c XX9911 se Rs.600 debit hua hai for Utility Bill. Ref: UTIL001.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction clearly identified as a debit for utility bill with specific account, amount, and reference ID."",
+  ""txn_type"": ""debit"",
+  ""amount"": 600,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9911"",
+  ""counterparty"": ""Utility Bill Provider"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""UTIL001"",
+  ""balance_after"": 14500
+}"
+Aapke A/c XX8921 se Rs.1500 UPI dwara debit hua. Paane wala: Rahul Sharma. Baki rashi Rs.4350.,"{""result"": ""parsed"", ""reason"": ""Standard debit SMS format with clear amount, channel, counterparty, and balance."", ""txn_type"": ""debit"", ""amount"": 1500, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8921"", ""counterparty"": ""Rahul Sharma"", ""date"": ""2023-10-25"", ""reference_id"": ""REF987654321"", ""balance_after"": 4350}"
+Aapke A/c XX4921 se Rs.1500 UPI dwara nikala gaya. Paane wala: Rahul Sharma. Baki rashi Rs.24500 hai.,"{""result"": ""parsed"", ""reason"": ""Clear debit transaction with amount, channel, counterparty, and balance provided."", ""txn_type"": ""debit"", ""amount"": 1500, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4921"", ""counterparty"": ""Rahul Sharma"", ""date"": ""2023-10-27"", ""reference_id"": ""UPI2310278990"", ""balance_after"": 24500}"
+Khata XX8899 mein Rs.5000 credit hua hai NEFT se. Bhejne wala: SALARY CORP. Shesh: Rs.15400. Ref: N230912001.,"{""result"":""parsed"",""reason"":""Credit transaction detected via NEFT with clear amount, counterparty, reference, and balance."",""txn_type"":""credit"",""amount"":5000,""currency"":""INR"",""channel"":""NEFT"",""account_last4"":""8899"",""counterparty"":""SALARY CORP"",""date"":""2023-09-12"",""reference_id"":""N230912001"",""balance_after"":15400}"
+"A/c XX7070 se Rs.12000 debit hua NETBANKING ke through. Beneficiary: School Fees. Date: 2023-10-03. Balance: Rs.8,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message clearly indicates a debit transaction with amount, date, channel, beneficiary, and balance details."",
+  ""txn_type"": ""debit"",
+  ""amount"": 12000,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""7070"",
+  ""counterparty"": ""School Fees"",
+  ""date"": ""2023-10-03"",
+  ""reference_id"": ""NB231003707012K"",
+  ""balance_after"": 8500
+}"
+"Warning: Aapka A/c XX4432 se Rs.10,000 debit hone ka attempt hua hai. Agar aapne nahi kiya toh report karein.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message mein 'attempt' likha hai, isliye confirm nahi ki transaction successful hua ya failed. Specific status clear nahi hai."",
+  ""txn_type"": null,
+  ""amount"": 10000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4432"",
+  ""counterparty"": ""Unknown"",
+  ""date"": null,
+  ""reference_id"": ""ATT99887766"",
+  ""balance_after"": null
+}"

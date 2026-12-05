@@ -1,0 +1,2871 @@
+enhanced_prompt,enhanced_completion
+"I am investigating a credit reporting discrepancy where a paid debt still appears. This SMS confirms the payment. Parse it into a JSON object to extract the payment details for the dispute file:
+
+""Payment Received: Rs. 15,000.00 debited from A/C XX2211 to 'CreditCard Bill' on 28-10-2023. Ref: CC998877. Balance: Rs. 5,000.00.""
+
+Return the JSON object with 'counterparty' as 'CreditCard Bill' and 'channel' as 'NETBANKING' or 'OTHER'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""CreditCard Bill"",
+  ""date"": ""2023-10-28"",
+  ""reference_id"": ""CC998877"",
+  ""balance_after"": 5000.00
+}
+```"
+"A/c XX2210 debited for ₹450.00 on 2023-11-12. Ref: UPI-8871. To: milk-store@fakeupi. Bal: ₹12,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""milk-store@fakeupi"",
+  ""date"": ""2023-11-12"",
+  ""reference_id"": ""UPI-8871"",
+  ""balance_after"": 12400.00
+}"
+"A/c XX6677: ₹1,00,000.00 credited via NEFT from Corporate Ltd. Ref: NEFT443322. Bal: ₹2,10,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""Corporate Ltd"",
+  ""date"": null,
+  ""reference_id"": ""NEFT443322"",
+  ""balance_after"": 210000.00
+}"
+"OTP for your transaction of Rs. 1,200 is 445566. Do not share this with anyone. Valid for 10 mins.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP notification, not a transaction confirmation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Convert the following SMS regarding a failed transaction into the required JSON format. Since the transaction failed, ensure the txn_type is 'failed' and the amount reflects the attempted value, while balance_after remains null if not explicitly stated:
+
+""ALERT: Transaction of INR 3,200.50 failed for A/C XX9912 via CARD at Myntra on 22-Sep-2023. Ref: FAIL889900. Reason: Insufficient funds. Current Balance: Rs.450.00. -ICICI Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3200.50,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""9912"",
+  ""counterparty"": ""Myntra"",
+  ""date"": ""2023-09-22"",
+  ""reference_id"": ""FAIL889900"",
+  ""balance_after"": 450.00
+}
+```"
+"Reviewing digital credit operations, I encountered this e-contract funding alert. Parse the SMS into a JSON object, extracting the loan disbursement amount and the reference ID:
+
+""Loan Disbursed: Rs. 1,00,000.00 credited to A/C XX9900 from 'QuickLoan FinTech' on 25-10-2023. Ref: LN556677. Balance: Rs. 1,02,300.50.""
+
+Output a single valid JSON object with 'txn_type' as 'credit' and 'channel' as 'NETBANKING'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""QuickLoan FinTech"",
+  ""date"": ""2023-10-25"",
+  ""reference_id"": ""LN556677"",
+  ""balance_after"": 102300.50
+}
+```"
+"A/c XX8811 credited for ₹5,000.00 via UPI from rahul.v@fakeupi. Ref: 30099887766. Date: 2023-11-15.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8811"",
+  ""counterparty"": ""rahul.v@fakeupi"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""30099887766"",
+  ""balance_after"": null
+}"
+"A/c XX9901 debited by ₹12,000.00 on 2023-11-05 via IMPS to Mr. Amit Verma. Ref: IMPS99102. Bal: ₹45,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""9901"",
+  ""counterparty"": ""Mr. Amit Verma"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""IMPS99102"",
+  ""balance_after"": 45000.00
+}"
+"As a financial advisor accustomed to restructuring complex consumer debt, I need to parse a chaotic stream of Indian banking notifications to isolate actual cash flow events from promotional noise. Here is a raw SMS: 'URGENT: Your A/c XX8821 is debited Rs. 45,000.00 via NEFT to RAJESH KUMAR on 12-Oct for loan repayment. Ref: N229988. Avail bal: Rs. 1,20,500.50.' Extract the transaction details into a strict JSON object with fields for result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, and balance_after, ensuring no PII is exposed and amounts follow Indian formatting.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 45000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""RAJESH KUMAR"",
+  ""date"": ""2024-10-12"",
+  ""reference_id"": ""N229988"",
+  ""balance_after"": 120500.50
+}"
+"Dear Customer, your loan application for ₹5,00,000 has been pre-approved. Click here to apply.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a loan pre-approval notification, not a financial transaction record."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Read this Hindi SMS about a failed UPI transaction and generate the corresponding JSON. Set result to 'parsed', txn_type to 'failed', and ensure the reason for failure is not included in the JSON fields unless it's the specific 'reason' for the 'uncertain/not_transaction' classification:
+
+""विफल: XX6655 से Rs.300.00 का UPI भुगतान FAIL हुआ। व्यापारी: TEZPAY. दिनांक: 12-12-2023। संदर्भ: UPIFAIL001। -Paytm Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 300.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""TEZPAY"",
+  ""date"": ""2023-12-12"",
+  ""reference_id"": ""UPIFAIL001"",
+  ""balance_after"": null
+}
+```"
+"Your NetBanking transfer of INR 25,000 to A/c XX1122 (Suresh Iyer) was successful. Ref: NB776655. Date: 2023-10-11.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""Suresh Iyer"",
+  ""date"": ""2023-10-11"",
+  ""reference_id"": ""NB776655"",
+  ""balance_after"": null
+}"
+Congrats! You've won a cashback of ₹500 on your last purchase. Click here to claim: http://fake-rewards-link.com,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a promotional cashback offer with a link, not a record of a completed financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your OTP for the transaction of Rs. 5000.00 at Amazon is 449201. Do not share this OTP with anyone.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": null,
+  ""counterparty"": ""Amazon"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"I am advising a client on credit scoring and need to log this recent activity. Parse this SMS about a card transaction into a JSON object. Ensure the 'counterparty' captures the merchant name exactly as written:
+
+""Card Transaction: Rs. 1,250.50 debited from Card XX4455 at 'Starbucks Express' on 20-10-2023. Ref: POS776655. Balance: Rs. 34,500.00.""
+
+The output must be a single valid JSON object with 'channel' set to 'CARD' and 'currency' as 'INR'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1250.50,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Starbucks Express"",
+  ""date"": ""2023-10-20"",
+  ""reference_id"": ""POS776655"",
+  ""balance_after"": 34500.00
+}
+```"
+"A/c XX2244 debited for ₹450.00. Ref: 556677. Balance: ₹1,200.00. Date: 2023-12-01.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2244"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""556677"",
+  ""balance_after"": 1200.00
+}"
+"Parse this IMPS credit transaction SMS into JSON. Ensure the channel is 'IMPS', the counterparty is extracted verbatim, and the Indian numbering format (lakhs) is converted to a float for the amount:
+
+""Credit Alert: Rs.1,50,000.00 credited to A/C XX4455 via IMPS from PRIYA SHARMA on 03-Dec-2023. Ref: IMPS99887766. Balance: Rs.2,10,500.00. -Union Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 150000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""PRIYA SHARMA"",
+  ""date"": ""2023-12-03"",
+  ""reference_id"": ""IMPS99887766"",
+  ""balance_after"": 210500.00
+}"
+"Drawing on my experience with healthcare cost planning, I must differentiate between critical medical payment alerts and routine banking OTPs to prevent billing errors. Process this notification: 'Your SBI Card XX4499 bill of Rs. 12,500 is due on 25th. Min due Rs. 625. Pay now to avoid late fees.' If this is not a direct transaction event, mark it as 'not_transaction' with a clear reason in the JSON output, setting all transaction-specific fields like amount and channel to null as per our data schema.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Bill payment due reminder, not a completed transaction event"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"As a compliance officer reviewing account opening reforms, I need to parse this initial funding notification. Convert the SMS into a JSON object, identifying the source of funds and the amount:
+
+""Welcome: Rs. 5,000.00 credited to your new A/C XX4433 via Cash Deposit at Branch on 01-11-2023. Ref: CASH1122. Balance: Rs. 5,000.00.""
+
+Ensure the JSON output uses 'channel' as 'OTHER' (for cash deposit) and 'txn_type' as 'credit'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4433"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""CASH1122"",
+  ""balance_after"": 5000.00
+}"
+"Dear user, your EMI of ₹8,500 for Loan A123456 will be debited from a/c XX9902 on 05-Nov-2023.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9902"",
+  ""counterparty"": ""Loan A123456"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""A123456"",
+  ""balance_after"": null
+}"
+"Dear Customer, your credit card bill for ₹15,400 is due on 2023-10-25. Please pay to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a bill due date reminder, not a record of a completed financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9981 balance alert: Your current balance is ₹4,50,000.00 as of 2023-11-14.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9981"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-14"",
+  ""reference_id"": null,
+  ""balance_after"": 450000.00
+}"
+Congratulations! You have won a cashback of ₹500 in your wallet for using UPI. Check offer details in app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a promotional notification about a cashback offer, not a record of a specific financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX1029 credited with ₹500.00 on 2023-11-01. Refund from zomato@fakeupi. Ref: REF112233.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1029"",
+  ""counterparty"": ""zomato@fakeupi"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""REF112233"",
+  ""balance_after"": null
+}"
+"Analyzing banking desbureaucratization, I found this notification about a simplified account credit. Parse the SMS into a JSON object to verify the amount and the date:
+
+""Credit Alert: Rs. 2,500.00 credited to A/C XX3344 from 'Govt Subsidy' on 10-11-2023. Ref: GOV112233. Balance: Rs. 15,000.50.""
+
+Ensure the JSON output has 'txn_type' as 'credit' and 'counterparty' as 'Govt Subsidy'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""Govt Subsidy"",
+  ""date"": ""2023-11-10"",
+  ""reference_id"": ""GOV112233"",
+  ""balance_after"": 15000.50
+}"
+"UPI: ₹450.00 sent to chai-point@fakebank. Ref: 3001224455. A/c XX5567. Bal: ₹1,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5567"",
+  ""counterparty"": ""chai-point@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""3001224455"",
+  ""balance_after"": 1200.00
+}"
+"Working on financial inclusion metrics, I need to verify how our system handles diverse notification formats. Parse the following Hindi bank SMS into a standardized JSON structure. Identify if it's a debit, credit, or non-transaction, and extract the relevant details like the UPI VPA and amount:
+
+""Suvichar: Aapke khaate XX7712 se Rs. 250.50 kata gaya hai UPI ke dwara 'KiranaStore@paytm' ko. Date: 20/10/2023. Shesh raashi: Rs. 5,400.00. Ref: UPI112233.""
+
+Return only the JSON object with fields: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 250.50,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""KiranaStore@paytm"",
+  ""date"": ""2023-10-20"",
+  ""reference_id"": ""UPI112233"",
+  ""balance_after"": 5400.00
+}"
+"Reviewing member account management protocols, I need to classify this notification. Is it a transaction or a promotional message? Parse the following SMS into a JSON object. If it is not a transaction, set all transaction-specific fields to null and provide a brief reason:
+
+""Dear Member, your Credit Card bill for A/C XX9911 is due. Minimum Due: Rs. 2,500.00 by 25-Oct-2023. Total Outstanding: Rs. 45,000.00. Pay now to avoid interest.""
+
+Return the JSON object with 'result' as 'not_transaction' and the appropriate null values.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Credit card bill due reminder, no transaction occurred"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Your A/c XX5566 balance is ₹12,400.50 as of 2023-12-01. Thank you for banking with us.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-01"",
+  ""reference_id"": null,
+  ""balance_after"": 12400.50
+}"
+"A/c XX1102: Your UPI mandate of ₹2,999 for Netflix (netflix@fakebank) is scheduled for 2023-11-01. Ensure sufficient funds.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""netflix@fakebank"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"My expertise in consigned loans requires precise parsing of payroll deduction notices. Here is a text: 'Salary credited Rs. 45,000 to XX8899. Immediately debited Rs. 5,000 for Loan Repayment. Net Balance Rs. 40,000.' Create a JSON object that captures the net effect or separates the events if the schema allows only one; if one event, prioritize the final balance state, marking the result as 'parsed' with the correct final balance_after.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.0,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""Loan Repayment"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 40000.0
+}
+```"
+"NetBanking: Transfer of INR 25,000 to S.K. Gupta (A/c XX5510) successful. Ref: NB77120. Date: 2023-11-08","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""5510"",
+  ""counterparty"": ""S.K. Gupta"",
+  ""date"": ""2023-11-08"",
+  ""reference_id"": ""NB77120"",
+  ""balance_after"": null
+}"
+"Evaluate this potential phishing SMS. Classify it as 'not_transaction' with a reason citing suspicious content or lack of official formatting, and ensure all data fields are null:
+
+""URGENT: Your A/C XX9999 is blocked. Click http://fake-link.com to verify details and unblock immediately. Enter OTP 123456. -Bank Alert""","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Suspicious phishing content with unofficial link and OTP request"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"A/c XX7788: ₹1,000.00 credited. Ref: 445566. Bal: ₹11,000.00. (Note: This is a test msg)","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7788"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""445566"",
+  ""balance_after"": 11000.00
+}"
+"Clarifying CET and total costs, I see messages with multiple figures. Text: 'Processing Fee Rs. 500 and Loan Amount Rs. 1,00,000 credited to XX7722. Total Credit Rs. 99,500.' This has competing amounts. Mark as 'uncertain' in the JSON, explain the ambiguity in the reason, and set the primary amount field to null.","```json
+{
+  ""result"": ""uncertain"",
+  ""reason"": ""Competing amounts present: Processing Fee Rs. 500, Loan Amount Rs. 1,00,000, and Total Credit Rs. 99,500"",
+  ""txn_type"": ""credit"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7722"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Having guided thousands through loan portability, I know the stress of verifying exact debit dates during a switch. Analyze this Hindi SMS: 'आपके खाते XX7732 से Rs. 2,00,000 का डेबिट UPI के माध्यम से MERCHANT STORE को हुआ है। संदर्भ: UPI221133। शेष: Rs. 50,000.' Create a JSON completion that identifies the channel as UPI, extracts the verbatim counterparty, and formats the amount correctly, ensuring the result is 'parsed' only if the debit is confirmed.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 200000.0,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7732"",
+  ""counterparty"": ""MERCHANT STORE"",
+  ""date"": null,
+  ""reference_id"": ""UPI221133"",
+  ""balance_after"": 50000.0
+}
+```"
+UPI payment of ₹250.00 to swiggy@fakebank failed. Ref: 99887766. No amount debited from A/c XX3311.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3311"",
+  ""counterparty"": ""swiggy@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""99887766"",
+  ""balance_after"": null
+}"
+"Process this balance alert that includes a 'last transaction' hint but is primarily a balance update. Set txn_type to 'balance_alert', amount to null, and populate balance_after:
+
+""Your balance in A/C XX1122 is Rs.50,000.00. Last txn: Debit of Rs.200. Ignore this line. -Karur Vysya Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 50000.00
+}"
+"Read the following promotional SMS and generate a JSON response where result is 'not_transaction'. Explain in the 'reason' field that this is a marketing message, and ensure all monetary and account fields are null:
+
+""Congratulations! You are pre-approved for a Personal Loan of up to Rs.5 Lakh at low interest rates. Call 1800-123-4567 or visit www.fakebank.com to apply. Offer valid till 30-Nov-2023. -Kotak Mahindra Bank""","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""This is a marketing message about a loan offer, not a transaction alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1133 credited for ₹15,000.00 via IMPS from Priya Singh. Ref: IMPS000111. Date: 2023-11-05.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""Priya Singh"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""IMPS000111"",
+  ""balance_after"": null
+}"
+"A/c XX6612 debited for ₹2,500 on 2023-11-20. Ref: TXN110. Amount ₹2,500 or ₹5,000?","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message contains conflicting amounts (₹2,500 and ₹5,000) making the transaction value ambiguous."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, amount Rs. 1,000 credited / debited to your a/c XX0012 on 2023-11-09. Ref: UNK881.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message indicates both credited and debited, making transaction type ambiguous."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""0012"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-09"",
+  ""reference_id"": ""UNK881"",
+  ""balance_after"": null
+}"
+"A/c XX3322 debited for ₹150.00 on 2023-11-01. Ref: CHG4455. Balance: ₹12,300.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3322"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""CHG4455"",
+  ""balance_after"": 12300.00
+}"
+"आपके खाते XX1122 में ₹2,000.00 जमा किए गए। Ref: 998877. शेष: ₹15,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""998877"",
+  ""balance_after"": 15000.00
+}"
+"As a labor rights attorney reviewing payroll portability, I need to parse this complex SMS that includes both credit and deduction details. Convert it to a JSON object. Given the multiple figures, determine if it is 'parsed', 'uncertain', or 'not_transaction':
+
+""Payroll Update: Gross Salary Rs. 40,000.00. Deduction Rs. 2,000.00 for PF. Net Credit Rs. 38,000.00 to A/C XX1100 on 05-11-2023. Ref: PAY998877. Balance: Rs. 38,500.00.""
+
+Return a single valid JSON object. If you deem it uncertain due to multiple amounts, set 'result' to 'uncertain' and explain.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 38000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1100"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""PAY998877"",
+  ""balance_after"": 38500.00
+}"
+"Process this refund notification into the standard JSON schema. Identify the txn_type as 'refund', extract the original merchant name as counterparty, and ensure the amount matches the refunded value:
+
+""Rs.1,299.00 has been credited to A/C XX2233 as a refund from AMAZON INDIA. Transaction date: 18-Sep-2023. Ref: REF55667788. Balance: Rs.34,500.00. -IDFC First Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1299.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2233"",
+  ""counterparty"": ""AMAZON INDIA"",
+  ""date"": ""2023-09-18"",
+  ""reference_id"": ""REF55667788"",
+  ""balance_after"": 34500.00
+}
+```"
+"Convert this UPI collection request notification (which hasn't happened yet or is just a request) into JSON. If it implies a completed debit, parse it; if it's just a request, mark as 'not_transaction'. Assume this text implies completion:
+
+""Rs.750.00 debited from A/C XX7788 via UPI Collect to VPA 'electricity@bom' on 02-Dec-2023. Ref: COLL998877. Balance: Rs.8,900.00. -Bank of Maharashtra""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""electricity@bom"",
+  ""date"": ""2023-12-02"",
+  ""reference_id"": ""COLL998877"",
+  ""balance_after"": 8900.00
+}"
+"Parse this SMS with a very long reference ID and special characters. Ensure the reference_id field captures the string verbatim including hyphens or alphanumerics:
+
+""Rs.1,111.11 debited from XX3322 via UPI to MERCHANT on 01-01-2023. Ref: REF-ID_9988-7766-5544-XYZ. Balance: Rs.999.99. -South Indian Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1111.11,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""MERCHANT"",
+  ""date"": ""2023-01-01"",
+  ""reference_id"": ""REF-ID_9988-7766-5544-XYZ"",
+  ""balance_after"": 999.99
+}"
+"A/c XX6655: ₹50.00 debited for SMS charges. Bal: ₹12,300.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 50.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 12300.00
+}"
+"Restructuring debt, I encounter settlement offers that look like transactions. Message: 'Offer: Pay Rs. 50,000 to close loan on XX8822. Click here to pay.' No money moved. Classify as 'not_transaction' with a reason explaining it is a solicitation, ensuring all transaction fields are null.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Solicitation offer to pay, no money moved"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your a/c XX9090 is credited with Rs 1,00,000 via NEFT. Ref: NEFT00112233. Dated 2023-10-05.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""9090"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""NEFT00112233"",
+  ""balance_after"": null
+}"
+"A/c XX3341: ₹12,000.00 credited via IMPS from Ms. Priya Sharma on 2023-10-10. Ref: IMPS998877. Bal: ₹45,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": ""Ms. Priya Sharma"",
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""IMPS998877"",
+  ""balance_after"": 45000.00
+}"
+"A/c XX3344 debited for ₹12,000.50 on 2023-09-15. Txn: ATM Withdrawal. Ref: ATM776655. Bal: ₹45,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 12000.50,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": null,
+  ""date"": ""2023-09-15"",
+  ""reference_id"": ""ATM776655"",
+  ""balance_after"": 45000.00
+}"
+"Evaluate this message containing conflicting information about a credit and a debit on the same line. Mark result as 'uncertain', explain the ambiguity in the 'reason' field, and leave amount and txn_type as null:
+
+""Transaction update for XX5566: Rs.1000 debited/credited on 01-Jan-2023. Ref: CONFUSED001. Check app. -IOB""","```json
+{
+  ""result"": ""uncertain"",
+  ""reason"": ""Conflicting transaction direction: message states both debited and credited"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": ""2023-01-01"",
+  ""reference_id"": ""CONFUSED001"",
+  ""balance_after"": null
+}
+```"
+"As a regulatory expert on deposit protection, I need to verify if this message indicates a covered transaction. Parse this SMS into a JSON object to check the transaction type and amount:
+
+""Fixed Deposit Maturity: Rs. 5,00,000.00 credited to A/C XX7788 from 'FD Maturity' on 20-10-2023. Ref: FD112233. Balance: Rs. 5,15,000.00.""
+
+Ensure the JSON output has 'result' as 'parsed', 'txn_type' as 'credit', and 'channel' as 'OTHER' or 'NETBANKING' as appropriate.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 500000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""FD Maturity"",
+  ""date"": ""2023-10-20"",
+  ""reference_id"": ""FD112233"",
+  ""balance_after"": 515000.00
+}"
+"A/c XX5566: Balance alert. Current Balance: ₹1,00,000.00 as of 2023-10-16.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-16"",
+  ""reference_id"": null,
+  ""balance_after"": 100000.00
+}"
+"I am analyzing a batch of customer notifications to improve our fintech's parsing engine. Here is a sample SMS received by a user in Mumbai. Please process this text and return a JSON object indicating whether it is a parsed transaction, a non-transactional message, or uncertain. If it is a transaction, extract the amount, channel, and counterparty exactly as they appear:
+
+""Dear Customer, your A/C XX4455 has been credited with INR 15,000.00 from NEFT transfer by Rajesh Kumar. Ref: N23456789. Date: 15-Oct-23. Balance: Rs. 89,230.00. Thank you for banking with us.""
+
+Ensure the JSON output uses null for any missing fields and follows the required schema strictly.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Rajesh Kumar"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""N23456789"",
+  ""balance_after"": 89230.00
+}"
+"A client is disputing a charge and provided this SMS. As a consultant analyzing debt restructuring cases, I need you to parse this message to confirm the transaction details. Convert the following text into a JSON object, identifying the channel (CARD vs others) and the exact counterparty name:
+
+""Transaction Alert: Rs. 8,999.00 debited from your Card ending XX3321 at 'Amazon IN' on 22-Oct-2023. Ref: CHG889900. Available Balance: Rs. 45,100.25.""
+
+Ensure the JSON output includes 'result', 'reason' (if uncertain/not_transaction), 'txn_type', 'amount', 'currency', 'channel', 'account_last4', 'counterparty', 'date', 'reference_id', and 'balance_after'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""Amazon IN"",
+  ""date"": ""2023-10-22"",
+  ""reference_id"": ""CHG889900"",
+  ""balance_after"": 45100.25
+}"
+"Your a/c XX7741 has been credited with ₹2,500.00. Reference: REF99102. Date: 2023-11-13.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7741"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-13"",
+  ""reference_id"": ""REF99102"",
+  ""balance_after"": null
+}"
+Your Mandate for 'Netflix India' of Rs.499.00 was successfully processed on 2023-11-01 from a/c XX5561.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 499.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5561"",
+  ""counterparty"": ""Netflix India"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Parse this Hindi SMS regarding a mandate setup. Ensure the result is 'parsed', txn_type is 'mandate', and the VPA is extracted correctly:
+
+""सफल: XX6677 से Rs.199.00 का ऑटोपे मेंडेट 'spotify@axis' के लिए बना। अगली कटौती: 01-जनवरी-2024। संदर्भ: MAN123456. -Axis Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 199.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""spotify@axis"",
+  ""date"": ""2024-01-01"",
+  ""reference_id"": ""MAN123456"",
+  ""balance_after"": null
+}
+```"
+"Reminder: Your EMI of ₹8,500 for Loan A/c XX1100 is due on 01-Jan-2024. Please ensure sufficient funds.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a payment reminder for a future due date, not a record of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"While auditing real estate financing flows, I found this notification about a large IMPS transfer. Please parse this SMS into a strict JSON format to verify the funds movement. Extract the amount, the sender/receiver details, and the date:
+
+""IMPS Credit: Rs. 22,50,000.00 credited to A/C XX6654 from 'BuildWell Constructors' on 30-09-2023. Ref: IMPS778899. Balance: Rs. 22,55,000.00.""
+
+Return a single JSON object with the required keys, setting 'result' to 'parsed' and ensuring all extracted strings match the source text verbatim.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 2250000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""6654"",
+  ""counterparty"": ""BuildWell Constructors"",
+  ""date"": ""2023-09-30"",
+  ""reference_id"": ""IMPS778899"",
+  ""balance_after"": 2255000.00
+}"
+"Payment of ₹1,250.75 failed for VPA store@fakebank. Ref: TXN990011. Money will be refunded to A/c XX7788 within 3-5 business days.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1250.75,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""store@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""TXN990011"",
+  ""balance_after"": null
+}"
+"Payment of ₹1,200.00 to electricity-board@fakeupi failed. A/c XX5511. Ref: 40088776655.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5511"",
+  ""counterparty"": ""electricity-board@fakeupi"",
+  ""date"": null,
+  ""reference_id"": ""40088776655"",
+  ""balance_after"": null
+}"
+"Explaining credit card types to a novice investor, I need to parse this reward redemption message. Determine if it's a transaction or a notification. Parse into JSON:
+
+""Reward Redeemed: 5,000 points converted to Rs. 500.00 credit limit enhancement on Card XX8899. Effective date: 22-11-2023. Not a cash transaction.""
+
+Return the JSON object with 'result' as 'not_transaction' (as it's a limit change, not a fund movement) or 'uncertain', with a clear 'reason'.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Credit limit enhancement via reward points, explicitly stated as not a cash transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Protecting investors from unethical advisors, I spot fake investment confirmations. Text: 'Investment of Rs. 50,000 confirmed in Gold Scheme for XX3366. Contact advisor for details.' No bank debit is explicitly confirmed in the SMS. Classify as 'not_transaction' with a reason that it is a scheme confirmation, not a bank ledger update.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Scheme confirmation, not a bank ledger update"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Specializing in cross-border payments, I often see confusing currency conversion messages. Parse this: 'A/c XX9900 credited INR 85,000.00 via IMPS from JOHN DOE. Ref: IMPS776655. Date: 2023-11-01. Balance: INR 2,10,000.00.' Output a valid JSON object where the result is 'parsed', the txn_type is 'credit', and the reference_id matches the text exactly, ensuring no external data is assumed.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 85000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""JOHN DOE"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""IMPS776655"",
+  ""balance_after"": 210000.00
+}"
+"Guiding clients through lifecycle events, I parse inheritance credits. Text: 'Credit Rs. 2,50,000.00 to XX2244 from LEGAL HEIR SETTLEMENT via NEFT. Ref: LEGAL001. Date: 2023-09-01.' Generate the JSON with txn_type 'credit', channel 'NEFT', and ensure the large amount with Indian grouping is parsed correctly as a float.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 250000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": ""LEGAL HEIR SETTLEMENT"",
+  ""date"": ""2023-09-01"",
+  ""reference_id"": ""LEGAL001"",
+  ""balance_after"": null
+}"
+"Refund of ₹1,299.00 received in A/c XX7788 from Amazon Pay. Ref: AMZ99001122. Date: 2023-10-10.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1299.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""Amazon Pay"",
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""AMZ99001122"",
+  ""balance_after"": null
+}"
+"A/c XX2211 debited by ₹1,500.00 on 20-Oct-2023. Ref: UPI998877. To: tea-stall@fakeupi.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""tea-stall@fakeupi"",
+  ""date"": ""2023-10-20"",
+  ""reference_id"": ""UPI998877"",
+  ""balance_after"": null
+}"
+"I am advising an investor on currency diversification and need to log this forex-related debit. Parse the following SMS into a JSON object, ensuring the amount is captured correctly despite the context of international spending:
+
+""International Spend: Rs. 8,500.00 debited from Card XX5566 via VISA at 'London Store' on 15-10-2023. Ref: INTL9988. Balance: Rs. 1,20,000.00.""
+
+Return the JSON object with 'channel' as 'CARD' and 'counterparty' as 'London Store'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""London Store"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""INTL9988"",
+  ""balance_after"": 120000.00
+}
+```"
+"As a policy analyst tracking public fund releases, I need to distinguish between government credit alerts and phishing attempts. Evaluate this text: 'Congrats! You won a cashback of Rs. 5000 on your XX5566. Click bit.ly/claim to receive.' Classify this as 'not_transaction' in the JSON output because it lacks a completed transfer mechanism, providing a concise reason for the classification and nullifying all monetary transaction fields.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Lacks a completed transfer mechanism; potential phishing attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"I am providing transparent loan rate information and need to parse this EMI reminder which includes an amount but isn't a transaction yet. Convert to JSON:
+
+""EMI Reminder: Your loan EMI of Rs. 12,500.00 for A/C XX1122 is due on 25-11-2023. Please arrange funds. Ref: EMI9988.""
+
+Output a single valid JSON object with 'result' as 'not_transaction' and all transaction fields set to null.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an EMI reminder for a future due date, not a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7766 debited for ₹2,500.00 on 2023-09-10. Ref: POS112233. Merchant: Reliance Digital. Bal: ₹15,600.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""7766"",
+  ""counterparty"": ""Reliance Digital"",
+  ""date"": ""2023-09-10"",
+  ""reference_id"": ""POS112233"",
+  ""balance_after"": 15600.00
+}"
+"A/c XX4455: ₹75,000.00 debited via IMPS to Ms. Anita Roy. Ref: IMPS1122. Bal: ₹5,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 75000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Ms. Anita Roy"",
+  ""date"": null,
+  ""reference_id"": ""IMPS1122"",
+  ""balance_after"": 5000.00
+}"
+"Transaction of ₹4,000.00 failed at POS terminal XX9900. Ref: POS1122. Balance remains ₹12,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": null,
+  ""counterparty"": ""POS terminal XX9900"",
+  ""date"": null,
+  ""reference_id"": ""POS1122"",
+  ""balance_after"": 12000.00
+}"
+"आपके खाते XX4455 से ₹500.00 UPI के ज़रिए paytm@fakebank को भेजे गए। शेष: ₹1,200.00। Ref: 11223344","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""paytm@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""11223344"",
+  ""balance_after"": 1200.00
+}"
+"As an equity market specialist, I need to filter out stock trading confirmations from general banking noise. Analyze: 'Demat A/c XX1234: Bought 10 INFY @ 1450. Total Rs. 14,500. T+1 settlement.' This is ambiguous regarding the immediate bank account debit. Classify as 'uncertain' in the JSON, providing a reason about the settlement timing ambiguity, and set the specific bank channel to null.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Settlement timing ambiguity prevents confirmation of an immediate bank debit"",
+  ""txn_type"": null,
+  ""amount"": 14500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1234"",
+  ""counterparty"": ""INFY"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX9901 has been credited with Rs. 45,000 via NEFT from Global Tech Solutions Ltd. Ref No: N7890123456. Date: 15-Oct-2023.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 45000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""9901"",
+  ""counterparty"": ""Global Tech Solutions Ltd"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""N7890123456"",
+  ""balance_after"": null
+}"
+"Dear User, your credit card XX5544 min due of ₹500 is pending. Pay now to maintain credit score.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a payment reminder/alert, not a record of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX2233 has been debited by ₹50,000.00 for IMPS transfer to Smit Patel. Ref: IMPS1234567. Date: 2023-11-20.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 50000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""2233"",
+  ""counterparty"": ""Smit Patel"",
+  ""date"": ""2023-11-20"",
+  ""reference_id"": ""IMPS1234567"",
+  ""balance_after"": null
+}"
+Get a pre-approved personal loan of up to ₹5 Lakhs! Click here: fakebank.com/loans to apply now.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a promotional advertisement for a loan, not a transaction record."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"In reviewing consórcio payment automatisms, I encountered this notification regarding an automated mandate. Please parse this Indian bank SMS into a JSON object. Determine the transaction type (specifically looking for 'mandate'), extract the amount formatted in Lakhs if applicable, and identify the reference ID:
+
+""MANDATE ALERT: Rs. 1,25,000.00 debited from A/C XX9900 under AutoPay for 'InsuranceCorp' on 01-11-2023. Ref: AUTO556677. Balance: Rs. 3,40,200.50. Channel: NETBANKING.""
+
+Output must be a single valid JSON object matching the specified schema, using null where data is absent.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 125000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""InsuranceCorp"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""AUTO556677"",
+  ""balance_after"": 340200.50
+}
+```"
+"Parse this refund failed notification. If the text says refund failed, txn_type should be 'failed' and amount is the attempted refund value:
+
+""Refund of Rs.450.00 to A/C XX2233 from FLIPKART failed on 15-Sep-2023. Reason: Account inactive. Ref: REFFAIL001. -DBS Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2233"",
+  ""counterparty"": ""FLIPKART"",
+  ""date"": ""2023-09-15"",
+  ""reference_id"": ""REFFAIL001"",
+  ""balance_after"": null
+}
+```"
+"Convert this ATM withdrawal notification into the required JSON format. Set channel to 'ATM', extract the location if present as part of counterparty or keep strictly to text, and ensure the amount is a number:
+
+""Cash Withdrawal: Rs.2,000.00 debited from A/C XX3322 at ATM SBI_DELHI_01 on 15-Oct-2023. Ref: ATM11223344. Balance: Rs.15,400.50. -SBI""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""ATM SBI_DELHI_01"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""ATM11223344"",
+  ""balance_after"": 15400.50
+}
+```"
+"Dear User, your a/c XX2211 debited for ₹500.00. Ref: 11223. [Message Cut Off]","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2211"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""11223"",
+  ""balance_after"": null
+}"
+"A/c XX4412 debited for ₹1,50,000.00 on 2023-11-12. Ref: UTIB000123456789. Transfer to rajesh.kumar@fakeupi. Available Bal: ₹2,10,450.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 150000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""rajesh.kumar@fakeupi"",
+  ""date"": ""2023-11-12"",
+  ""reference_id"": ""UTIB000123456789"",
+  ""balance_after"": 210450.25
+}"
+"Process this cashback credit notification. Even though it's a credit, ensure the counterparty reflects the source (e.g., 'CASHBACK') and the txn_type is 'credit':
+
+""Rs.250.00 credited to A/C XX2211 as Cashback on Diwali Offer. Date: 24-Oct-2023. Ref: CB998877. Balance: Rs.5,500.00. -Federal Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""Cashback on Diwali Offer"",
+  ""date"": ""2023-10-24"",
+  ""reference_id"": ""CB998877"",
+  ""balance_after"": 5500.00
+}"
+"ATM Withdrawal: Rs.5,000 debited from a/c XX4412 at ATM-S102 on 2023-11-06. Avail Bal: ₹12,300.50","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""ATM-S102"",
+  ""date"": ""2023-11-06"",
+  ""reference_id"": null,
+  ""balance_after"": 12300.50
+}"
+"A/c XX4433: ₹2,500.00 debited for insurance premium via NetBanking. Ref: INS9988. Bal: ₹15,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""4433"",
+  ""counterparty"": ""insurance premium"",
+  ""date"": null,
+  ""reference_id"": ""INS9988"",
+  ""balance_after"": 15000.00
+}"
+"Here is a bank SMS I received: 'HDFCBANK: Debited INR 2,450.00 from A/C XX9876 on 14-Oct-2023 via UPI to merchant@fakevpa for Grocery Store. Ref: H23998877. Bal: INR 45,230.50.' Please parse this into a structured JSON object with fields for result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, and balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9876"",
+  ""counterparty"": ""merchant@fakevpa"",
+  ""date"": ""2023-10-14"",
+  ""reference_id"": ""H23998877"",
+  ""balance_after"": 45230.50
+}"
+"UPI Transfer: ₹1,200 sent to vikas.m@fakebank from a/c XX5521. Ref: UPI-112233. 2023-11-16","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5521"",
+  ""counterparty"": ""vikas.m@fakebank"",
+  ""date"": ""2023-11-16"",
+  ""reference_id"": ""UPI-112233"",
+  ""balance_after"": null
+}"
+"₹5,000.00 debited from A/c XX8877 for AutoPay mandate towards LIC Premium. Ref: MANDATE_998877. Date: 05-Jan-2024.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8877"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": ""2024-01-05"",
+  ""reference_id"": ""MANDATE_998877"",
+  ""balance_after"": null
+}"
+"Reviewing AML protocols for account onboarding, I need to parse this large cash deposit alert. Convert the SMS into a JSON object, noting the high value and the channel:
+
+""Cash Deposit: Rs. 2,00,000.00 credited to A/C XX4433 at ATM/Cash Recycler on 18-11-2023. Ref: CASH223344. Balance: Rs. 2,05,000.00.""
+
+Return the JSON object with 'channel' as 'ATM' (or 'OTHER' if strictly cash deposit) and 'txn_type' as 'credit'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 200000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4433"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-18"",
+  ""reference_id"": ""CASH223344"",
+  ""balance_after"": 205000.00
+}
+```"
+"Sms: A/c XX9922 debited for ₹200.00 on 2023-12-05. Ref: SMS_CHG. Bal: ₹15,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9922"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""SMS_CHG"",
+  ""balance_after"": 15000.00
+}"
+"Designing user-friendly integrations, I test messages with special characters. Message: 'Rs. 99.00 debited from XX7711 for *Netflix* subscription. Ref: SUB123. Balance Rs. 500.' Extract the counterparty as '*Netflix*' verbatim including asterisks if present, set channel to 'mandate' or 'CARD', and output the valid JSON.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 99.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""*Netflix*"",
+  ""date"": null,
+  ""reference_id"": ""SUB123"",
+  ""balance_after"": 500.00
+}
+```"
+Urgent: Your bank account XX2233 is blocked. Please call 9876543210 to reactivate immediately.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a security alert about account blocking, not a financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"आपके खाते XX5678 में ₹2,000.00 जमा किए गए। Ref: 9876543210. दिनांक: 2023-12-01।","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5678"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""9876543210"",
+  ""balance_after"": null
+}"
+"A/c XX4421 debited for Rs.1,25,000.00 on 2023-10-12. Ref: TXN9982102. Transfer to rahul.sharma@fakebank. Available Bal: Rs.4,12,000.50","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 125000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4421"",
+  ""counterparty"": ""rahul.sharma@fakebank"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""TXN9982102"",
+  ""balance_after"": 412000.50
+}"
+"UPI AutoPay: ₹1,999.00 debited from A/c XX5544 for Netflix Subscription. Ref: NP88776655. Date: 2023-12-20.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""Netflix Subscription"",
+  ""date"": ""2023-12-20"",
+  ""reference_id"": ""NP88776655"",
+  ""balance_after"": null
+}"
+"Advising on payroll portability, I encounter messages about salary transfers that look like standard credits. Process: 'NEFT Credit of Rs. 60,000.00 to XX4455 from EMPLOYER INC. Ref: SALOCT23. Date: 30-Oct.' Output the JSON with txn_type 'credit', channel 'NEFT', and ensure the counterparty 'EMPLOYER INC' is extracted verbatim from the message.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 60000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""EMPLOYER INC"",
+  ""date"": ""2023-10-30"",
+  ""reference_id"": ""SALOCT23"",
+  ""balance_after"": null
+}"
+"I am reviewing administrative fees in collective financing and need to categorize this bank alert. Parse the following SMS into a JSON object. Note that this is a balance alert without a specific transaction amount, so handle the 'amount' and 'balance_after' fields appropriately:
+
+""Balance Alert: Your A/C XX1122 current balance is Rs. 12,345.67 as of 05-11-2023. No recent transactions detected.""
+
+Generate the JSON output with 'result' set to 'parsed', 'txn_type' as 'balance_alert', 'amount' as null, and 'balance_after' containing the value.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-05"",
+  ""reference_id"": null,
+  ""balance_after"": 12345.67
+}"
+Tnx of ₹450.00 to zomato@fakeupi failed. Ref: 400123456789. Your A/c XX6677 was not debited.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""zomato@fakeupi"",
+  ""date"": null,
+  ""reference_id"": ""400123456789"",
+  ""balance_after"": null
+}"
+"Txn Failed: The payment of Rs.2,500 to swiggy@fakebank was unsuccessful. No money was debited from a/c XX3341. Ref: FAIL0091.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": ""swiggy@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""FAIL0091"",
+  ""balance_after"": null
+}"
+"Building diversified portfolios, I need to separate dividend credits from other income. Text: 'Dividend Rs. 1,500.50 credited to XX6633 from TCS LTD. Ref: DIV2023. Balance Rs. 10,000.' Parse this as a 'credit' transaction in JSON, ensuring the counterparty 'TCS LTD' is exact and the amount includes paise.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1500.50,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6633"",
+  ""counterparty"": ""TCS LTD"",
+  ""date"": null,
+  ""reference_id"": ""DIV2023"",
+  ""balance_after"": 10000.00
+}"
+"Differentiating loan types, I encounter EMI reminders that are not yet debits. Text: 'Reminder: Your Car Loan EMI of Rs. 15,000 is due on 05-Nov for account XX2233.' Since no transaction occurred, the JSON result must be 'not_transaction', with all transaction fields null and a reason stating it is a pre-due reminder.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Pre-due reminder, no transaction occurred"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Analyze this Hindi bank notification and output a single valid JSON object with the result, reason, and transaction details. If the message is not a transaction, set all transaction fields to null and provide a brief reason:
+
+""प्रिय ग्राहक, आपके खाते XX4432 में Rs.15,000 जमा हुए हैं। विवरण: NEFT से RAJESH KUMAR, दिनांक 05/11/2023। संदर्भ ID: NEFT20231105001। शेष राशि: Rs.1,25,430.00। -SBI""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4432"",
+  ""counterparty"": ""RAJESH KUMAR"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""NEFT20231105001"",
+  ""balance_after"": 125430.00
+}"
+"Your A/c XX6671 debited for ₹1,00,000.00 on 2023-11-10. Ref: TXN5541. To: realestate@fakebank. Bal: ₹5,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6671"",
+  ""counterparty"": ""realestate@fakebank"",
+  ""date"": ""2023-11-10"",
+  ""reference_id"": ""TXN5541"",
+  ""balance_after"": 5000.00
+}"
+"Parse this complex SMS with both a transaction and a balance update. Extract the debit amount, the merchant, and the final balance accurately into the JSON schema:
+
+""Dear User, INR 4,320.50 debited from XX3344 via UPI to SWIGGY INSTAMART on 19-Nov-2023. Ref: UPI88776655. Your current balance is Rs.23,450.00. -Kotak""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4320.50,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""SWIGGY INSTAMART"",
+  ""date"": ""2023-11-19"",
+  ""reference_id"": ""UPI88776655"",
+  ""balance_after"": 23450.00
+}
+```"
+"Advocating for fair customer treatment, I must identify when a message is a mandatory service notice rather than a fund movement. Process: 'Important: Your XX2211 will be charged Rs. 100 + GST next month for account maintenance.' Since no money has moved yet, the JSON result must be 'not_transaction', with the reason explaining it is a future billing notice, and all transaction fields set to null.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Future billing notice, no funds moved yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Process this partial SMS where the balance is missing but the transaction is clear. Output JSON with 'parsed' result, fill all known fields, and set balance_after to null:
+
+""Rs.99.00 debited from A/C XX4455 via UPI to GOOGLE PLAY on 11-Nov-2023. Ref: GP998877. -RBL Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 99.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""GOOGLE PLAY"",
+  ""date"": ""2023-11-11"",
+  ""reference_id"": ""GP998877"",
+  ""balance_after"": null
+}"
+"ATM Withdrawal: ₹5,000.00 from A/c XX9900 at ATM-MUM-01. Date: 2023-10-14. Ref: ATM887766. Bal: ₹10,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""ATM-MUM-01"",
+  ""date"": ""2023-10-14"",
+  ""reference_id"": ""ATM887766"",
+  ""balance_after"": 10200.00
+}"
+"I am explaining loan portability steps to a client and need to verify this transfer notification. Parse the SMS into a JSON object to confirm the outbound amount and the receiving entity:
+
+""Transfer Initiated: Rs. 75,000.00 debited from A/C XX8877 via NEFT to 'OldBank Loan Account' on 05-11-2023. Ref: NEFT778899. Balance: Rs. 2,300.50.""
+
+Return the JSON object with 'txn_type' as 'debit' and 'channel' as 'NEFT'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 75000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""8877"",
+  ""counterparty"": ""OldBank Loan Account"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""NEFT778899"",
+  ""balance_after"": 2300.50
+}"
+"As a compliance specialist reviewing transaction logs for regulatory adherence, I need you to parse the following Indian bank notification to determine if it constitutes a valid financial transaction or a system alert. Extract the specific fields into a structured JSON object according to our strict schema, ensuring no real PII is retained and handling the Indian currency formatting correctly:
+
+""ALERT: Rs. 45,200.00 debited from A/C XX8821 via UPI to merchant 'TechSolutions@hdfcbank' on 12-10-2023. Ref: TXN998877. Avail Bal: Rs. 1,24,500.50.""
+
+Provide the output as a single valid JSON object with keys: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, and balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 45200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""TechSolutions@hdfcbank"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""TXN998877"",
+  ""balance_after"": 124500.50
+}"
+"A/c XX3312 debited for ₹15,000.00 via NEFT to Landlord Ltd. Ref: NEFT0012. Bal: ₹3,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""Landlord Ltd."",
+  ""date"": null,
+  ""reference_id"": ""NEFT0012"",
+  ""balance_after"": 3200.00
+}"
+"Analyze this truncated SMS that cuts off mid-sentence. Output JSON with result 'uncertain', describe the truncation in the 'reason', and set all uncertain fields to null:
+
+""Debit of Rs.500 from A/C XX7788 on 20-Jul-2023 for...""","```json
+{
+  ""result"": ""uncertain"",
+  ""reason"": ""SMS truncated mid-sentence, counterparty and other details missing"",
+  ""txn_type"": ""debit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7788"",
+  ""counterparty"": null,
+  ""date"": ""2023-07-20"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Analyze this SMS about a blocked card attempt. Since no money moved, classify as 'not_transaction' or 'failed' depending on wording. If it says 'attempt failed', use 'failed'. If just 'blocked', use 'not_transaction'. Text: ""Card blocked"":
+
+""Alert: Your Card ending XX1234 was blocked at merchant MERCHANT_X due to suspicious activity. No amount debited. Date: 05-Nov-2023. -IndusInd Bank""","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card blocked, no amount debited"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"ALERT: Your a/c XX8812 balance is ₹1,05,200.75 as of 2023-10-30.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-30"",
+  ""reference_id"": null,
+  ""balance_after"": 105200.75
+}"
+"Pay ₹2,000 to A/c XX3344 by 2023-10-20 or pay penalty. Ref: BILL99.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a payment instruction with a deadline, not a confirmation of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"My work demystifying bank fee structures requires precise extraction of service charges from mixed notifications. Consider this message: 'Bank Mitra: Rs. 50.00 debited from XX1122 for SMS alerts. Ref: FEE9988. Balance Rs. 10,450.25.' Generate the corresponding JSON object where the txn_type is 'debit', the channel is 'OTHER', and the counterparty is extracted verbatim, while ensuring the currency is strictly 'INR'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 50.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""Bank Mitra"",
+  ""date"": null,
+  ""reference_id"": ""FEE9988"",
+  ""balance_after"": 10450.25
+}"
+"UPI Transaction Failed: ₹2,500.00 to swiggy@fakebank. Amount will be refunded to A/c XX1122 within 3-5 business days. Ref: 300456789012.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""swiggy@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""300456789012"",
+  ""balance_after"": null
+}"
+"Your A/c XX4433 balance is ₹4,50,000.00 as of 2023-12-31.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4433"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-31"",
+  ""reference_id"": null,
+  ""balance_after"": 450000.00
+}"
+"Analyze this ambiguous SMS where two amounts are mentioned without clear debit/credit labels. Output JSON with result 'uncertain', explain the conflict in the 'reason' field, and set txn_type and amount to null:
+
+""Update for A/C XX5566: Amount Rs.2000 and Rs.5000 processed on 14-Aug-2023. Ref: MIXED998877. Please check statement for details. -PNB""","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Two amounts (Rs.2000 and Rs.5000) mentioned without clear transaction type"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": ""2023-08-14"",
+  ""reference_id"": ""MIXED998877"",
+  ""balance_after"": null
+}"
+"Demystifying consórcios-like group financing in India, I see bid payment debits. Message: 'Rs. 10,000.00 debited from XX3322 for Chit Fund Bid via NETBANKING. Ref: BID8877. Balance Rs. 5,000.' Create the JSON completion with channel 'NETBANKING', txn_type 'debit', and ensure the counterparty is inferred as 'Chit Fund' or null if not explicit, adhering to the verbatim rule.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""Chit Fund Bid"",
+  ""date"": null,
+  ""reference_id"": ""BID8877"",
+  ""balance_after"": 5000.00
+}
+```"
+"A/c XX7711 debited for ₹10,000.00. Ref: 112233. Wait, transaction reversed. Amount credited back.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message contains conflicting states: an initial debit followed by a reversal/credit, making the final net transaction status ambiguous without a definitive concluding status."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1010 debited for ₹1,12,000.00 on 2023-08-05 via NETBANKING. Ref: NB99887766. Bal: ₹5,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 112000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""1010"",
+  ""counterparty"": null,
+  ""date"": ""2023-08-05"",
+  ""reference_id"": ""NB99887766"",
+  ""balance_after"": 5000.00
+}"
+Urgent: Your bank account has been frozen due to KYC pending. Please click http://fake-bank-kyc.com to update your details immediately.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a phishing alert regarding account freeze, not a financial transaction record."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"UPI: ₹1,200.00 debited from A/c XX9988 to amazon@fakebank. Ref: 55667788. Bal: ₹14,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9988"",
+  ""counterparty"": ""amazon@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""55667788"",
+  ""balance_after"": 14000.00
+}"
+"Optimizing consórcios payment terms, I parse installment confirmations. Text: 'Instalment #12 of Rs. 8,000.00 paid from XX1155 via AUTO-DEBIT. Ref: CONS9988. Balance Rs. 2,000.' Generate JSON with txn_type 'debit', channel 'mandate' (or OTHER), and ensure the reference ID is captured.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1155"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""CONS9988"",
+  ""balance_after"": 2000.00
+}"
+Reminder: Minimum amount due ₹500 on your credit card ending 4412. Due date 12-Nov-2023.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a payment reminder, not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Parse this balance alert SMS where no transaction occurred, only a balance update. Set result to 'parsed', txn_type to 'balance_alert', amount to null, and populate balance_after correctly:
+
+""Balance Alert: Your available balance in A/C XX6677 is Rs.8,90,500.50 as on 10-Nov-2023. Last transaction was on 09-Nov-2023. -BOB""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6677"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-10"",
+  ""reference_id"": null,
+  ""balance_after"": 890500.50
+}"
+Your OTP for txn of INR 450.00 at Amazon is 882104. Valid for 5 mins. Do not share this with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP notification, not a transaction confirmation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Focusing on financial inclusion, I analyze messages for rural users with truncated text. Text: 'Credited Rs. 500 to XX1199 fr... Ref: GOV123. Bal 1200.' Due to truncation ('fr...'), classify as 'uncertain', provide a reason about the incomplete message, and set the channel and counterparty to null.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message is truncated ('fr...'), resulting in incomplete counterparty information"",
+  ""txn_type"": ""credit"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1199"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""GOV123"",
+  ""balance_after"": 1200
+}"
+"Txn of ₹10,000 from a/c XX4451 to shop@fakebank failed due to insufficient funds. Ref: ERR441.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4451"",
+  ""counterparty"": ""shop@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""ERR441"",
+  ""balance_after"": null
+}"
+Your A/c XX9911 balance is low. Current balance: ₹150.00. Please top up your account.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9911"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 150.00
+}"
+"A/c XX2233: ₹2,000.00 refunded by Zomato@fakebank. Ref: REF112233. Bal: ₹8,500.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2233"",
+  ""counterparty"": ""Zomato@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""REF112233"",
+  ""balance_after"": 8500.00
+}"
+"A/c XX0011: ₹5,000.00 debited for EMI payment towards Home Loan. Ref: EMI1010. Bal: ₹22,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""0011"",
+  ""counterparty"": ""Home Loan"",
+  ""date"": null,
+  ""reference_id"": ""EMI1010"",
+  ""balance_after"": 22000.00
+}"
+"I am teaching a financial literacy workshop on inflation-adjusted values and need to parse this historical transaction record from an SMS. Convert it to a JSON object, extracting the amount and date for calculation:
+
+""Transaction History: Rs. 50,000.00 debited from A/C XX5566 via IMPS to 'CarDealer' on 12-11-2023. Ref: IMPS445566. Balance: Rs. 1,25,000.00.""
+
+Return the JSON object with 'channel' as 'IMPS' and 'txn_type' as 'debit'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 50000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""CarDealer"",
+  ""date"": ""2023-11-12"",
+  ""reference_id"": ""IMPS445566"",
+  ""balance_after"": 125000.00
+}"
+"Working on Pix integration strategies for the Indian market equivalent, I need to test our parser with this UPI notification. Parse the SMS into a JSON object, extracting the VPA and the transaction amount:
+
+""UPI Payment: Rs. 350.00 debited from A/C XX6655 to 'FoodDelivery@upi' on 02-11-2023. Ref: UPI334455. Balance: Rs. 12,450.75.""
+
+Output a single valid JSON object with 'channel' as 'UPI' and 'counterparty' as 'FoodDelivery@upi'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 350.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""FoodDelivery@upi"",
+  ""date"": ""2023-11-02"",
+  ""reference_id"": ""UPI334455"",
+  ""balance_after"": 12450.75
+}"
+"A/c XX1101 debited for ₹2,500.50 at Petrol Pump on 2023-11-15 via CARD. Ref: C991. Bal: ₹11,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.50,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""1101"",
+  ""counterparty"": ""Petrol Pump"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""C991"",
+  ""balance_after"": 11200.00
+}"
+"I am helping a client understand their cooperative banking statement. This SMS seems to indicate a failed transaction. Please parse it into a JSON object, setting the 'result' appropriately and explaining the failure in the 'reason' field if necessary, while extracting the attempted amount:
+
+""Transaction Failed: Rs. 5,000.00 debit attempt from A/C XX2233 to 'GroceryMart@upi' on 18-10-2023 failed due to insufficient funds. Ref: FAIL9988. Balance: Rs. 1,200.50.""
+
+Output a single valid JSON object with 'txn_type' as 'failed' and all other fields populated or null as per the schema.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2233"",
+  ""counterparty"": ""GroceryMart@upi"",
+  ""date"": ""2023-10-18"",
+  ""reference_id"": ""FAIL9988"",
+  ""balance_after"": 1200.50
+}
+```"
+"As a specialist in inclusive financial technologies, I need to parse this notification about a micro-transaction via UPI to ensure our system captures small values correctly. Convert the SMS to JSON:
+
+""Micro Payment: Rs. 10.00 debited from A/C XX3322 to 'TeaStall@upi' on 25-11-2023. Ref: UPI112211. Balance: Rs. 500.50.""
+
+Ensure the JSON output has 'amount' as 10.0, 'channel' as 'UPI', and 'counterparty' as 'TeaStall@upi'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10.0,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""TeaStall@upi"",
+  ""date"": ""2023-11-25"",
+  ""reference_id"": ""UPI112211"",
+  ""balance_after"": 500.50
+}"
+"A/c XX6655 debited for ₹1,200.00 and ₹3,400.00 on 2023-11-11. Ref: MULTI123. Bal: ₹10,000.00.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message contains two debit amounts (₹1,200.00 and ₹3,400.00) making it impossible to parse as a single transaction object."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Analyze this EMI reminder SMS. Classify as 'not_transaction' because it is a reminder, not a record of a completed transaction. Provide a concise reason and nullify all transaction fields:
+
+""Reminder: Your EMI of Rs.12,500 for Car Loan is due on 05-Nov-2023. Please ensure sufficient balance in A/C XX1100. -Tata Capital""","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""EMI reminder, not a completed transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Parse this NEFT credit SMS with Indian grouping separators. Ensure the amount '1,25,000.00' is converted to 125000.0 in the JSON output:
+
+""Credit Advice: Rs.1,25,000.00 credited to A/C XX9900 via NEFT from AMIT VERMA on 10-Oct-2023. Ref: NEFT10102023. Balance: Rs.3,45,000.50. -Canara Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 125000.0,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""AMIT VERMA"",
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""NEFT10102023"",
+  ""balance_after"": 345000.5
+}"
+"I am assisting a worker with a consigned loan dispute. This SMS mentions a deduction. Parse it into a JSON object to confirm the amount and the entity receiving the funds:
+
+""Salary Credit & Loan Deduction: Net Rs. 25,000.00 credited to A/C XX8899 after deducting Rs. 5,000.00 for 'FinCorp Loan'. Date: 01-11-2023. Ref: SAL334455. Final Balance: Rs. 25,000.00.""
+
+Note: This message contains conflicting amounts. Parse it as 'uncertain', explain the conflict in the 'reason' field, and set transaction fields to null or best-effort based on the primary credit if ambiguous, but strictly follow the 'uncertain' logic for conflicting debit/credit wording.","```json
+{
+  ""result"": ""uncertain"",
+  ""reason"": ""Conflicting amounts: Rs. 25,000.00 credited vs Rs. 5,000.00 deducted"",
+  ""txn_type"": ""credit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""FinCorp Loan"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""SAL334455"",
+  ""balance_after"": 25000.00
+}
+```"
+"Clarifying the differences between instant payments and cards for a user guide, I need to parse this specific UPI alert. Convert the SMS into a JSON object, ensuring the 'channel' is correctly identified as UPI:
+
+""Instant Pay: Rs. 1,200.00 debited from A/C XX1122 via UPI to 'ElectricBill@paytm' on 08-11-2023. Ref: UPI998877. Balance: Rs. 45,600.00.""
+
+Output a single valid JSON object with all required fields populated correctly.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""ElectricBill@paytm"",
+  ""date"": ""2023-11-08"",
+  ""reference_id"": ""UPI998877"",
+  ""balance_after"": 45600.00
+}
+```"
+"Your credit card ending in 4321 has a total outstanding of ₹12,500. Please pay by 20-Nov-2023 to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a billing statement summary and payment reminder, not a record of a specific financial transaction occurring."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"UPI: ₹10,000.00 sent to rahul@fakebank. Ref: 77665544. A/c XX1122. Bal: ₹2,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""rahul@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""77665544"",
+  ""balance_after"": 2000.00
+}"
+"Guiding expatriates on foreign accounts, I see FX conversion alerts. Message: 'USD 100 converted and credited as INR 8,300.00 to XX8844. Ref: FX9988. Balance INR 50,000.' Parse this into JSON with txn_type 'credit', currency 'INR', and ensure the reference ID is exact, noting the channel as 'OTHER' or 'NETBANKING'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 8300.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8844"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""FX9988"",
+  ""balance_after"": 50000.00
+}
+```"
+"Your account XX8877 has been credited with ₹1,500.00 cashback for shopping. Ref: CB123. Bal: ₹4,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8877"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""CB123"",
+  ""balance_after"": 4000.00
+}"
+"A/c XX4431 debited for Rs. 2,000.00. Ref: 123456. [Message truncated...]","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4431"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""123456"",
+  ""balance_after"": null
+}"
+"Clarifying non-business hour transaction timing, I see pending states. Message: 'Rs. 1,200.00 debited from XX9988 to ELECTRIC@UPI. Status: Pending. Ref: UPI8899.' Since the status is pending, classify as 'uncertain' or 'parsed' with a note; per strict rules, if not final, mark 'uncertain' with a reason about the pending status.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending"",
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9988"",
+  ""counterparty"": ""ELECTRIC@UPI"",
+  ""date"": null,
+  ""reference_id"": ""UPI8899"",
+  ""balance_after"": null
+}"
+"Process this Net Banking debit alert into JSON. Ensure the channel is 'NETBANKING', the date format is YYYY-MM-DD, and the reference ID is copied exactly from the text:
+
+""Rs.8,750.25 debited from A/C XX5544 via NETBANKING for LIC Premium on 01-Nov-2023. Ref: NB998877. Balance: Rs.42,100.00. -HDFC Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8750.25,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""NB998877"",
+  ""balance_after"": 42100.00
+}"
+"A/c XX2201: ₹1,50,000.00 credited via NEFT from HDFC Bank on 2023-11-04. Ref: NEFT88210. Bal: ₹2,10,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 150000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""2201"",
+  ""counterparty"": ""HDFC Bank"",
+  ""date"": ""2023-11-04"",
+  ""reference_id"": ""NEFT88210"",
+  ""balance_after"": 210000.00
+}"
+"Parse this credit card payment notification. Although it involves money, classify it based on the text: if it says 'paid', it's a debit. Ensure the counterparty is the card issuer or merchant as stated:
+
+""Rs.5,600.00 debited from A/C XX8899 towards Credit Card Bill payment to HDFC BANK CC on 28-Sep-2023. Ref: CC Pay 778899. Balance: Rs.10,200.00. -Axis Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""HDFC BANK CC"",
+  ""date"": ""2023-09-28"",
+  ""reference_id"": ""CC Pay 778899"",
+  ""balance_after"": 10200.00
+}"
+"Parse the following Indian bank SMS into a structured JSON object adhering to our strict schema for transaction classification. Ensure all extracted fields like account_last4 and reference_id match the text verbatim, and use null for any missing data:
+
+""Dear Customer, Rs.2,450.00 debited from A/C XX8821 via UPI to merchant SWIGGY on 12-Oct-2023. Ref: 9988776655. Avail Bal: Rs.45,230.50. -HDFC Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""9988776655"",
+  ""balance_after"": 45230.50
+}"
+"Coaching on side-hustle income, I need to verify gig payment credits. Message: 'Rs. 3,500.00 credited to XX5522 from SWIGGY PARTNER via IMPS. Ref: GIG7788. Date: 2023-10-15.' Output a JSON object with result 'parsed', txn_type 'credit', channel 'IMPS', and counterparty 'SWIGGY PARTNER'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""5522"",
+  ""counterparty"": ""SWIGGY PARTNER"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""GIG7788"",
+  ""balance_after"": null
+}"
+"A/c XX7766: ₹1,200.50 credited on 2023-10-13. Ref: CR9900. Bal: ₹5,600.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1200.50,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7766"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-13"",
+  ""reference_id"": ""CR9900"",
+  ""balance_after"": 5600.75
+}"
+"I am optimizing client wealth strategies and need to log this early debt settlement payment. Parse the SMS into a JSON object to confirm the payout amount and reference:
+
+""Pre-payment: Rs. 1,00,000.00 debited from A/C XX6655 to 'HomeLoan Account' via NETBANKING on 20-11-2023. Ref: PREPAY5566. Balance: Rs. 50,000.75.""
+
+Output a single valid JSON object with 'txn_type' as 'debit' and 'channel' as 'NETBANKING'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""HomeLoan Account"",
+  ""date"": ""2023-11-20"",
+  ""reference_id"": ""PREPAY5566"",
+  ""balance_after"": 50000.75
+}"
+"A/c XX1212: ₹500.00 debited / ₹500.00 credited. Ref: 112233. Bal: ₹10,000.00","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message indicates both a debit and a credit of the same amount, making the net transaction type ambiguous."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1212"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""112233"",
+  ""balance_after"": 10000.00
+}"
+"A client is stressed about switching banks and sent me this portability confirmation SMS. Please parse it to verify the debit amount and the reference ID. Return a JSON object with the extracted data:
+
+""Portability Alert: Rs. 50,000.00 debited from A/C XX6677 via IMPS to 'NewBank Ltd' on 22-10-2023. Ref: PORT112233. Balance: Rs. 10,500.75.""
+
+Ensure the JSON output matches the required schema, with 'txn_type' as 'debit' and 'channel' as 'IMPS'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 50000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""NewBank Ltd"",
+  ""date"": ""2023-10-22"",
+  ""reference_id"": ""PORT112233"",
+  ""balance_after"": 10500.75
+}"
+"Navigating age-related banking requirements often involves verifying balance alerts for seniors. Take this message: 'Balance Alert: Your account XX6677 has Rs. 15,000.00 as of 10-Oct-2023.' Generate a JSON object where the result is 'parsed', txn_type is 'balance_alert', the amount field is null, and the balance_after field contains the exact figure from the text.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6677"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-10"",
+  ""reference_id"": null,
+  ""balance_after"": 15000.00
+}"
+"With deep expertise in mortgage amortization, I need to verify installment debits against bank statements. Here is an SMS: 'Home Loan EMI Rs. 35,500.50 debited from XX3344 via AUTOPEY on 05-Nov. Ref: EMI2023NOV. Balance Rs. 4,50,000.' Construct the JSON response identifying the channel as 'mandate' or 'OTHER' depending on the specific keyword 'AUTOPEY', and ensure the amount includes the paise correctly.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 35500.50,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""EMI2023NOV"",
+  ""balance_after"": 450000.00
+}
+```"
+"Account XX4410: ₹3,000.00 debited for Insurance Premium. Ref: INS991. Date: 2023-11-19. Bal: ₹15,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""Insurance Premium"",
+  ""date"": ""2023-11-19"",
+  ""reference_id"": ""INS991"",
+  ""balance_after"": 15000.00
+}"
+"A/c XX8821 credited with ₹12,500.00 via UPI from priya.k@fakebank on 2023-11-11. Ref: UPI99012.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 12500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""priya.k@fakebank"",
+  ""date"": ""2023-11-11"",
+  ""reference_id"": ""UPI99012"",
+  ""balance_after"": null
+}"
+"Helping clients close accounts requires understanding final settlement messages. Consider: 'Account XX5544 closed. Final payout Rs. 1,234.56 transferred to your linked account. Ref: CLOSE2023.' Generate a JSON object where the result is 'parsed', txn_type is 'credit' (as funds leave the bank to the user), and the channel is 'OTHER', ensuring the amount is precise.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1234.56,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""CLOSE2023"",
+  ""balance_after"": null
+}
+```"
+"Your a/c XX7718 debited for ₹1,200.00 on 2023-11-18. Ref: 88120. To: gym-membership@fakeupi.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7718"",
+  ""counterparty"": ""gym-membership@fakeupi"",
+  ""date"": ""2023-11-18"",
+  ""reference_id"": ""88120"",
+  ""balance_after"": null
+}"
+"₹25,000.00 credited to A/c XX4455 via UPI from amit.sharma@fakeupi. Ref: 301234567890. Date: 2023-12-15.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""amit.sharma@fakeupi"",
+  ""date"": ""2023-12-15"",
+  ""reference_id"": ""301234567890"",
+  ""balance_after"": null
+}"
+"As a consumer advocate warning against unethical advisor practices, I need to identify if this SMS is a scam or a real transaction. Parse it into a JSON object. If it looks like phishing, mark it as 'not_transaction' and explain why:
+
+""URGENT: Your A/C XX9988 will be blocked. Click http://fake-bank.com to verify. OTP: 123456. Do not share. Amount involved: Rs. 50,000.00.""
+
+Output a single valid JSON object with 'result' as 'not_transaction' and a clear 'reason'.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt: urgent threat of account blockage, suspicious URL, and OTP request indicate a scam."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Analyzing the impact of high-denomination notes on cash logistics, I found this ATM withdrawal alert. Parse this SMS into a JSON object, extracting the cash amount and the ATM channel indicator:
+
+""Cash Withdrawal: Rs. 10,000.00 debited from A/C XX3344 at ATM 'HDFC Bank - Connaught Place' on 12-10-2023. Ref: ATM556677. Balance: Rs. 45,200.50.""
+
+Output must be a valid JSON object with 'channel' as 'ATM' and 'txn_type' as 'debit'.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""HDFC Bank - Connaught Place"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""ATM556677"",
+  ""balance_after"": 45200.50
+}"
+"Dear Customer, your Credit Card ending in 8812 has a total due of ₹12,450.00 by 15-Nov-2023. Pay now to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a billing statement reminder, not a transaction event"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Analyzing cross-border asset reports, I need to parse this domestic transaction notification to ensure it's correctly logged before currency conversion. Convert this Indian bank SMS into a JSON object, paying attention to the UPI VPA format:
+
+""UPI Debit: Rs. 450.00 paid to 'CoffeeDay@oksbi' from A/C XX5543 on 10-10-2023. Ref: 99887766. Balance: Rs. 23,400.50.""
+
+The output must be a valid JSON object with keys: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5543"",
+  ""counterparty"": ""CoffeeDay@oksbi"",
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""99887766"",
+  ""balance_after"": 23400.50
+}"
+"As a fintech product manager focusing on Pix-like infrastructures, I need to test UPI failure scenarios. Parse this: 'Transaction Failed: Rs. 2,500.00 debit attempt from XX7788 to FOODAPP@UPI failed due to insufficient funds. Ref: FAIL9900.' The JSON result should be 'parsed' with txn_type 'failed', capturing the attempted amount and the specific failure reason in the 'reason' field if the schema permits, otherwise in the counterparty or reference context.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""XX7788"",
+  ""counterparty"": ""FOODAPP@UPI"",
+  ""date"": null,
+  ""reference_id"": ""FAIL9900"",
+  ""balance_after"": null
+}"
+"Process this multi-currency looking SMS (though INR is specified). Ensure currency is 'INR' and amount is parsed correctly despite the symbol placement:
+
+""Alert: INR 6,789.10 debited from XX5544 via CARD at Uber on 20-Aug-2023. Ref: UBER887766. Balance: Rs.12,345.60. -Citi Bank""","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 6789.10,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""Uber"",
+  ""date"": ""2023-08-20"",
+  ""reference_id"": ""UBER887766"",
+  ""balance_after"": 12345.60
+}
+```"
+"Evaluate this SMS that looks like a transaction but is actually a loan sanction letter preview. Classify as 'not_transaction' and explain it's a sanction advice, not a disbursement:
+
+""Your Personal Loan of Rs.2,00,000 has been sanctioned to A/C XX8899. Amount will be credited within 24 hours. Ref: SANCTION9988. -Bajaj Finserv""","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Loan sanction advice, not an actual disbursement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Alert: Your A/c XX8821 balance as of 2023-10-15 is ₹4,50,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-15"",
+  ""reference_id"": null,
+  ""balance_after"": 450200.00
+}"
+"Advising on financial literacy, I need to parse refund notifications. Message: 'Refund of Rs. 2,200.00 credited to XX4411 from MERCHANT XYZ via CARD reversal. Ref: REF5566. Balance Rs. 30,000.' Generate a JSON object with txn_type 'refund', channel 'CARD', and ensure the counterparty 'MERCHANT XYZ' is captured verbatim.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""4411"",
+  ""counterparty"": ""MERCHANT XYZ"",
+  ""date"": null,
+  ""reference_id"": ""REF5566"",
+  ""balance_after"": 30000.00
+}"
+"Process this UPI AutoPay mandate notification into a JSON object. Identify it as a 'mandate' type, extract the VPA and amount verbatim, and set the date based on the text provided:
+
+""You have successfully created a UPI AutoPay mandate of Rs.599.00 for VPA 'netflix@paytm' from A/C XX7765. Next debit date: 01-Dec-2023. Ref: MANDATE778899. -Axis Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 599.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7765"",
+  ""counterparty"": ""netflix@paytm"",
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""MANDATE778899"",
+  ""balance_after"": null
+}"
+"Your A/c XX4499 debited for ₹3,500.00 on 2023-10-12 via CARD. Ref: CRD8877. Merchant: PVR Cinemas. Bal: ₹22,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""4499"",
+  ""counterparty"": ""PVR Cinemas"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""CRD8877"",
+  ""balance_after"": 22000.00
+}"
+"Specializing in Open Banking security, I must flag potential phishing that mimics transaction alerts. Text: 'Security Alert: Rs. 99,000 debited from XX1100. If not you, call 1800-Fake.' This lacks a definitive confirmation or reference ID typical of real alerts. Classify as 'uncertain' or 'not_transaction' based on the warning tone, providing a reason in the JSON about the potential fraud indicator.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Suspicious contact number '1800-Fake' and missing reference ID indicate potential phishing"",
+  ""txn_type"": ""debit"",
+  ""amount"": 99000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1100"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Tnx: ₹150.00 debited A/c XX1234 to shop@fakebank. Ref: 123456. Bal: 500.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1234"",
+  ""counterparty"": ""shop@fakebank"",
+  ""date"": null,
+  ""reference_id"": ""123456"",
+  ""balance_after"": 500.00
+}"
+"Your A/c XX3366 balance is ₹2,50,000.00. This is a monthly alert for Dec 2023.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3366"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-01"",
+  ""reference_id"": null,
+  ""balance_after"": 250000.00
+}"
+"Parse this UPI payment to a person (P2P). Extract the mobile number or VPA as counterparty exactly as written:
+
+""Rs.2,000.00 debited from XX4455 via UPI to 9876543210 on 05-Dec-2023. Ref: P2P998877. Balance: Rs.18,000.00. -Bandhan Bank""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""9876543210"",
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""P2P998877"",
+  ""balance_after"": 18000.00
+}"
+"Explaining Chave Pix equivalents, I deal with VPA-based transfers. Message: 'Rs. 750.50 sent to friend@okaxis from XX6655. Ref: UPI123987. Time: 14:30.' The date is missing in standard format. Classify as 'uncertain' due to the missing YYYY-MM-DD date, setting the date field to null and providing a reason in the JSON.","```json
+{
+  ""result"": ""uncertain"",
+  ""reason"": ""Date missing in YYYY-MM-DD format"",
+  ""txn_type"": ""debit"",
+  ""amount"": 750.50,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""friend@okaxis"",
+  ""date"": null,
+  ""reference_id"": ""UPI123987"",
+  ""balance_after"": null
+}
+```"
+"Analyze this truncated date SMS. If the date is incomplete, set date to null in JSON and mark result as 'uncertain' if it affects parsing, otherwise parse with null date. Text: ""on 2023"":
+
+""Rs.500 debited from XX7788 on 2023. Ref: BADDATE001. Balance: Rs.1000. -PSB""","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 500,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7788"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""BADDATE001"",
+  ""balance_after"": 1000
+}"
+"Guiding a client through property appraisal documentation, I need to parse this payment confirmation for the appraisal fee. Convert the SMS into a JSON object:
+
+""Fee Payment: Rs. 5,000.00 debited from A/C XX7766 to 'PropValuation Services' via CARD on 15-11-2023. Ref: CARD889900. Balance: Rs. 45,000.25.""
+
+Ensure the JSON output has 'channel' as 'CARD' and 'counterparty' as 'PropValuation Services'.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""7766"",
+  ""counterparty"": ""PropValuation Services"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""CARD889900"",
+  ""balance_after"": 45000.25
+}
+```"
+"A/c XX3391 credited for ₹1,00,000.00 on 2023-11-17. Ref: SALARY-NOV. Bal: ₹1,45,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3391"",
+  ""counterparty"": ""SALARY-NOV"",
+  ""date"": ""2023-11-17"",
+  ""reference_id"": ""SALARY-NOV"",
+  ""balance_after"": 145000.00
+}"
+"Managing day-to-day operations, I need to parse ATM withdrawal slips translated to SMS. Text: 'Cash withdrawal Rs. 5,000 from XX9911 at ATM HDFC001. Ref: ATM554433. Balance Rs. 20,000.' Output a JSON object with channel 'ATM', txn_type 'debit', and the counterparty as the ATM ID or location string exactly as it appears.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""XX9911"",
+  ""counterparty"": ""ATM HDFC001"",
+  ""date"": null,
+  ""reference_id"": ""ATM554433"",
+  ""balance_after"": 20000.00
+}"
+"Parse this OTP message which contains a monetary figure but is not a transaction. Output JSON with result 'not_transaction', a clear reason, and nulls for all transaction-specific keys:
+
+""Your OTP for transaction of Rs.12,500 is 493821. Valid for 10 mins. Do not share with anyone. A/C XX3344. -Yes Bank""","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP verification message, not a completed transaction notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Transform this credit card bill reminder into a JSON object classified as 'not_transaction'. Ensure the 'reason' states it is a payment due notice, and all fields like txn_type and channel are null:
+
+""Your Credit Card bill for A/C XX1122 is due. Total Amount: Rs.45,200. Minimum Due: Rs.2,260. Due Date: 25-Oct-2023. Pay now to avoid late fees. -Standard Chartered""","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Payment due notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A customer is confused about the Total Cost of Credit and sent me this SMS. Please parse it to isolate the specific debit transaction from the message text. Return a JSON object with the extracted amount, channel, and reference ID:
+
+""Alert: Rs. 12,000.00 debited from A/C XX7788 via NEFT to 'LoanRepay@hdfc' on 15-10-2023. Ref: NEFT123456. Balance: Rs. 5,600.00.""
+
+Ensure the JSON follows the exact schema, using 'INR' for currency and null for any non-applicable fields.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""LoanRepay@hdfc"",
+  ""date"": ""2023-10-15"",
+  ""reference_id"": ""NEFT123456"",
+  ""balance_after"": 5600.00
+}
+```"
+"A/c XX1188 credited for ₹1,00,000.00 via NEFT from Govt of India. Ref: NEFT887766. Date: 2023-11-01.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""1188"",
+  ""counterparty"": ""Govt of India"",
+  ""date"": ""2023-11-01"",
+  ""reference_id"": ""NEFT887766"",
+  ""balance_after"": null
+}"
+"Advising on rotative credit, I see minimum payment warnings. Message: 'Min due Rs. 500 on CC XX4477. Total due Rs. 10,000. Pay by 20th.' This is a reminder, not a transaction. Set result to 'not_transaction', reason to 'Payment reminder', and all other fields to null.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"अपने खाते XX1234 से ₹500.00 डेबिट किए गए। Ref: 1234567890. शेष राशि: ₹10,000.00।","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1234"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""1234567890"",
+  ""balance_after"": 10000.00
+}"
+"A/c XX1122 debited for ₹1,250.50 at Starbucks on 2023-11-07 via CARD. Ref: CARD9912. Bal: ₹8,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1250.50,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""Starbucks"",
+  ""date"": ""2023-11-07"",
+  ""reference_id"": ""CARD9912"",
+  ""balance_after"": 8400.00
+}"
+URGENT: Your account XX8899 is blocked. Call +91-9999999999 immediately to reactivate.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a security alert about account blocking, not a financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Txn: ₹1,50,000.00 debited from A/c XX4492 on 2023-10-12 for NEFT transfer to Mr. Rajesh Kumar. Ref: N1234567890. Bal: ₹12,400.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 150000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4492"",
+  ""counterparty"": ""Mr. Rajesh Kumar"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""N1234567890"",
+  ""balance_after"": 12400.50
+}"
+"प्रिय ग्राहक, आपके खाते XX7712 से ₹2,000.00 डेबिट किए गए। मर्चेंट: Reliance Retail. दिनांक: 2023-11-02. शेष: ₹15,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""Reliance Retail"",
+  ""date"": ""2023-11-02"",
+  ""reference_id"": null,
+  ""balance_after"": 15400.00
+}"

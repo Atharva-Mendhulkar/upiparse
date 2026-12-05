@@ -1,0 +1,28 @@
+date,step,tool,credits_before,credits_used,credits_after,notes
+2026-11-29,Starting balance,—,0,0,1250,Initial balance: 1000 base + 250 bonus
+2026-11-29,Pilot 200-row invent,Invent a Dataset,1250,20,1230,Dataset ID aebfa94d-8fa2-47ed-96ac-4e0b2e614062 (upiparse-pilot-200)
+2026-11-30,Pilot AutoScientist 1-iter launch,AutoScientist,1230,9,1221,Exp ID 6374430a-0e79-4d56-912e-e5e61d75de31 (Qwen/Qwen3.5-2B; 106+900 aug rows). Hypothesis (unverified): 9.0 credits was 900 augmentation_domain_rows x 0.01 rather than training itself.
+2026-11-30,Tightened 50-row invent test,Invent a Dataset,1221,5,1216,Dataset ID b0ec6397-2213-4922-9ca4-2af1dd3b7cef (upiparse-tight-50)
+2026-11-30,Hindi Expand 50-row test,Expand,1216,1,1215,Dataset ID e205f98d-81f8-4df9-974f-9db264e88362 (57 Hindi rows generated)
+2026-11-30,Stage 1a: not_transaction 400,Invent a Dataset,1215,40,1175,Dataset ID 06d71343-c4d3-431e-aa67-666a5db17324 (upiparse-not-txn-400)
+2026-11-30,Stage 1b: uncertain 200,Invent a Dataset,1175,20,1155,Dataset ID 187235a1-0cb3-4dd1-9857-fec52c5e82ac (upiparse-uncertain-200)
+2026-11-30,Stage 2: parsed 800,Invent a Dataset,1155,80,1075,Dataset ID 18850d93-2648-4ab8-8c44-8ebdca6510b1 (upiparse-parsed-800)
+2026-11-30,Stage 3: Hindi Expand 400,Expand,1075,4,1071,Dataset ID e991e8be-c13d-4023-992a-35add02ef90b (from bd64c9c8). VERIFIED balance on dashboard Dec 1 17:15 IST: 1071.
+2026-11-30,Clean-v1 AutoScientist (1 iter),AutoScientist,1071,none visible,1071,Exp ID 28c09f3c-66ea-4b4e-803b-bbeac1747c21 (1702 rows 1ep). Charge: none visible; balance unchanged at 1071 since the Clean-v1 launch (dashboard verified Dec 1 17:15 IST).
+2026-12-01,Clean-v2 AutoScientist (1 iter),AutoScientist,1071,none visible,1071,Exp ID 6abce9e6-56ca-45c8-8ed4-0bd1027cfea7 (1702 rows 3ep). Charge: none visible; balance unchanged at 1071 since the Clean-v1 launch.
+2026-12-01,Clean-v3 AutoScientist (1 iter),AutoScientist,1071,none visible,1071,Exp ID 5a9023cb-efce-4883-8b18-a0ad504c9e21 (1692 rows 6ep). Charge: none visible; balance unchanged at 1071 since the Clean-v1 launch.
+2026-12-01,LC-25pct AutoScientist (1 iter - canceled),AutoScientist,1071,none visible,1071,Exp ID 5d9bac2e-5b93-4be4-b065-e3ff874b9ce6 (1266 rows 2ep). Charge: none visible; balance unchanged at 1071 since the Clean-v1 launch.
+2026-12-01,LC-50pct AutoScientist (1 iter - canceled),AutoScientist,1071,none visible,1071,Exp ID 0ed6f66d-365f-4e6c-8585-8320c9d24a5e (1690 rows 3ep). Charge: none visible; balance unchanged at 1071 since the Clean-v1 launch.
+2026-12-01,LC-25pct AutoScientist relaunch (1 iter),AutoScientist,1071,none visible,1071,Exp ID bd1fe97c-c259-4f5d-89ee-9a1a2d14713a (1266 rows 2ep). Verified available_credits=1071.0 at next API call.
+2026-12-01,Dev set EN 260,Invent a Dataset,1071,26,1045,Dataset ID db4a0653-230e-4ba2-b43f-936fb53034cd (upiparse-dev-en-260)
+2026-12-01,Dev set Unseen/Hinglish 60,Invent a Dataset,1045,6,1039,Dataset ID 1d53a7a5-5b14-43df-8a8f-03016d111759 (upiparse-dev-unseen-60)
+2026-12-01,Dev set Hindi Expand 75,Expand,1039,1,1038,Dataset ID 0e026fbe-6b47-4c21-96a1-7212c19cc06a (estimated_credits_consumed=1.0)
+2026-12-01,LC-50pct AutoScientist relaunch (1 iter),AutoScientist,1038,none visible (pending),1038,Exp ID ae1b7acb-f8fe-42cc-9300-5539b0eef362 (1690 rows 3ep; launched after lc_25pct bd1fe97c succeeded)
+2026-12-01,v4 targeted 350 (mandate/failed/refund/ATM),Invent a Dataset,1038,35,1003,Dataset ID c6ee8a6b-499f-420b-87f3-6537bd33cd02 (upiparse-v4-targeted-350)
+2026-12-01,v4 Hinglish seen-family 200,Invent a Dataset,1003,20,983,Dataset ID 50042cba-8514-4880-afb4-99fc23eda743 (upiparse-v4-hinglish-200)
+2026-12-01,v4 uncertain 150 (3 types),Invent a Dataset,983,15,968,Dataset ID 0593e17c-987c-47e5-a335-dd4724870b72 (upiparse-v4-uncertain-150)
+2026-12-01,Dev2 set 150,Invent a Dataset,968,15,953,Dataset ID dc66de52-1029-4f2f-a1d0-a8c944e54716 (upiparse-sealed-150 renamed to dev2.jsonl; confirms lc_50pct ae1b7acb charged 0)
+2026-12-01,Clean-v4 Run A (v3 recipe 6ep),AutoScientist,953,none visible,953,Exp ID bab72c6f-bc3b-4667-a290-5c30446ee9b7 (2331 rows 6ep; succeeded)
+2026-12-01,Clean-v4 Run B (3 iter - canceled),AutoScientist,953,none visible,953,Exp ID 403f4e83-2f3b-4a47-8096-c833553de05e (canceled; unfixed date dataset)
+2026-12-02,v4-fixed Run A (v3 recipe 6ep),AutoScientist,953,none visible,953,Exp ID fec8edfb-d4d3-4a19-8043-8cad25302e1a (2331 rows 6ep on 9761a595; succeeded). Verified balance 953 Dec 4 22:31 IST.
+2026-12-02,v4-fixed Run B (3 iter AutoScientist),AutoScientist,953,none visible,953,Exp ID 4a2c101b-ce42-4418-b121-e61c85b12b35 (2331 rows max_iter=3 on 9761a595; succeeded). Verified balance 953 Dec 4 22:31 IST.

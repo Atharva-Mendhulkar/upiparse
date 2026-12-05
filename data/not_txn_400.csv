@@ -1,0 +1,3653 @@
+enhanced_prompt,enhanced_completion
+Maintenance Notice: Mobile banking app will be unavailable from 1 AM to 3 AM for updates.,"{""result"":""not_transaction"",""reason"":""message is maintenance notice only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Upgrade Offer: Move to Gold Savings Account with higher interest. Eligible XX7711. Apply now.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lottery Winner: You selected for Rs.50,000 gift. Pay processing fee Rs.500 at bit.ly/gift-pay. Act fast.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Warning: Your account XX9901 will be suspended due to pending KYC. To update, visit https://bank-kyc-portal.com immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing warning message not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Credit Card Bill Rs 12,450 due on 25th Oct. Min due Rs 620. Pay now to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 887766 for UPI registration on A/c XX5588. Valid 3 mins. Keep this code secret to prevent fraud.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is OTP verification alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Urgent: Your account needs re-KYC. Pay Rs.1000 penalty at bit.ly/re-kyc or account will be dormant.,"{""result"":""not_transaction"",""reason"":""phishing scam alert message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Notification: Your new Debit Card is dispatched via post to registered address. Track: bit.ly/trk-card.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card dispatch notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your account XX3310 is now eligible for the 'Privilege Banking' program. Contact your relationship manager for more.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""account eligibility notification message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding a new beneficiary for a transfer of Rs.25,000 is 449201. Do not share this with anyone. Valid for 10 mins.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your credit card XX7719 total outstanding amount of Rs 12,450 is due on 20-Oct. Pay via app to avoid interest charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Final Warning: Update KYC within 24 hrs paying Rs.2000 fee at bit.ly/kyc-upd or face account freeze.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt requesting fee payment"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Loan of Rs.5L waiting! Click bit.ly/ln-offer to claim. Low interest. Valid till 30th.,"{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Your request to enable International Transactions on your Debit Card XX9912 has been processed successfully.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""service update not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your monthly SIP of Rs.5,000 for Mutual Fund investment is scheduled for tomorrow. Please maintain balance in account XX8821.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""future scheduled payment notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Urgent: Account verification pending. Update details at http://bank-fake-update.com now.,"{""result"":""not_transaction"",""reason"":""phishing attempt not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Alert: e-Statement for period Oct-Dec is ready. Download securely from bit.ly/stmt-down. Do not reply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Alert is statement notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your request to change the billing cycle for Credit Card XX4456 has been processed successfully. New cycle starts from 1st Oct.,"{""result"":""not_transaction"",""reason"":""billing cycle update notification"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Warning: Your account XX4410 is blocked due to missing KYC. Pay Rs.1,000 processing fee at http://bank-kyc.com","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Special FD Scheme: Earn 7.5% p.a. on deposits above Rs 1L. Offer valid till 30th Nov for A/c XX2290.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Scheduled Downtime: UPI services may be intermittent between 11 PM tonight and 2 AM tomorrow. Regards, Bank Team.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""service downtime notification message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Win a free trip to Dubai! Enter your account details and win the lucky draw. Click here to participate: https://win-trip.com,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Exclusive Offer: Upgrade to Platinum Card & get 5X rewards. Apply now: bit.ly/upg-card. T&C apply.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Win Rs 1 Crore! Your mobile number has been selected for the Mega Bank Lottery. Claim your reward at https://win-cash.biz,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a spam lottery scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 9923 for NetBanking login attempt. If not you, ignore. Do not share OTP with bank staff.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your Home Loan account XX7712 has been successfully shifted to a new interest rate of 8.25% as per your request.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""interest rate update notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for verifying the payment of Rs.8,000 to Amazon is 129930. Valid for 10 mins. - Zenith Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your new debit card for XX7788 is dispatched and will arrive in 5 working days. Track online.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""card dispatch notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 663821 for registering mobile number for SMS alerts. Valid for 5 mins. Keep it confidential.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Payment Reminder: Total amount due on your Credit Card XX5567 is Rs 8,420. Due date is 12-Oct. Avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your monthly account statement for A/c XX3311 is ready. View it at https://bank-stmt.com/view or check your email.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a statement notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 440192 for card transaction verification of Rs.1. Valid for 3 mins. Ignore if not initiated by you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp verification code"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Fixed Deposit XX9910 is maturing on 15-Oct. To renew or liquidate, visit your nearest branch.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a maturity notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Scam Warning: Lottery win SMS is fake. Do not pay processing fee. Report such messages to cyber cell.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is scam warning alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP for verifying the transfer of Rs.15,000 to your son is 220193. Valid for 10 mins. - Apex Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp verification alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Upgrade Alert: Eligible for Credit Limit increase to Rs.2L. Accept offer: bit.ly/lim-up. No cost.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Credit Card Bill due on 25th. Total Due Rs 45,000. Min Due Rs 2,250. Pay now to avoid late fee.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Security notification: A new device (Android 13) has logged into your mobile banking app for A/c XX4400.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Security alert not a financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 552109 for verifying your mobile number for the UPI app. Do not share this with anyone to keep your account safe.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, please note that the branch at MG Road will be closed for renovation from 12-Sep to 15-Sep. Use our ATMs instead.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""branch closure notice not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Personal Loan of Rs 2.5L @9.9% p.a. for XX4521. Click bit.ly/loan-offer to avail. T&C apply.,"{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+SIP Reminder: Rs 5000 deduction scheduled for 10th Nov from XX7712 for Mutual Fund Scheme XYZ.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Scheduled reminder not executed yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Get an instant Personal Loan of Rs 2 Lakhs with zero documentation. Apply now using the link: https://quick-loan-bank.in,"{""result"":""not_transaction"",""reason"":""promotional loan advertisement message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 665544 for UPI payment authorization on A/c XX9944. Valid 3 mins. Bank never asks for OTP via call.,"{""result"":""not_transaction"",""reason"":""alert message no transaction occurred"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 4456 for adding payee 'Electric Board' for bill payment. Keep this code confidential.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Update: E-statement for Credit Card XX5566 for Sep 2023 is ready. View it on our official mobile app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Statement notification is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 331029 for your Credit Card transaction of Rs 4,500 at Amazon. Please enter this code on the payment page.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp request"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 883421 for changing registered email ID. Valid for 10 mins. Keep this OTP secure and private.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your Car Loan EMI of Rs 8,500 is due on 7th Oct. Ensure funds in account XX4419 to avoid bounce charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 881022 for UPI payment of Rs 100. Valid for 2 minutes. Do not share this OTP with anyone, including bank staff.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, the minimum amount due for your credit card XX9002 is Rs.2,500. Pay by 20-Oct to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Personal Loan Offer: Rate reduced to 9.9% for salaried customers. Apply via XX5544 today.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a promotional loan offer"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Statement Ready: E-statement for Savings Account XX8899 for Q3 is available for download.,"{""result"":""not_transaction"",""reason"":""statement availability notification only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: SIP of Rs 5,000 scheduled for 10th Oct from A/c XX1199. Ensure funds are available in account.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your e-statement for the month of September 2023 for A/c XX3344 is now available. Download from the mobile app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""notification about statement availability"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Security Alert: Your registered mobile number for A/c XX8811 has been updated successfully. Contact us if not you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Exclusive Offer: Upgrade your Classic Card XX6612 to Signature Card and enjoy free lounge access. T&C apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your Debit Card XX8812 has been dispatched via Speed Post. Track your shipment at https://apexbank.in/track,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card dispatch notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Get 5% cashback on all dining spends above Rs 2,000 using your Platinum Card XX2288. Offer valid till 31st Oct.","{""result"":""not_transaction"",""reason"":""promotional offer description not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+System Update: Cheque book request for A/c XX3355 is processed. Will be delivered to registered address soon.,"{""result"":""not_transaction"",""reason"":""system update not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Due Date Reminder: Credit Card XX8855 bill Rs 32,100 due on 30th Oct. Pay min Rs 1,605 to avoid penalty.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""reminder message not actual payment"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Security Alert: Login detected from new device. If not you, block card XX5566 via app or call helpline.","{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Credit Card Due: Minimum payment Rs 3,000 required by 25th to maintain credit score.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""payment reminder not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Due Alert: Personal Loan installment of Rs 8,500 due on 7th from XX9988.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert message not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: A login attempt was made from a new IP address in Mumbai for your NetBanking A/c XX1100. Ignore if you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Login alert is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Credit Card Due: Total Rs.45,000. Min Due Rs.2250 by 20th. Avoid interest on unpaid balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Enjoy 0% EMI for 6 months on electronics purchases above Rs 10,000 with your Credit Card XX3322. Shop now.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the purchase of Rs.4,500 at Reliance Digital is 661029. Valid for 5 mins. - Nova Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Suspicious login attempt detected. Reset password immediately at http://phish-site.com.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 110293 for adding a new payee for Rs 2,000. Do not disclose this code to any bank official or third party.","{""result"":""not_transaction"",""reason"":""otp message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Loan Due: Business Loan EMI Rs 45,000 due on 10th Dec for XX6699. Late fee applicable after due date.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""future payment reminder not executed"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Credit Card XX9012 is now eligible for a limit upgrade to Rs 5,00,000. Apply now at https://bank-up.co/limit","{""result"":""not_transaction"",""reason"":""promotional message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Scam Alert: Ignore calls claiming to be bank staff asking for OTP. Bank never asks for OTP over phone.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Alert: A login attempt was made to your account XX3312 from a new device in Mumbai. If this wasn't you, change your password.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""login alert is not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 559102 for NetBanking login. Valid 3 mins. Bank never asks for OTP. Keep it secret. -SBI,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is login otp alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Service Update: SMS alerts service resumed after temporary disruption. Previous pending alerts cleared.,"{""result"":""not_transaction"",""reason"":""service update notification only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Notification: Your new debit card for A/c XX9901 is dispatched. Expected delivery in 5 working days.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card dispatch notification is not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Festival Offer: Get 10% cashback on dining with XX6655. Max cashback Rs 500. Valid till 30th Nov.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Cashback Alert: Earn Rs 250 on fuel spends with XX2277 this month. Terms apply. Check app for details.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+HDFC Bank Alert: Your OTP 849201 is for adding beneficiary Ms. Anjali Sharma. Do not share. Valid for 5 mins.,"{""result"": ""not_transaction"", ""reason"": ""message is an otp verification alert"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Lottery Winner: Claim Rs 5 Lakhs prize. Send bank details to http://fake-lottery-claim.com.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""scam message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Get 5% extra interest on Fixed Deposits above Rs.1 Lakh! Open your FD today via the mobile app and grow your savings faster.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Your Credit Card XX3345 bill for the period Aug-Sep is now available. Total amount due: Rs.8,900. Due date: 22-Sep.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""bill notification not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your monthly e-statement for account XX5521 is now available. Download it from the mobile app or portal at https://bank-stmt.com,"{""result"":""not_transaction"",""reason"":""statement notification not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Notice: The branch at MG Road will remain closed on Monday due to a local holiday. - Apex Bank,"{""result"":""not_transaction"",""reason"":""branch closure notice not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Cashback Offer: Get 10% back on grocery spends up to Rs 500. Valid till 30th on XX2211.,"{""result"":""not_transaction"",""reason"":""promotional offer description not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Get cashback of Rs.200 on your first utility bill payment of Rs.1,000 or more using the mobile app. Valid till 30-Sep.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"ALERT: Your account XX6677 has been locked due to 3 failed login attempts. To unlock, visit your nearest branch.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your Credit Card XX8890 total due of Rs.45,000 is pending. Please pay by 18-Sep to maintain your credit score.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, our NetBanking services will be unavailable for maintenance from 2 AM to 5 AM on Sunday, 15th Oct.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is service maintenance notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your OTP for updating the mobile number linked to A/c XX7711 is 663019. Do not share this with any bank official.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP: 551029 for verifying your email address for NetBanking registration. Please enter this on the secure page.,"{""result"":""not_transaction"",""reason"":""OTP verification message not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your Fixed Deposit XX8822 will mature on 15-Nov. Please visit the branch to renew or withdraw.","{""result"":""not_transaction"",""reason"":""maturity notification not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 1129 for online transaction of Rs 15,000. Validity 10 mins. Bank never asks for OTP.","{""result"":""not_transaction"",""reason"":""alert message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Your Home Loan EMI of Rs 18,400 is scheduled for 5th Oct. Please ensure sufficient balance in A/c XX9901.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 227465 for UPI payment of Rs 3200. Valid 2 mins. Share OTP only if you initiated transaction.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Upgrade Alert: Eligible for Credit Limit increase to Rs 2L on XX9911. Accept via app or SMS YES.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Promotional alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fraud Alert: Do not click links claiming KYC update. Bank never asks for OTP or PIN via SMS or email.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a fraud alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your request to change the registered mobile number for account XX2219 has been successfully completed. Thank you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mobile number update confirmation only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"SIP Alert: Mutual Fund investment of Rs 2,000 due on 5th Nov from A/c XX1166. Maintain sufficient balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Alert for future due payment"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 552910 for UPI transaction request on A/c XX3310. Valid 3 mins. Never share OTP with anyone.,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Get 5% cashback on all dining spends this weekend with your Platinum Card XX7712. T&C apply. Offer valid till Sunday.,"{""result"":""not_transaction"",""reason"":""promotional message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Vehicle Loan EMI Rs 18,200 due on 15th Nov for XX2299. Auto-debit will be attempted.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""reminder of future due payment"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 229103 for adding a new beneficiary for Rs 10,000. If you did not initiate this, call 1800-999-0001 immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Car Loan EMI reminder: Rs 22,000 due on 15th. Please maintain balance in XX6655.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 992837 for UPI PIN change request. Valid 5 mins. If not initiated by you, report fraud immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 772104 for your NetBanking login. If you did not request this, please report it immediately to our security team.","{""result"":""not_transaction"",""reason"":""message is login OTP alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 482910 for UPI txn of Rs 5500 to Merchant. Valid 2 mins. Do not share. -HDFC Bank,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP for validating your mobile number change for account XX1122 is 556710. Do not share this code. - Nova Bank,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is security verification code"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Congratulations! You won Rs 1 Lakh lottery. Claim now at http://scam-link.net to receive.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the purchase of Rs 8,000 at Flipkart is 228109. This OTP expires in 10 minutes. Do not share.","{""result"":""not_transaction"",""reason"":""otp message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Reminder: Your Fixed Deposit XX4450 will mature on 15-Oct-2023. Please visit the branch or app to renew your investment.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a maturity reminder notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Phishing Warning: Do not click links in SMS asking for password. Bank never requests password via SMS.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your monthly e-statement for Credit Card XX7710 is now available for download on the mobile app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is statement availability notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"REMINDER: Credit Card bill Rs.12,450 due on 25th. Min due Rs.600. Pay now to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your Credit Card XX7782 has been blocked temporarily due to multiple incorrect PIN attempts. Call 1800-999-0000 to unblock.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card blocked due to incorrect PIN"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Home Loan EMI of Rs 35,000 due on 10th. Auto-debit will be initiated from XX3344.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Future scheduled payment notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, we are offering an attractive 7.5% interest rate on Fixed Deposits for senior citizens. Open one today.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is promotional marketing content"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Minimum due Rs 1,500 on Credit Card XX4455 is overdue. Pay immediately to protect credit score.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, your request for a cheque book for account XX4491 has been processed and will be delivered in 3 days.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Cheque book delivery notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your OTP for updating the email address for account XX6612 is 112093. Valid for 10 minutes. - Global Bank,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, the minimum amount due of Rs 2,500 for your Credit Card XX3341 is due on 12-Oct. Avoid late fees by paying now.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 661029 for beneficiary addition in IMPS. Valid 3 mins. Keep your OTP confidential. -PNB Bank,"{""result"":""not_transaction"",""reason"":""OTP message for beneficiary addition"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Alert: Your Cheque Book request has been processed. Dispatch expected in 5 working days. Track: bit.ly/chq.,"{""result"":""not_transaction"",""reason"":""informational alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Exclusive Offer: Upgrade to Platinum Credit Card XX9900 & get 2x reward points. Apply: bit.ly/up-card.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional marketing content"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Get a flat Rs.500 cashback on your first international spend with your new Credit Card XX1109. T&C apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Security Alert: Your card XX7711 is blocked due to multiple wrong PIN attempts. Visit branch to unblock.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Exclusive Offer: Upgrade to Platinum Credit Card for A/c XX8821. Enjoy 5% cashback. Call 1800-Fake-Bank.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Reminder: Mutual Fund SIP Rs 2000 due on 5th Dec from XX5511. Ensure account has sufficient balance.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""reminder not an actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Important: Bank server maintenance is scheduled from 2 AM to 5 AM on Sunday. NetBanking and UPI services will be unavailable.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is service maintenance notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"URGENT: Your KYC for A/c XX1122 has expired. Pay a penalty of Rs 5,000 to avoid account freeze. Visit https://kyc-verify.net","{""result"":""not_transaction"",""reason"":""phishing attempt not real transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 8832 for adding beneficiary 'Rahul' for NetBanking transfer. Do not disclose to anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Your NetBanking password for user XX4412 will expire in 3 days. Please change it now at https://bank-secure.com,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""password expiration alert notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Offer Alert: Zero fee on Gold Credit Card upgrade for A/c XX6633. Valid till 15th Dec. Call to know more.,"{""result"":""not_transaction"",""reason"":""promotional offer notification message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 661029 for adding beneficiary for Rs 50,000. If this request was not initiated by you, call us immediately.","{""result"":""not_transaction"",""reason"":""otp verification not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Special Offer: Get a 0% interest rate for 6 months on a new Personal Loan up to Rs.2 Lakhs. Call 1800-112-334,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional offer only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the payment of Rs.5,400 via NetBanking is 776123. Valid for 10 minutes. Never share your OTP with anyone.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an OTP notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Earn up to 7.5% p.a. interest on Fixed Deposits for a tenure of 3 years. Open an FD today via the Apex Bank app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Credit Card XX6612 minimum amount due of Rs 1,100 is pending. Please pay by 10th Oct to avoid fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 667812 for the verification of your email address for account XX5540. Valid for 10 minutes. Do not share this code.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""email verification code message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding beneficiary for payment of Rs 25,000 is 882910. Do not share this with anyone. Valid for 10 mins.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Payment Due: Credit Card XX3377 bill of Rs 8,900 due tomorrow. Min due Rs 450. Avoid interest charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Reminder message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Notification: Quarterly account statement generated. View online at bit.ly/q-stmt. Do not reply to SMS.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Notification only no financial movement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Congratulations! You are eligible for a Platinum Credit Card upgrade. Enjoy free lounge access and higher limits. Apply now.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Alert: Your ATM PIN for card ending XX7734 has been successfully changed. Contact helpdesk if not you.,"{""result"":""not_transaction"",""reason"":""PIN change alert is not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Congratulations! You are eligible for a Home Loan top-up of Rs.10 Lakhs at a special rate. Apply via app.,"{""result"":""not_transaction"",""reason"":""promotional loan offer notification"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 339102 for NetBanking login on A/c XX6671. Valid 5 mins. Bank never asks for OTP. Keep it secret.,"{""result"":""not_transaction"",""reason"":""login OTP message not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, please update your KYC to avoid account freeze. Visit https://bank-official-kyc.com and upload your Aadhar card.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a phishing attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 445678 for UPI PIN setup on A/c XX8832. Valid 3 mins. Never share this code with bank officials.,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Your account XX5501 is currently under review for security reasons. Please call 1800-123-4567 for further verification.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security review notification message only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Credit Card bill generated. Total Amount Rs 62,000. Due Date 20th. Pay online to earn points.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""bill generated not payment made"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Security Alert: A new device has logged into your account XX4412 from Mumbai. If this wasn't you, lock your account.","{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Urgent: Your bank account XX3344 will be suspended if KYC is not updated by tomorrow. Visit http://secure-bank.in/kyc,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is phishing attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your insurance premium of Rs 12,000 is due on 15th Oct. Please maintain balance in account XX9912.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 551029 for verifying your mobile number update request for account XX6673. Valid for 5 minutes. Do not share this OTP.,"{""result"":""not_transaction"",""reason"":""OTP verification message not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 771293 for confirming beneficiary addition. Do not disclose. Bank officials never ask for OTP.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Car Loan EMI Rs.15,200 due tomorrow. Late payment charges apply. Pay via app or branch.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your new Visa Debit Card ending in XX6610 has been dispatched via Speed Post. Track your shipment at https://track-bank.in,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""card dispatch notification no funds"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding a beneficiary for Rs.5,000 is 661024. If not requested, contact us at 1800-222-333.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Special Rate: Fixed Deposit at 7.25% for senior citizens. Open new FD for A/c XX8866 via branch or app.,"{""result"":""not_transaction"",""reason"":""promotional offer not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Card Activation: Your new credit card XX2244 is ready for activation. Call 1800-ACTIVATE.,"{""result"":""not_transaction"",""reason"":""card activation notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Fake Alert: Your account XX8899 is blocked. Update details at secure-bank-login.com to reactivate.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Bill Due Alert: Total outstanding Rs 45,200 on Credit Card XX9912. Due date 28th Oct. Pay min Rs 2,260.","{""result"":""not_transaction"",""reason"":""alert_only_no_payment_made"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Urgent: Your reward points worth Rs.2,000 will expire on 31-Oct. Redeem them now at http://rewards-bank.in/redeem","{""result"":""not_transaction"",""reason"":""message is promotional reward alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Promo: Refer a friend & get Rs.500. Friend gets Rs.500. Terms apply. Refer now: bit.ly/ref-fri.,"{""result"":""not_transaction"",""reason"":""promotional message no financial activity"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 992837 for adding payee in IMPS. Do not share. Bank will never ask for this code over phone.,"{""result"":""not_transaction"",""reason"":""otp message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Bill Payment Reminder: Electricity bill auto-pay of Rs 3,500 scheduled for 12th from XX4455.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""reminder not actual payment yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Bill Reminder: Insurance premium Rs 12,000 due on 20th Nov for policy linked to XX9922. Pay online.","{""result"":""not_transaction"",""reason"":""reminder not actual payment"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 440192 for the payment of Rs 3,000 to Airtel. If this transaction was not initiated by you, call 1800-000-1111.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is OTP verification request"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, your Credit Card XX3341 has been dispatched via BlueDart. Tracking ID: 123456789. Please collect it from your address.","{""result"":""not_transaction"",""reason"":""card dispatch notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"URGENT: Your KYC expired. Pay penalty Rs 5,000 via http://fake-kyc-update.com to unblock account XX1122.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt detected not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fixed Deposit Maturity Alert: Rs 1,00,000 matures on 30th. Renew online or visit branch.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 998877 for registering mobile number for A/c XX5511. Valid 5 mins. Keep your OTP confidential always.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp verification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+URGENT: Your account XX4410 is flagged for suspicious activity. Verify your identity at https://bank-security-check.in,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your credit score has improved! You are now eligible for a pre-approved loan of Rs.2 Lakhs. Check app now.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional loan offer"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Your account XX1123 has been credited with a simulated reward of Rs.1,000. Claim at http://bank-gift.in/win","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""simulated reward phishing alert detected"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Notification: Your request for e-statement for A/c XX2244 is successful. Check registered email inbox.,"{""result"":""not_transaction"",""reason"":""e-statement request notification only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Next EMI of Rs 15,500 for Personal Loan due on 1st Nov from A/c XX4499. Arrange funds timely.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Your account XX7712 has been linked to the Aadhaar seeding process. Please visit the branch for final verification.,"{""result"":""not_transaction"",""reason"":""informational alert not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your SIP of Rs.5,000 is scheduled for 5th Oct. Please maintain funds in account XX9901.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a future schedule notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fake Alert: Your account is blocked. Verify identity by entering details at http://wrong-url-bank.net now.,"{""result"":""not_transaction"",""reason"":""phishing alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 334455 for your NetBanking login. If you did not request this, please contact our fraud department at 1800-111-2222.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is login otp alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fraud Alert: Someone tried to change your mobile number. If not you, call helpline 1800-XXX-XXXX immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Security alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Notification: Debit card XX4422 dispatched via post. Expected delivery in 5 working days.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card dispatch notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 849201 for adding beneficiary to A/c XX1234. Valid for 5 mins. Do not share. BankAlert,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message for beneficiary setup"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP: 774012 for the payment of Rs 1,200 on Zomato. If not initiated by you, call our fraud helpline immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp alert not record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 6655 for UPI mandate creation of Rs 2000/month. Do not share this OTP with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Maintenance: UPI services will be unavailable from 11 PM to 1 AM for system upgrade. Sorry for inconvenience.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Service maintenance notice not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your Credit Card XX5567 total amount due of Rs.12,340 is due on 20-Sep. Avoid late fees by paying via the app now.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""payment reminder not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, the monthly interest on your Savings Account XX2210 has been credited. Check your balance via the mobile app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""notification without transaction details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Urgent: Your KYC for account XX8832 has expired. Pay a penalty of Rs.5,000 immediately at http://bit.ly/kyc-update-now","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt with suspicious link"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your account XX7733 is selected for a special interest rate of 7.5% on savings. Terms and conditions apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is informational rate notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Security: Your account XX3321 was accessed from a new browser in Delhi. If this was not you, change your PIN.","{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+URGENT: KYC expired. Pay penalty Rs 5000 via link http://fake-bank-kyc.com or account blocked.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 3341 for card transaction of Rs 12,500 at Online Store. Validity 10 mins. Bank Security.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp notification not record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: NetBanking services will be unavailable on Sunday from 2 AM to 6 AM due to scheduled system maintenance.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Scheduled maintenance notification alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Service Alert: NetBanking will be down for maintenance from 2 AM to 4 AM. Plan your transactions accordingly.,"{""result"":""not_transaction"",""reason"":""message is a service alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, your Credit Card XX4921 total due of Rs.12,400 is due on 15-Oct. Pay now at https://apexbank.in/pay","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Your Debit Card XX5543 is expiring on 30-Sep. A new card will be sent to your registered address automatically.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card expiration notification alert message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+URGENT: Your KYC expired. Pay penalty Rs 5000 via link kyc-verify-now.com to unblock account XX1290.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Personal Loan up to Rs 5L at 10.5% for XX8821. Click bit.ly/loan-offer to avail.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your e-Statement for the month of August 2023 for account XX2290 is now available for download in the mobile banking app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""statement availability notification message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: International transaction of Rs 500 blocked on card XX3322. Reply Y to enable.,"{""result"":""not_transaction"",""reason"":""transaction blocked not completed"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Scam Alert Simulation: You have won a car. Pay processing fee Rs 2,000 at http://fake-lottery-win.com.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Scam alert simulation not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for changing the transaction limit for Credit Card XX1109 to Rs.50,000 is 221098. Valid for 5 minutes.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 7741 for beneficiary addition in IMPS. Amount limit Rs 25,000. Keep your OTP secret.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+HDFC Bank Alert: Your OTP 849201 is for adding beneficiary Rs 5000 to XX1234. Valid 5 min. Do not share.,"{""result"": ""not_transaction"", ""reason"": ""message is an OTP verification alert"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Alert: Your account XX7761 has been flagged for suspicious activity. Please verify your identity at https://secure-bank.in/verify,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing alert message not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Payment Due: Your Credit Card XX8833 total outstanding of Rs 15,600 is due on 20th Oct. Pay via UPI or NetBanking.","{""result"":""not_transaction"",""reason"":""payment reminder not actual transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"ALERT: Your ATM PIN for card ending XX9876 has been successfully changed. If not you, call us.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""PIN change alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your request for duplicate statement for XX1199 is processed. Download from mobile banking.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message confirms statement processing only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 771234 for adding payee in Biller section for A/c XX3321. Valid 5 mins. Do not disclose to anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Special Rate: Fixed Deposit @7.8% for senior citizens. Invest in XX7733 before 15th Dec. T&C apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: New payee 'Vendor A' added to XX5544. If unauthorized, contact branch within 24 hours.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Alert is payee addition notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Congratulations! You won Rs 10 Lakh lottery. Claim prize by paying processing fee Rs 2000 at claim-prize.net.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding beneficiary for payment of Rs 15,000 is 882910. Do not share this with anyone for account XX4412.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Offer: Zero forex markup on international spends. Activate travel card feature: bit.ly/trvl-card.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional offer only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear User, your request for a new cheque book for account XX3321 has been accepted and will be delivered within 7 working days.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""cheque book request confirmation message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 112233 for your UPI registration of Rs.1.00. Sharing this OTP can lead to unauthorized access to your funds.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp verification alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Exclusive offer: Upgrade to Platinum Credit Card with 2x reward points. Reply YES to confirm.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Your OTP for adding a new UPI ID associated with account XX6671 is 443210. This is for a verification amount of Rs.2.00.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp verification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! You won Rs 10,000 lottery. Claim prize by clicking http://scam-link-prize.net immediately.","{""result"":""not_transaction"",""reason"":""spam message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Reminder: Your Credit Card XX7711 minimum due of Rs 500 is pending. Pay by 15th Oct to avoid late payment charges.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: The login PIN for your NetBanking account XX1029 has been successfully changed. If not you, call 1800-111-222","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Login PIN change alert notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Due Alert: Personal Loan EMI Rs 9,500 due on 1st Dec from XX1188. Arrange funds to avoid bounce.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert notification not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Warning: Your KYC will expire soon. Update now at http://malicious-kyc-link.org to prevent account freeze.,"{""result"":""not_transaction"",""reason"":""phishing attempt not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 556778 for setting up UPI PIN. Valid for 3 mins. Do not share with anyone including bank officials.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the UPI payment of Rs.10,000 is 445566. If you are not performing this transaction, call 1800-000-1111.","{""result"":""not_transaction"",""reason"":""message contains OTP not confirmation"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Special FD Scheme: 7.5% interest for 1 year. Open FD via XX5567 before month end. Bank Alert.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: International transaction of USD 50 blocked on XX3366 due to security protocol. Verify if yours.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Security alert notification not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Loan Offer: Pre-approved Car Loan up to Rs 15L @8.5% for XX3321. Check eligibility: bit.ly/car-loan.,"{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+WARNING: Your account XX5512 will be deactivated tonight. Submit KYC documents at https://kyc-portal-bank.com,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt warning message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your new Debit Card XX9001 has been dispatched via Speed Post. Track your shipment using AWB 1234567890.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""card dispatch notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Bill Due: Electricity bill auto-pay of Rs 2300 scheduled for 12th Nov from XX4455. Balance check advised.,"{""result"":""not_transaction"",""reason"":""future scheduled payment not executed"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Fake Alert: Your account is compromised. Click bit.ly/fake-sec to verify details immediately. Ignore.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""phishing alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Service Msg: Branch will remain closed on 2nd Saturday for internal audit. Use digital channels for banking.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""branch closure notice for audit"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the transaction of Rs 12,500 via UPI is 449102. If not initiated by you, call 1800-999-0000 immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a completed transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 112233 for beneficiary addition via IMPS for A/c XX7755. Valid 5 mins. Do not share with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp verification alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Offer: Convert recent purchase of Rs 50k on XX8844 to EMI @1.2% pm. SMS EMI to 56767.,"{""result"":""not_transaction"",""reason"":""promotional offer not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your e-statement for the month of September for account XX5561 is now ready. Download it from the portal.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is statement notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+SIP Alert: Rs.5000 deduction scheduled for 5th from A/c XX4455 for Mutual Fund plan. Ensure balance.,"{""result"":""not_transaction"",""reason"":""scheduled future deduction not processed"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Your monthly e-statement for the period Sept 2023 is now ready. View it at https://bank-statements.co/view/XX1123,"{""result"":""not_transaction"",""reason"":""e-statement notification contains no transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Urgent: Your KYC documentation for account XX4432 has expired. Pay a penalty of Rs.5,000 immediately at https://kyc-verify.net to avoid block.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your car loan EMI of Rs 7,500 will be debited from A/c XX2210 on 7th October. Maintain balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Winner Notification: You selected for gift hamper. Pay shipping Rs 500 via pay-gift-now.com to receive.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Gold Loan interest payment of Rs.1,200 due on 5th. Pay now to avoid capitalization.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Your Credit Card XX8821 total outstanding is Rs.42,000. Due date: 12-Oct. Pay via the app to avoid interest.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert about outstanding balance"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Security Alert: Your NetBanking password for user ID XX8821 was changed successfully today at 14:30 hrs.,"{""result"":""not_transaction"",""reason"":""password change alert not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Alert: International transaction disabled on Card XX5522 for security. Enable via app if required by you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your car loan EMI of Rs.12,500 is due on 7th Oct. Please ensure funds in account XX3381.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Security Notice: Your card PIN was reset successfully. If unauthorized, block card immediately via app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Security alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+System Update: Mobile Banking app updated. New features added. Update now from official store only.,"{""result"":""not_transaction"",""reason"":""system update notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Zero Balance Account Upgrade: Get free cheque book and debit card. Visit branch or click link.,"{""result"":""not_transaction"",""reason"":""promotional message no financial activity"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your request for account closure XX3341 is under process. Final settlement will be done within 3 working days.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""account closure notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 993012 for payment of Rs 1,200 via NetBanking. This code expires in 5 minutes. Please do not share it with anyone.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 5512 for UPI payment of Rs 850 to Utility Provider. Never share this code with anyone.,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction record"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Fraud Alert: Suspicious login attempt. Reset password immediately. Ignore SMS with payment links.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a security alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Congratulations! You are eligible for a pre-approved Personal Loan of Rs.5 Lakhs. Apply via the app or call 1800-999-001,"{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP for the transaction of Rs.50,000 to HDFC account is 992013. Please verify on the screen. - Zenith Bank","{""result"":""not_transaction"",""reason"":""message is an otp notification"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Get an instant gold loan at the lowest interest rates. Visit your nearest branch with your gold ornaments for a quick quote.,"{""result"":""not_transaction"",""reason"":""promotional message not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Cashback Offer: Spend Rs.10k this month & get Rs.1000 cashback. Auto-credited. Terms: bit.ly/cb-tnc.,"{""result"":""not_transaction"",""reason"":""promotional offer not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"OTP 882104 for your transaction of Rs.1,500 via UPI. If you did not initiate this, please block your card immediately.","{""result"":""not_transaction"",""reason"":""message is otp alert only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Congratulations! You've won a cashback voucher of Rs 500 for using your card XX4455. Redeem at https://cash-back.in,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your request for a Credit Limit increase for card XX5500 has been approved. New limit is Rs 2,00,000.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""credit limit approval notification message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Warning: Your account XX5521 has been flagged for suspicious activity. Verify your identity at http://verify-bank.net,"{""result"":""not_transaction"",""reason"":""phishing warning not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Credit Card XX7788: Total due Rs 45,000. Min due Rs 2,250 by 28th Oct. Late payment impacts credit score.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""statement summary not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 883920 for NetBanking fund transfer of Rs 25000. Valid 5 mins. Bank staff never ask for OTP.,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction record"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Your OTP for the transaction of Rs.12,000 via UPI is 882103. Please enter this on the merchant app. - Zenith Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP request not completed transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Loan Alert: Bullet payment of Rs.50,000 for Business Loan due on 30th. Arrange funds in A/c XX1122.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert for future payment due"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"SIP of Rs 10,000 scheduled for 5th in Fund XYZ. Ensure sufficient balance in XX9912.","{""result"":""not_transaction"",""reason"":""scheduled future instruction not executed"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Security Notice: Password for NetBanking A/c XX2277 changed successfully. Contact us if this was not you.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""password change notification not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"WARNING: Your bank account will be blocked today. Pay Rs 1,200 for KYC verification at https://update-kyc-now.com","{""result"":""not_transaction"",""reason"":""phishing scam warning message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Mutual Fund SIP reminder: Rs 5,000 debiting on 1st from XX8877. Ensure funds are available.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Warning: Your account XX8871 has been debited with a penalty of Rs.2,000 for non-maintenance of minimum balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""simulated alert not real transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Congratulations! You have been pre-selected for a Home Loan top-up of Rs 5 Lakhs. Check details at https://bank-home.in,"{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+New e-statement ready for card XX1122 for period Oct 2023. Login to view details securely.,"{""result"":""not_transaction"",""reason"":""notification about new e-statement"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Important: Your Credit Card XX1199 minimum amount due of Rs 1,200 is pending. Pay now to avoid credit score impact.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Security Alert: Your NetBanking password was changed successfully on 12-Sep-2023. If not done by you, call 1800-123-4567 immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""security alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Credit Card XX9012 is now eligible for a limit upgrade to Rs.2,00,000. Apply now at https://bank-offers.co/upg","{""result"":""not_transaction"",""reason"":""promotional limit upgrade offer"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Security Alert: Password changed successfully for NetBanking user ID associated with XX6633.,"{""result"":""not_transaction"",""reason"":""password change is not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Urgent: Your account XX5512 is under review. Update your PAN details immediately at http://gov-bank-portal.net,"{""result"":""not_transaction"",""reason"":""phishing attempt not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Reward Alert: You have unclaimed cashback of Rs 500. Claim at http://fake-reward-site.com.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 338471 for Card Transaction of Rs 1500. Valid 2 mins. Do not share this code with anyone. -Axis Bank,"{""result"":""not_transaction"",""reason"":""otp message not a transaction record"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+CRITICAL: Your account XX8812 has been suspended due to missing KYC. Update now at https://secure-bank-update.com to resume.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 4921 for UPI txn of Rs 5000 to Merchant. Do not share. Valid 5 min. Bank Alert.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP alert notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Personal Loan of Rs 5.00L available for A/c XX9982. Click bit.ly/loan-offer to apply now.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Credit Card Offer: Lifetime free Platinum Card for A/c XX9933. Enjoy airport lounge access. Call to opt-in.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding a new payee for a transfer of Rs 10,000 is 338102. Valid for 5 minutes. Do not share.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+System Message: Mobile banking app updated. New features include biometric login and card control.,"{""result"":""not_transaction"",""reason"":""system update notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, your Credit Card XX4412 is now eligible for a limit upgrade to Rs 5,00,000. Apply now at https://bank-up.in/limit","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional limit upgrade offer"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your insurance premium of Rs.12,500 linked to account XX4432 is due for auto-debit on 10-Sep. Maintain balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your Home Loan EMI of Rs.32,400 for account XX1187 is scheduled for 5th Oct. Please ensure sufficient funds in your account.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your request to change the ATM PIN for card XX5541 has been processed successfully. You can now use your card.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""ATM PIN change notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your Credit Card XX5510 minimum due of Rs.1,200 is pending. Please pay by tonight to avoid charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""payment reminder not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP to authorize a payment of Rs.1,500 to New Vendor is 330192. Valid for 5 minutes. - Global Bank","{""result"":""not_transaction"",""reason"":""OTP message not a transaction record"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Your OTP for adding beneficiary for Rs.25,000 is 449201. Valid for 10 mins. Do not share this with anyone. - Apex Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Credit Card XX7712 has been blocked due to multiple incorrect PIN attempts. Call 1800-444-555","{""result"":""not_transaction"",""reason"":""security alert not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Congratulations! You won Rs.1L lottery. Claim prize immediately at bit.ly/win-claim. Hurry!,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is spam lottery scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, we offer pre-approved Personal Loans up to Rs 10 Lakhs at 10.5% p.a. Check your offer at https://bank-loan.com","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional loan offer"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Enjoy a special 0% EMI offer on electronics for 6 months using your Credit Card XX5512. Visit partner stores today.,"{""result"":""not_transaction"",""reason"":""promotional message no financial activity"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"HDFC Bank Alert: Your OTP 492815 is for adding beneficiary Rs 50,000 limit. Do not share. Valid 5 min.","{""result"": ""not_transaction"", ""reason"": ""OTP verification message not a transaction"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Limited Period: Fixed Deposit interest rates hiked to 7.25%. Book now: bit.ly/fd-book. T&C apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message no financial movement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Your account KYC is incomplete. Update details via http://phishing-site-kyc.com to avoid closure.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""phishing alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Urgent: Your account XX1122 is restricted. To lift the restriction, update your PAN details at https://bank-update.net/pan","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is phishing scam alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Offer: Get 2% unlimited cashback on all online spends. Activate now: bit.ly/act-cb. Valid for 30 days.,"{""result"":""not_transaction"",""reason"":""promotional offer not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Service Msg: NetBanking will be down for maintenance from 2 AM to 4 AM tonight. Plan accordingly.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is service maintenance notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Alert: Your home loan installment of Rs 22,000 will be debited from A/c XX6633 on 1st Nov. Maintain funds.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert about future debit not processed"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Due: Home Loan installment Rs 28,500 due on 5th Nov for account XX6677. Ensure sufficient balance.","{""result"":""not_transaction"",""reason"":""reminder_no_transaction_occurred"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Your SIP of Rs 5,000 for Bluechip Mutual Fund is scheduled for tomorrow. Ensure funds in A/c XX1044.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""future scheduled payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! You have a pre-approved Personal Loan of Rs 2,00,000 at 10.5% p.a. Click https://loan-bank.com/offer","{""result"":""not_transaction"",""reason"":""promotional loan offer message"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Your SIP of Rs 5,000 for HDFC Index Fund is scheduled for 10th Oct. Ensure balance in account XX2290.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a future reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Phishing Alert: We never ask for OTP or PIN. Report suspicious calls/links to bit.ly/rpt-fraud.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a security alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Notification: e-Statement for Oct 2023 is ready. Download from netbanking or app. No action needed.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Notification only no financial activity"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Bill Due: Electricity bill auto-pay of Rs.3,200 scheduled for 28th from A/c XX5566. Ensure sufficient funds.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""future scheduled payment not processed"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for adding a new payee for Rs.10,000 is 772104. If not requested, call 1800-000-111. - Global Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+System maintenance scheduled from 2 AM to 4 AM. NetBanking services will be temporarily down.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""system maintenance notification message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 110293 for adding beneficiary for payment of Rs 50,000. Please enter this code to complete the process.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Payment Reminder: Your Credit Card XX1144 total due of Rs 12,000 is due on 18th Oct. Avoid interest charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Reminder: Home Loan installment of Rs 28,000 due on 5th Nov from A/c XX5543. Ensure sufficient balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""reminder message not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Exclusive Offer: Use your Credit Card XX1122 at select dining outlets and get 20% cashback up to Rs.500. T&C Apply.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 992011 for the payment of Rs 4,500 at Amazon.in. If this is not you, please report the fraud to 1800-111-2222.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is an otp alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! You have won a reward of Rs 25,000 from our festive lottery. Claim your prize at https://win-bank-cash.net","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Winner Notification: You received gift voucher worth Rs 10,000. Click http://scam-gift.com.","{""result"":""not_transaction"",""reason"":""phishing scam notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, your car loan EMI of Rs.8,500 for loan account XX4431 is due on 07-Sep. Please maintain funds for auto-debit.","{""result"":""not_transaction"",""reason"":""message is payment reminder only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 556103 for adding payee for RTGS. Valid 5 mins. Keep this OTP secret to prevent fraud. -BOB,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Phishing Test: Account suspended. Click http://bad-bank-link.com and enter PIN to reactivate immediately.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Special FD Scheme: 7.5% interest for 1 year. Open FD in XX2234 before month end. Visit branch or app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your Credit Card XX3301 has been temporarily blocked due to multiple incorrect PIN attempts. Call us to unblock.","{""result"":""not_transaction"",""reason"":""security alert not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Pre-approved Credit Limit enhancement of Rs 2.00L available for Card XX3344. Reply YES to activate.,"{""result"":""not_transaction"",""reason"":""offer_notification_no_funds_moved"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Invest in our new Tax Saver FD and get extra 0.10% interest. Valid for accounts ending in XX7788. Apply now.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Your Credit Card XX3312 total due of Rs.8,000 is due on 18-Oct. Pay now to maintain your credit score.","{""result"":""not_transaction"",""reason"":""reminder message no actual payment"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Your request for a cheque book for account XX8841 has been received and will be delivered within 7 working days.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""cheque book request confirmation message"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, earn 4.25% interest on Fixed Deposits for tenures above 1 year. Open an FD today via mobile app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is promotional marketing content"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your request for a cheque book for A/c XX9988 has been received and is being processed. Expect delivery in 5 days.,"{""result"":""not_transaction"",""reason"":""cheque book request notification"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Alert: PIN for debit card XX3344 changed successfully. If not you, call 1800-XXX-XXXX immediately.","{""result"":""not_transaction"",""reason"":""PIN change alert not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 112938 for verifying transaction details. Valid for 5 mins. Never share this code with anyone.,"{""result"":""not_transaction"",""reason"":""message is an OTP alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Limited Period Offer: Get 0% processing fee on Car Loan for A/c XX7788. Apply online at bit.ly/car-loan.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 339102 for NetBanking login on new device. Valid for 10 mins. Never share this OTP with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+SIP Due: Monthly investment of Rs.2000 for Equity Fund due on 10th. Deduction from A/c XX9900.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""future scheduled payment not processed"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for a payment of Rs.3,000 to Zomato is 881023. Valid for 5 mins. Do not share this OTP. - Nova Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your account XX2299 is eligible for a pre-approved credit card with no joining fee. Apply at https://card-offer.net,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional credit offer"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Warning: Your account XX0091 will be suspended unless you update your KYC details immediately at https://bank-kyc.xyz,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""phishing warning not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Credit Card XX8821 bill of Rs 12,450 due on 25th Oct. Min due Rs 600. Pay now to avoid late fee.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your ATM PIN for card ending XX4432 has been successfully changed. If not you, call 1800-Fake.","{""result"":""not_transaction"",""reason"":""PIN change notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 223344 for NetBanking transaction on A/c XX7799. Valid 5 mins. Never share OTP even with bank staff.,"{""result"":""not_transaction"",""reason"":""message is an OTP alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Loan Pre-approval: Home Loan up to Rs 50L at concessional rates. Check eligibility XX3366.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional message not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"You have earned a reward voucher of Rs.1,000 on your Credit Card XX2210. Redeem your voucher at https://rewards.bank.com/claim","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a reward notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Reminder: Personal Loan installment of Rs.8,500 due on 15th. Auto-pay from A/c XX3321.","{""result"":""not_transaction"",""reason"":""reminder message no actual transfer"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 552910 for UPI transaction request. Do not share this code with anyone including bank staff.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP alert notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! You have been pre-approved for a Personal Loan of Rs.5,00,000 at 10.5% interest. Click https://loan.bank.in/get","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a loan advertisement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your Home Loan EMI of Rs 22,400 is scheduled for 5th Oct. Please ensure sufficient funds in account XX1187.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"URGENT: Your KYC has expired. Pay a penalty of Rs 5,000 immediately to avoid account freeze. Visit https://kyc-bank-verify.in","{""result"":""not_transaction"",""reason"":""Phishing scam demanding payment not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Reminder: Your Home Loan EMI of Rs.22,000 for loan XX4412 is due tomorrow. Ensure balance in account XX5561.","{""result"":""not_transaction"",""reason"":""reminder message no actual transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP 849201 for adding beneficiary to A/c XX4421. Valid 5 mins. Do not share. Bank Secure.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP message not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Loan Offer: Pre-approved Business Loan up to Rs 10L for A/c XX4411. Low interest rate. Apply online today.,"{""result"":""not_transaction"",""reason"":""message is loan offer advertisement"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your request for a new Debit Card for account XX1109 has been processed. It will reach you by 20-Oct.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""card delivery notification no funds"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+KYC Update Required: Submit documents via http://fake-kyc-portal.com or face service disruption.,"{""result"":""not_transaction"",""reason"":""phishing attempt not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+OTP: 441029 for your UPI registration. This is for a verification transaction of Rs 1.00. Valid for 10 minutes.,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"URGENT: Your bank account XX4422 is blocked. To reactivate, pay the verification fee of Rs 1,000 at https://fix-bank.com","{""result"":""not_transaction"",""reason"":""Phishing scam requesting fake verification fee payment"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Security Warning: Do not share OTP. Bank officials never ask for PIN or CVV. Stay alert.,"{""result"":""not_transaction"",""reason"":""message is security warning only"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Credit Card minimum due Rs 1,500 by 28th. Avoid interest charges by paying full amount.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"SIP Reminder: Your monthly investment of Rs 2,000 is due on 10th Oct. Please keep balance in A/c XX5511.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 661023 for the transfer of Rs 15,000 to a new beneficiary. This is a secure transaction. Do not share OTP.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Special FD Rate: 7.5% p.a. for 400 days only! Invest now via bit.ly/fd-spec. Limited period offer.,"{""result"":""not_transaction"",""reason"":""promotional message no financial activity"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, your account XX1102 is now eligible for a Gold Credit Card upgrade. Click here to apply: https://bank-gold.in","{""result"":""not_transaction"",""reason"":""promotional message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Security Note: Card XX1155 blocked temporarily due to multiple wrong PIN attempts. Unblock via app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Security alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"OTP 2234 for card payment of Rs 3,200 at Fuel Station. Valid for 5 minutes only. Bank Alert.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP alert not a completed transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your OTP for the transaction of Rs.12,000 on your Credit Card XX5512 is 990123. Valid for 3 minutes. Do not share this OTP.","{""result"":""not_transaction"",""reason"":""OTP notification not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear User, your loan repayment schedule for account XX2231 has been updated. Please check the updated plan in the mobile app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message contains no financial transaction details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your request to increase the daily ATM withdrawal limit for card XX4409 to Rs 50,000 has been processed successfully.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""limit update confirmation not transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lucky Winner! You have won a cashback reward of Rs.10,000. Claim your prize now at http://win-cash-bank.com/claim","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a phishing scam"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Your Home Loan EMI of Rs.45,000 for loan XX7741 is scheduled for 1st Nov. Ensure sufficient balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Scam Warning: Do not click links claiming KYC expiry. Verify status only at official branch or website.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Special Offer: Upgrade your Classic Card XX3310 to Platinum and get 2% cashback on all spends. T&C apply.,"{""result"":""not_transaction"",""reason"":""promotional message not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Cashback Offer: Spend Rs 10k on XX1122 this week & get Rs 500 cashback. Auto-credited by Friday.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Alert: Your KYC is pending. Do not click unknown links. Visit nearest branch with documents to update.,"{""result"":""not_transaction"",""reason"":""KYC alert not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+URGENT: Your KYC expired. Pay penalty Rs.5000 via link bit.ly/kyc-fix or account will be blocked.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is phishing scam attempt"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Promotion: Get 10X reward points on dining spends with Card XX1188. Offer valid this weekend only.,"{""result"":""not_transaction"",""reason"":""promotional message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Security Warning: Suspicious login attempt detected. Reset password at http://fake-bank-security.org now.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Congratulations! You have been selected for a pre-approved Credit Card with a limit of Rs.2 Lakhs. Apply now.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional offer only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"EMI Notice: Vehicle Loan installment Rs 12,300 due on 15th Oct from A/c XX6622. Ensure balance is maintained.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""notice not actual transaction record"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 773201 for adding beneficiary 'Rahul' for NEFT. Valid 5 mins. Never share OTP with anyone. -ICICI Bank,"{""result"":""not_transaction"",""reason"":""OTP message not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Dear Customer, your Credit Card XX9910 has been successfully activated. Start shopping and earn reward points.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Card activation is not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+ALERT: Your account XX3399 will be frozen due to missing KYC. Update details now at https://secure-bank-kyc.com,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing alert not financial transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Personal Loan @9.9% interest. Instant disbursal. Check eligibility: bit.ly/pl-check.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is promotional loan advertisement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your account XX9912 is now eligible for a Gold Upgrade. Check the offer section in your app.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is promotional offer notification"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Maintenance Info: Mobile Banking services unavailable from 1 AM to 3 AM for system upgrade. Sorry for inconvenience.,"{""result"":""not_transaction"",""reason"":""maintenance announcement not a transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Important: NetBanking services will be unavailable on Sunday from 2 AM to 6 AM due to system maintenance. - Nova Bank,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""System maintenance service announcement only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Your account XX6610 has been credited with a refund of Rs.1,200 from the merchant. This is a notification only.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""notification only no actual transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Account Frozen: Suspicious activity detected. Verify identity at http://phishing-bank.com.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing alert not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved Credit Limit enhancement of Rs 2L available for XX4499. Call 1800-BANK to activate.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""promotional offer not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Phishing Try: SMS claiming account suspension is fake. Bank never suspends account via SMS link.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing attempt not a transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your OTP for resetting the password of NetBanking user XX1102 is 441029. Do not share this with anyone.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is otp notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Reminder: Minimum amount due of Rs.1,200 on your Credit Card XX8810 is due by 15-Sep. Pay now to avoid interest charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is a payment reminder only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-approved offer: Get a Gold Loan of up to Rs 10 Lakhs at lowest interest rates. Visit your nearest branch today.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is promotional offer only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"The PIN for your Debit Card ending in XX8831 has been successfully changed. If not done by you, call 1800-999-0001.","{""result"":""not_transaction"",""reason"":""PIN change notification not transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Due Alert: Home Loan EMI of Rs.28,000 due on 1st. Auto-debit scheduled. Ensure funds in A/c XX7788.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""alert about upcoming scheduled payment"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Maintenance: NetBanking services will be down from 2 AM to 4 AM on Sunday for system upgrade.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""message is service maintenance notice"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+OTP 445782 for online transaction of Rs 8900. Valid 2 mins. Never disclose OTP to call center agents.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP notification only"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Security Alert: Suspicious login attempt detected. Reset password here bit.ly/sec-reset immediately.,"{""result"":""not_transaction"",""reason"":""security alert not financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"

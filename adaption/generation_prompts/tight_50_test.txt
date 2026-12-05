@@ -1,0 +1,27 @@
+Generate 50 synthetic Indian bank SMS and UPI notification parsing examples.
+
+STRICT FORMAT REQUIREMENT FOR "prompt" AND "completion":
+- "prompt" MUST contain ONLY the raw SMS or push notification text itself (typically 40 to 200 characters). DO NOT add any persona, story, preamble, instructions, "Parse this SMS", "Return JSON", quotes around the SMS, or hints.
+- "completion" MUST contain ONLY a single raw JSON object (no markdown ```json fences, no extra text).
+
+CONTENT RULES:
+- Use ONLY fake/synthetic account last-4 digits (4 digits like 1234, never "XX1234" in account_last4), fake VPAs (e.g. store@fakebank), fake names, and fake reference IDs.
+- Class mix: ~60% "parsed" (debit, credit, refund, failed, mandate, balance_alert across UPI, CARD, IMPS, NEFT, ATM, NETBANKING), ~30% "not_transaction" (OTPs, loan/cashback promos, bill/EMI reminders, scam look-alikes), ~10% "uncertain" (truncated SMS, competing amounts, pending/hold, unclear direction).
+- Amount formats: Rs., Rs, INR, ₹, Indian lakh grouping (1,00,000), paise (1250.50).
+
+JSON SCHEMA FOR "completion":
+{
+  "result": "parsed | not_transaction | uncertain",
+  "reason": "short text only when result is uncertain or not_transaction, else null",
+  "txn_type": "debit | credit | refund | failed | mandate | balance_alert | null",
+  "amount": 1250.50,
+  "currency": "INR",
+  "channel": "UPI | CARD | IMPS | NEFT | ATM | NETBANKING | OTHER | null",
+  "account_last4": "1234 or null",
+  "counterparty": "merchant, VPA or person verbatim from text, or null",
+  "date": "YYYY-MM-DD or null",
+  "reference_id": "string verbatim from text or null",
+  "balance_after": 10432.75
+}
+
+Every non-null account_last4 (4 digits only), counterparty, and reference_id must appear verbatim in the SMS text. Missing fields must be null (never "").

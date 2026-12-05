@@ -1,0 +1,35 @@
+Generate 800 synthetic Indian bank SMS examples that are valid financial transactions or balance alerts ("parsed").
+
+STRICT FORMAT REQUIREMENT FOR "prompt" AND "completion":
+- "prompt" MUST contain ONLY the raw SMS text itself (40 to 220 characters). NO persona, NO instructions, NO "Parse this", NO quotes around the SMS, NO hints.
+- "completion" MUST contain ONLY a single raw JSON object (no markdown ```json fences).
+
+DISTRIBUTION ACROSS TRANSACTION TYPES & CHANNELS:
+- txn_type: ~45% debit, ~25% credit, ~10% refund, ~10% failed, ~5% mandate (AutoPay/e-Mandate), ~5% balance_alert.
+- channel: UPI, CARD, IMPS, NEFT, ATM, NETBANKING (or null for generic refund/balance_alert).
+- Amount formats: mix Rs., Rs, INR, ₹, Indian lakh grouping (1,00,000), paise (1,250.50), and integer amounts.
+- Date formats: mix DD/MM/YY, DD-MM-YYYY, DD-MMM-YY, or omit date (when omitted, output date: null; never guess from "today"/"yesterday").
+
+EXCLUSIONS (DO NOT GENERATE):
+- Do NOT use app-style push notifications ("You paid Rs N to X"), romanised Hinglish SMS, or pipe-delimited compact alerts ("TXN:...|DR|..."). Use standard English bank SMS formats only.
+- Use ONLY fake account last-4 digits (4 digits only in account_last4, e.g. "1234", never "XX1234"), fake VPAs, fake names, and fake reference IDs.
+
+JSON SCHEMA FOR "completion":
+{
+  "result": "parsed",
+  "reason": null,
+  "txn_type": "debit | credit | refund | failed | mandate | balance_alert",
+  "amount": 1250.50,
+  "currency": "INR",
+  "channel": "UPI | CARD | IMPS | NEFT | ATM | NETBANKING | OTHER | null",
+  "account_last4": "1234 or null",
+  "counterparty": "merchant, VPA or person verbatim from text, or null",
+  "date": "YYYY-MM-DD or null",
+  "reference_id": "string verbatim from text or null",
+  "balance_after": 10432.75
+}
+
+CRITICAL GROUNDING RULES:
+1. Every non-null account_last4, counterparty, and reference_id MUST appear verbatim in the SMS text. If no reference ID is in the SMS, set reference_id to null (never invent one).
+2. For balance_alert, set amount to null and put the balance in balance_after.
+3. Missing fields MUST be null, never "".

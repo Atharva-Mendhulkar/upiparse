@@ -1,0 +1,4407 @@
+enhanced_prompt,enhanced_completion
+INR 4500 debited for AutoPay mandate to ELECTRICITY BOARD via UPI on 12-05-24. Ref: MP29384. A/c xx8821. Bal: 12400.50,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""ELECTRICITY BOARD"",
+  ""date"": ""2024-05-12"",
+  ""reference_id"": ""MP29384"",
+  ""balance_after"": 12400.50
+}"
+"Your e-Mandate payment of INR 5,400.00 to LIC India was processed from A/c 2210 on 2024-10-10. Ref: LIC44102. Bal: 19,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5400.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""LIC India"",
+  ""date"": ""2024-10-10"",
+  ""reference_id"": ""LIC44102"",
+  ""balance_after"": 19000.00
+}"
+"INR 1,250.00 credited back to A/c XX2211 as refund for Order #998877 from Myntra. Ref: 6655443322.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1250.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""Myntra"",
+  ""date"": null,
+  ""reference_id"": ""6655443322"",
+  ""balance_after"": null
+}"
+Refund of INR 850 credited back from SWIGGY for order #ORD992. Reversal successful. A/c xx7734. Bal: 5600.25 on 14-05-24.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7734"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": ""2024-05-14"",
+  ""reference_id"": ""ORD992"",
+  ""balance_after"": 5600.25
+}"
+"Your A/c XX5577 is debited for Rs. 3,000.00 on 01-May-24 via AutoPay for Rent. Ref: RENT112233. Bal: Rs. 12,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5577"",
+  ""counterparty"": ""Rent"",
+  ""date"": ""2024-05-01"",
+  ""reference_id"": ""RENT112233"",
+  ""balance_after"": 12000.00
+}"
+Refund of INR 2800 credited to A/c 1188 from AJIO. Ref: RF7788. Item returned. Avl Bal: 14500.25. Date: 2023-12-11.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1188"",
+  ""counterparty"": ""AJIO"",
+  ""date"": ""2023-12-11"",
+  ""reference_id"": ""RF7788"",
+  ""balance_after"": 14500.25
+}"
+Cash withdrawn INR 5000 from A/c 1109 at ATM BANDRA. Ref: ATM1122. Avl Bal: 20000.50. Date: 2023-11-22.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1109"",
+  ""counterparty"": ""ATM BANDRA"",
+  ""date"": ""2023-11-22"",
+  ""reference_id"": ""ATM1122"",
+  ""balance_after"": 20000.50
+}"
+"Your A/c XX4455 is debited for Rs. 800.00 on 20-Mar-24 via SI for Utility Bill. Ref: UTIL112233. Bal: Rs. 6,700.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""Utility Bill"",
+  ""date"": ""2024-03-20"",
+  ""reference_id"": ""UTIL112233"",
+  ""balance_after"": 6700.00
+}"
+"Txn failed for INR 5,000.00 at UBER via UPI. A/c XX1122. Reason: Network error. Ref: NP7788. Bal: INR 9,800.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""UBER"",
+  ""date"": null,
+  ""reference_id"": ""NP7788"",
+  ""balance_after"": 9800.00
+}"
+Failed: INR 12000 payment to TATA CLIQ could not be completed. Limit exceeded. A/c xx0124. Update limits.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 12000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""0124"",
+  ""counterparty"": ""TATA CLIQ"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c 2219 credited with INR 1,100.00 on 2024-08-01. This is a reversal of the failed txn at BigBasket. Ref: BB001. Bal: 4,500.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2219"",
+  ""counterparty"": ""BigBasket"",
+  ""date"": ""2024-08-01"",
+  ""reference_id"": ""BB001"",
+  ""balance_after"": 4500.00
+}"
+INR 450 refund processed for cancelled ticket IRCTC. Amount credited back. A/c xx5566. Bal: 8900.75. Ref: TKT772,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""IRCTC"",
+  ""date"": null,
+  ""reference_id"": ""TKT772"",
+  ""balance_after"": 8900.75
+}"
+"Transaction of Rs. 15,000.00 via NEFT unsuccessful. Ref: 1122334455. A/c XX4466.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4466"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""1122334455"",
+  ""balance_after"": null
+}"
+Show me a parsed JSON object for this SMS: 'Ac XXXX5678 debited INR 2500.00 on 15-Oct-23 at ATM PUNE Shivaji Rd for cash withdrawal. Bal INR 45230.50. Ref ATM231015098.',"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 2500.00, ""currency"": ""INR"", ""channel"": ""ATM"", ""account_last4"": ""5678"", ""counterparty"": ""ATM PUNE Shivaji Rd"", ""date"": ""2023-10-15"", ""reference_id"": ""ATM231015098"", ""balance_after"": 45230.50}"
+"Your A/c 2231 is debited for Rs 4,000.00 via Standing Instruction for Insurance. Ref: SI110022.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""2231"",
+  ""counterparty"": ""Insurance"",
+  ""date"": null,
+  ""reference_id"": ""SI110022"",
+  ""balance_after"": null
+}"
+"Rs. 5,000.00 withdrawn at ATM. A/c XX2244 debited on 25-Mar-24. Ref: 6655112233. Bal: Rs. 1,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-25"",
+  ""reference_id"": ""6655112233"",
+  ""balance_after"": 1200.00
+}"
+Payment of Rs 600.00 to Zomato failed on 03-May-24. A/c 4419 not debited. Ref: 7710293. Please check balance.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4419"",
+  ""counterparty"": ""Zomato"",
+  ""date"": ""2024-05-03"",
+  ""reference_id"": ""7710293"",
+  ""balance_after"": null
+}"
+Cash withdrawn at ATM Rs 2000.00 from A/c 4410 on 07-Feb-24. Ref: 5510293. Bal: Rs 13400.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-02-07"",
+  ""reference_id"": ""5510293"",
+  ""balance_after"": 13400.00
+}"
+"INR 5000.00 withdrawn at ATM SBI CORP NAGAR on 13-OCT-24. A/c XX3321. Ref: AT7721. Avail Bal: INR 45,200.00. Do not share OTP.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""SBI CORP NAGAR"",
+  ""date"": ""2024-10-13"",
+  ""reference_id"": ""AT7721"",
+  ""balance_after"": 45200.00
+}"
+MANDATE execution INR 5500 from A/c 1081 for PERSONAL LOAN. Ref: MD1081. Avl Bal: 13000.25. Date: 2023-12-21.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5500,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1081"",
+  ""counterparty"": ""PERSONAL LOAN"",
+  ""date"": ""2023-12-21"",
+  ""reference_id"": ""MD1081"",
+  ""balance_after"": 13000.25
+}"
+"Your A/c 4410 is debited for Rs 5,000.00 towards Home Loan EMI via AutoPay on 01-Dec-23. Ref: AP7712009.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""Home Loan EMI"",
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""AP7712009"",
+  ""balance_after"": null
+}"
+Payment INR 650 from A/c 9991 to CAFE COFFEE failed. Reason: Card blocked. Ref: FT9991. Date: 2023-12-30. Avl Bal: 2800.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 650,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""9991"",
+  ""counterparty"": ""CAFE COFFEE"",
+  ""date"": ""2023-12-30"",
+  ""reference_id"": ""FT9991"",
+  ""balance_after"": 2800.0
+}"
+Mandate Executed: INR 6700.00 debited from A/c XX5511 on 21-Nov via UPI for MANDATE to INSURANCE CO. Ref: MND2233. Bal: INR 19000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 6700.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5511"",
+  ""counterparty"": ""INSURANCE CO"",
+  ""date"": null,
+  ""reference_id"": ""MND2233"",
+  ""balance_after"": 19000.00
+}"
+"AutoPay: INR 800.00 debited from A/c 5512 on 2024-04-10 for Broadband mandate. Ref: ACT9910. Bal: 1,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5512"",
+  ""counterparty"": ""Broadband"",
+  ""date"": ""2024-04-10"",
+  ""reference_id"": ""ACT9910"",
+  ""balance_after"": 1200.00
+}"
+Payment of Rs 500.00 to Jio failed. The transaction was unsuccessful. A/c XX7712. Ref: 44332211.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""Jio"",
+  ""date"": null,
+  ""reference_id"": ""44332211"",
+  ""balance_after"": null
+}"
+AutoDebit Success: INR 2100.00 debited from A/c XX4499 on 17-Nov via NEFT for MANDATE to MUTUAL FUND SIP. Ref: MND9900. Bal: INR 25000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""4499"",
+  ""counterparty"": ""MUTUAL FUND SIP"",
+  ""date"": null,
+  ""reference_id"": ""MND9900"",
+  ""balance_after"": 25000.00
+}"
+Debit INR 4500.00 from A/c 8821 for MANDATE EXECUTION to UBER INDIA. Ref: MND882910. Avail Bal: INR 12450.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 4500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""8821"", ""counterparty"": ""UBER INDIA"", ""date"": null, ""reference_id"": ""MND882910"", ""balance_after"": 12450.5}"
+Payment of INR 3300 from A/c 5500 to NYKAA failed. Reason: Invalid PIN. Ref: FT5500. Date: 2023-12-06. Avl Bal: 12500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3300.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""5500"",
+  ""counterparty"": ""NYKAA"",
+  ""date"": ""2023-12-06"",
+  ""reference_id"": ""FT5500"",
+  ""balance_after"": 12500.00
+}"
+"INR 1500.00 withdrawn at ATM ICICI HYD on 19-OCT-24. A/c XX9911. Ref: AT8877. Avail Bal: INR 21,400.00. Protect your details.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9911"",
+  ""counterparty"": ""ATM ICICI HYD"",
+  ""date"": ""2024-10-19"",
+  ""reference_id"": ""AT8877"",
+  ""balance_after"": 21400.00
+}"
+"Refund of Rs. 1,100.00 from Apple Store credited back to A/c XX5577. Ref: 3322110099. Bal: Rs. 19,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5577"",
+  ""counterparty"": ""Apple Store"",
+  ""date"": null,
+  ""reference_id"": ""3322110099"",
+  ""balance_after"": 19000.00
+}"
+"Refund of Rs. 400.00 from Zomato credited back to A/c XX1133. Ref: 7766554433. Bal: Rs. 6,300.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""7766554433"",
+  ""balance_after"": 6300.00
+}"
+"INR 4100.00 debited from A/c XX7711 for MANDATE EXEC by SBI LIFE on 18-OCT-24. Ref: MD9922. Avail Bal: INR 47,300.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""SBI LIFE"",
+  ""date"": ""2024-10-18"",
+  ""reference_id"": ""MD9922"",
+  ""balance_after"": 47300.75
+}"
+"Txn failed for INR 2,300.00 at AMAZON PAY via UPI. A/c XX4412. Reason: Insufficient funds. Ref: NP22910. Bal: INR 5,400.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2300.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""AMAZON PAY"",
+  ""date"": null,
+  ""reference_id"": ""NP22910"",
+  ""balance_after"": 5400.00
+}"
+"INR 2000.00 withdrawn at ATM HDFC BANDRA on 14-OCT-24. A/c XX6654. Ref: AT3344. Avail Bal: INR 18,750.00. Keep card safe.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6654"",
+  ""counterparty"": ""HDFC BANDRA"",
+  ""date"": ""2024-10-14"",
+  ""reference_id"": ""AT3344"",
+  ""balance_after"": 18750.00
+}"
+Merchant Refund: INR 600.00 credited back to A/c XX3377 on 15-Nov for returned item. Counterparty: MYNTRA. Ref: REF7788. Bal: INR 5500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3377"",
+  ""counterparty"": ""MYNTRA"",
+  ""date"": null,
+  ""reference_id"": ""REF7788"",
+  ""balance_after"": 5500.00
+}"
+Refund of INR 3200 credited to A/c 1021 from WESTSIDE. Ref: RF3344. Size issue. Avl Bal: 16000.25. Date: 2023-12-27.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1021"",
+  ""counterparty"": ""WESTSIDE"",
+  ""date"": ""2023-12-27"",
+  ""reference_id"": ""RF3344"",
+  ""balance_after"": 16000.25
+}"
+Acct 8821: Rs 2500 debited as e-Mandate for LIC Premium. Ref: EM773921. Bal: 41200.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""8821"", ""counterparty"": ""LIC Premium"", ""date"": null, ""reference_id"": ""EM773921"", ""balance_after"": 41200.5}"
+Your AutoPay for Health Insurance Rs 8000.00 processed from A/c 3310 on 10-May-24. Ref: 2291038. Bal: Rs 25000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3310"",
+  ""counterparty"": ""Health Insurance"",
+  ""date"": ""2024-05-10"",
+  ""reference_id"": ""2291038"",
+  ""balance_after"": 25000.00
+}"
+"Payment of Rs. 5,000.00 to Landlord via UPI failed. Ref: 1122334455. Please retry the transaction.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Landlord"",
+  ""date"": null,
+  ""reference_id"": ""1122334455"",
+  ""balance_after"": null
+}"
+Declined Payment: INR 4200.00 debit failed for A/c XX7733 on 22-Nov. Payment to BIG BASKET could not be completed. Ref: FAIL6677. Bal: INR 300.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 4200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7733"",
+  ""counterparty"": ""BIG BASKET"",
+  ""date"": null,
+  ""reference_id"": ""FAIL6677"",
+  ""balance_after"": 300.00
+}"
+Mandate Success: INR 12000.00 debited from A/c XX8866 on 03-Dec via NEFT for MANDATE to HOME LOAN. Ref: MND8899. Bal: INR 55000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""8866"",
+  ""counterparty"": ""HOME LOAN"",
+  ""date"": null,
+  ""reference_id"": ""MND8899"",
+  ""balance_after"": 55000.00
+}"
+AutoPay Success: INR 999.00 debited from A/c XX7765 on 05-Nov via UPI for MANDATE to NETFLIX. Ref: MND3344. Bal: INR 8800.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7765"",
+  ""counterparty"": ""NETFLIX"",
+  ""date"": null,
+  ""reference_id"": ""MND3344"",
+  ""balance_after"": 8800.00
+}"
+SI Execution: INR 8900.00 debited from A/c XX2299 on 11-Dec via NEFT for MANDATE to PERSONAL LOAN. Ref: MND3322. Bal: INR 36000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 8900.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""2299"",
+  ""counterparty"": ""PERSONAL LOAN"",
+  ""date"": null,
+  ""reference_id"": ""MND3322"",
+  ""balance_after"": 36000.00
+}"
+"INR 850.00 debited from A/c XX3312 for MANDATE EXEC by STAR HEALTH on 13-OCT-24. Ref: MD2233. Avail Bal: INR 15,400.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""STAR HEALTH"",
+  ""date"": ""2024-10-13"",
+  ""reference_id"": ""MD2233"",
+  ""balance_after"": 15400.50
+}"
+Rs 2500 debited for Netflix e-Mandate on A/c 8821. Ref MX9921. Bal Rs 14300.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""8821"", ""counterparty"": ""Netflix"", ""date"": null, ""reference_id"": ""MX9921"", ""balance_after"": 14300.0}"
+E-Mandate Paid: INR 4100.00 debited from A/c XX4433 on 07-Dec via UPI for MANDATE to ELECTRICITY BILL. Ref: MND1100. Bal: INR 18000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4433"",
+  ""counterparty"": ""ELECTRICITY BILL"",
+  ""date"": null,
+  ""reference_id"": ""MND1100"",
+  ""balance_after"": 18000.00
+}"
+Mandate payment of INR 3200 debited to NETFLIX SUB via UPI. Ref: NF8829. A/c xx9900. Bal: 2200.50,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3200.0,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""NETFLIX SUB"",
+  ""date"": null,
+  ""reference_id"": ""NF8829"",
+  ""balance_after"": 2200.50
+}"
+Rs 1500.00 credited back to A/c 7721 on 14-Feb-24 as refund from MakeMyTrip. Ref: 8810293. New Balance: Rs 9800.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7721"",
+  ""counterparty"": ""MakeMyTrip"",
+  ""date"": ""2024-02-14"",
+  ""reference_id"": ""8810293"",
+  ""balance_after"": 9800.00
+}"
+"Payment of Rs 3,000.00 to Tata Power failed. The transaction was unsuccessful. A/c XX8871. Ref: 11223344.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8871"",
+  ""counterparty"": ""Tata Power"",
+  ""date"": null,
+  ""reference_id"": ""11223344"",
+  ""balance_after"": null
+}"
+e-MANDATE debit INR 1900 from A/c 1001 for MOBILE RECHARGE. Ref: MD1001. Avl Bal: 4100.50. Date: 2023-12-29.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1900.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1001"",
+  ""counterparty"": ""MOBILE RECHARGE"",
+  ""date"": ""2023-12-29"",
+  ""reference_id"": ""MD1001"",
+  ""balance_after"": 4100.50
+}"
+"AutoPay of Rs. 1,999.00 for Gym Membership executed from A/c XX8833 on 05-Mar-24. Ref: GYM991122. Bal: Rs. 9,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8833"",
+  ""counterparty"": ""Gym Membership"",
+  ""date"": ""2024-03-05"",
+  ""reference_id"": ""GYM991122"",
+  ""balance_after"": 9400.00
+}"
+Refund of Rs 3000.00 credited to A/c 6610 on 05-Feb-24 for order 99102 from BigBasket. Ref: 1102938. Bal: Rs 18200.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": ""BigBasket"",
+  ""date"": ""2024-02-05"",
+  ""reference_id"": ""1102938"",
+  ""balance_after"": 18200.00
+}"
+"Transaction for Rs. 3,000.00 to Amit via NEFT could not be completed. Ref: 7711223344. A/c XX5544.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""Amit"",
+  ""date"": null,
+  ""reference_id"": ""7711223344"",
+  ""balance_after"": null
+}"
+"txn failed: Rs 4,000 payment to Apple failed. Transaction could not be completed. A/c 5510. Ref: APP8812","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5510"",
+  ""counterparty"": ""Apple"",
+  ""date"": null,
+  ""reference_id"": ""APP8812"",
+  ""balance_after"": null
+}"
+Refund Alert: INR 480.00 credited back to A/c XX7744 on 01-Dec for failed txn. Counterparty: GOOGLE PAY. Ref: REF3344. Bal: INR 2700.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 480.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7744"",
+  ""counterparty"": ""GOOGLE PAY"",
+  ""date"": null,
+  ""reference_id"": ""REF3344"",
+  ""balance_after"": 2700.00
+}"
+Transaction of INR 500.00 to Zomato failed on 15/11/23 due to technical error. Amount will not be debited from A/c 8821. Ref: 10029384. Bank of India,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""10029384"",
+  ""balance_after"": null
+}"
+"Your A/c XX7799 is debited for Rs. 5,000.00 on 10-Apr-24 via e-Mandate for Loan EMI. Ref: EMI998877. Bal: Rs. 2,500.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7799"",
+  ""counterparty"": ""Loan EMI"",
+  ""date"": ""2024-04-10"",
+  ""reference_id"": ""EMI998877"",
+  ""balance_after"": 2500.00
+}"
+Txn of Rs 1500.00 to Flipkart failed on 12-Apr-24. A/c 1109 not debited. Ref: 2291038. HDFC Bank,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1109"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": ""2024-04-12"",
+  ""reference_id"": ""2291038"",
+  ""balance_after"": null
+}"
+"INR 3000.00 withdrawn at ATM AXIS PUNE on 16-OCT-24. A/c XX2244. Ref: AT1122. Avail Bal: INR 52,600.00. Do not share PIN.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": ""ATM AXIS PUNE"",
+  ""date"": ""2024-10-16"",
+  ""reference_id"": ""AT1122"",
+  ""balance_after"": 52600.00
+}"
+"Refund of INR 1100.00 credited to A/c XX3355 by NYKAA on 19-OCT-24. Ref: REV9988. Amount credited back. Bal: INR 24,300.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3355"",
+  ""counterparty"": ""NYKAA"",
+  ""date"": ""2024-10-19"",
+  ""reference_id"": ""REV9988"",
+  ""balance_after"": 24300.25
+}"
+e-Mandate for Credit Card Bill Rs 15000.00 executed from A/c 4410 on 01-Apr-24. Ref: 9920183. Bal: Rs 8000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""Credit Card Bill"",
+  ""date"": ""2024-04-01"",
+  ""reference_id"": ""9920183"",
+  ""balance_after"": 8000.00
+}"
+AutoPay for Broadband Rs 799.00 executed from A/c 6610 on 10-Apr-24. Ref: 4410293. Bal: Rs 14000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 799.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": ""Broadband"",
+  ""date"": ""2024-04-10"",
+  ""reference_id"": ""4410293"",
+  ""balance_after"": 14000.00
+}"
+e-Mandate for SIP of Rs 5000.00 processed from A/c 1192 on 01-Feb-24. Ref: 8829103. Available Balance: Rs 22000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1192"",
+  ""counterparty"": ""SIP"",
+  ""date"": ""2024-02-01"",
+  ""reference_id"": ""8829103"",
+  ""balance_after"": 22000.00
+}"
+Reversal Done: INR 900.00 credited back to A/c XX2266 on 23-Nov as refund for cancelled ticket. Counterparty: IRCTC. Ref: REF4455. Bal: INR 6600.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 900.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2266"",
+  ""counterparty"": ""IRCTC"",
+  ""date"": null,
+  ""reference_id"": ""REF4455"",
+  ""balance_after"": 6600.00
+}"
+Txn of INR 760 from A/c 1111 to RELIANCE failed. Reason: Timeout. Ref: FT1111. Date: 2023-12-18. Avl Bal: 2100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 760.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1111"",
+  ""counterparty"": ""RELIANCE"",
+  ""date"": ""2023-12-18"",
+  ""reference_id"": ""FT1111"",
+  ""balance_after"": 2100.00
+}"
+Rs 300.00 reversed to A/c 8819 on 15-May-24 for txn Ref 551029. Counterparty: Ola. Bal: Rs 4200.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8819"",
+  ""counterparty"": ""Ola"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""551029"",
+  ""balance_after"": 4200.00
+}"
+Payment failed: INR 7800 to AIRTEL BILLS unsuccessful. Server timeout. A/c xx4567. Please try again.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 7800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4567"",
+  ""counterparty"": ""AIRTEL BILLS"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Payment of INR 6,200.00 failed at CRED via UPI. A/c XX3377. Reason: Beneficiary not found. Ref: NP8844. Bal: INR 14,600.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 6200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3377"",
+  ""counterparty"": ""CRED"",
+  ""date"": null,
+  ""reference_id"": ""NP8844"",
+  ""balance_after"": 14600.00
+}"
+"A/c 8823 debited by Rs 1,200.00 for your monthly SIP via e-Mandate. Date: 05-Dec-23. Ref: EM8812.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""8823"",
+  ""counterparty"": ""your monthly SIP"",
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""EM8812"",
+  ""balance_after"": null
+}"
+Failed Transaction: INR 2900.00 unsuccessful for A/c XX6611 on 26-Nov. Payment to DOMINOS failed. Ref: FAIL8899. Bal: INR 150.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2900.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6611"",
+  ""counterparty"": ""DOMINOS"",
+  ""date"": null,
+  ""reference_id"": ""FAIL8899"",
+  ""balance_after"": 150.00
+}"
+Refund Credited: INR 1200.00 credited back to A/c XX9955 on 27-Nov for order return. Counterparty: AJIO. Ref: REF9988. Bal: INR 9800.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9955"",
+  ""counterparty"": ""AJIO"",
+  ""date"": null,
+  ""reference_id"": ""REF9988"",
+  ""balance_after"": 9800.00
+}"
+Payment of Rs. 400.00 to Starbucks UPI failed. Ref: 7788990011. No funds were deducted from A/c XX4466.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4466"",
+  ""counterparty"": ""Starbucks"",
+  ""date"": null,
+  ""reference_id"": ""7788990011"",
+  ""balance_after"": null
+}"
+"Your payment of Rs 10,000 to Tata Power failed and could not be completed. A/c 8810. Ref: TATA11203","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8810"",
+  ""counterparty"": ""Tata Power"",
+  ""date"": null,
+  ""reference_id"": ""TATA11203"",
+  ""balance_after"": null
+}"
+Failed Payment: INR 2300.00 unsuccessful for A/c XX8833 on 12-Dec. Payment to LENSKART failed. Ref: FAIL5566. Bal: INR 350.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8833"",
+  ""counterparty"": ""LENSKART"",
+  ""date"": null,
+  ""reference_id"": ""FAIL5566"",
+  ""balance_after"": 350.00
+}"
+"Cash withdrawal of Rs. 3,000.00 from ATM. A/c XX6688 debited on 05-Apr-24. Ref: 1122003344. Bal: Rs. 7,300.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6688"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-04-05"",
+  ""reference_id"": ""1122003344"",
+  ""balance_after"": 7300.00
+}"
+SI MANDATE of INR 3100 debited from A/c 1122 for WATER BILL. Ref: MD1122. Avl Bal: 8200.25. Date: 2023-12-17.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""WATER BILL"",
+  ""date"": ""2023-12-17"",
+  ""reference_id"": ""MD1122"",
+  ""balance_after"": 8200.25
+}"
+AutoPay MANDATE of INR 2700 debited from A/c 1041 for INTERNET BILL. Ref: MD1041. Avl Bal: 9500.50. Date: 2023-12-25.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2700.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1041"",
+  ""counterparty"": ""INTERNET BILL"",
+  ""date"": ""2023-12-25"",
+  ""reference_id"": ""MD1041"",
+  ""balance_after"": 9500.50
+}"
+INR 4500 debited from A/c 8821 for MANDATE execution towards HDFC LOAN EMI. Ref: MD882910. Avl Bal: 12450.30. Date: 2023-11-15.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""HDFC LOAN EMI"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""MD882910"",
+  ""balance_after"": 12450.30
+}"
+Refund of Rs 1100.00 credited to A/c 2210 on 05-Apr-24 from Ajio. Ref: 7710293. Balance: Rs 15600.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""Ajio"",
+  ""date"": ""2024-04-05"",
+  ""reference_id"": ""7710293"",
+  ""balance_after"": 15600.00
+}"
+"Rs. 2,000.00 withdrawn at ATM on 2023-12-05. A/c XX8812. Ref: ATM9928374. Available Bal: Rs. 4,500.20","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""ATM9928374"",
+  ""balance_after"": 4500.20
+}"
+"Transaction of Rs. 8,000.00 to S. Kumar via IMPS failed. Ref: 4455667788. A/c XX8800.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""8800"",
+  ""counterparty"": ""S. Kumar"",
+  ""date"": null,
+  ""reference_id"": ""4455667788"",
+  ""balance_after"": null
+}"
+"Cash withdrawal of Rs. 1,000.00 from ATM. A/c XX2244 debited on 15-May-24. Ref: 4455667788. Bal: Rs. 9,800.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""4455667788"",
+  ""balance_after"": 9800.00
+}"
+Mandate debit: INR 2100 paid to ELECTRICITY BILL via AutoPay. Ref: EB1122. A/c xx6780. Bal: 7600.50,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6780"",
+  ""counterparty"": ""ELECTRICITY BILL"",
+  ""date"": null,
+  ""reference_id"": ""EB1122"",
+  ""balance_after"": 7600.50
+}"
+Withdrawal of INR 3000 from A/c 2211 at ATM POWAI. Ref: ATM7788. Avl Bal: 18500.00. Date: 2023-11-30.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""ATM POWAI"",
+  ""date"": ""2023-11-30"",
+  ""reference_id"": ""ATM7788"",
+  ""balance_after"": 18500.00
+}"
+"Cash withdrawal of Rs. 2,000.00 from ATM. A/c XX7788 debited on 15-Mar-24. Ref: 3344556677. Bal: Rs. 8,900.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-03-15"",
+  ""reference_id"": ""3344556677"",
+  ""balance_after"": 8900.00
+}"
+"A/c XX9012 debited for Rs. 4,500.00 on 01-Dec-23 towards AutoPay for LIC Premium. Ref Id: LIC88273645. Bal: Rs. 8,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""LIC88273645"",
+  ""balance_after"": 8100.00
+}"
+A/c 8810 credited with Rs 200.00 as a reversal of a failed txn to Ola. Ref: REV1102.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8810"",
+  ""counterparty"": ""Ola"",
+  ""date"": null,
+  ""reference_id"": ""REV1102"",
+  ""balance_after"": null
+}"
+"Rs 750.00 has been reversed and credited back to your A/c 4410 on 2024-08-12 for the failed payment to Swiggy. Ref: SWG8812. Bal: 4,100.20","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": ""2024-08-12"",
+  ""reference_id"": ""SWG8812"",
+  ""balance_after"": 4100.20
+}"
+"Rs. 2,000.00 withdrawn at ATM. A/c XX6688 debited on 25-May-24. Ref: 3344112200. Bal: Rs. 5,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6688"",
+  ""counterparty"": null,
+  ""date"": ""2024-05-25"",
+  ""reference_id"": ""3344112200"",
+  ""balance_after"": 5200.00
+}"
+Rs 2100.00 reversed to A/c 3321 on 05-Jan-24 for txn Ref 8827103. Merchant: Myntra. New Balance: Rs 15600.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""Myntra"",
+  ""date"": ""2024-01-05"",
+  ""reference_id"": ""8827103"",
+  ""balance_after"": 15600.00
+}"
+"A/c XX7799 debited for Rs. 4,000.00 on 01-Jun-24 via AutoPay for School Fees. Ref: EDU998877. Bal: Rs. 6,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7799"",
+  ""counterparty"": ""School Fees"",
+  ""date"": ""2024-06-01"",
+  ""reference_id"": ""EDU998877"",
+  ""balance_after"": 6000.00
+}"
+ATM Withdrawal: INR 1000.00 debited from A/c XX4456 at ATM AXIS BANGALORE on 08-Nov. Ref: ATM3322. Avail Bal: INR 6700.50.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4456"",
+  ""counterparty"": ""ATM AXIS BANGALORE"",
+  ""date"": null,
+  ""reference_id"": ""ATM3322"",
+  ""balance_after"": 6700.50
+}"
+A/c 5512 credited with Rs 300.00 as a reversal for the failed charge to Zepto. Ref: REV4412.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5512"",
+  ""counterparty"": ""Zepto"",
+  ""date"": null,
+  ""reference_id"": ""REV4412"",
+  ""balance_after"": null
+}"
+Alert: INR 1200.00 debit failed for A/c XX9932 on 14-Oct. Transaction to GROCERY STORE declined due to insufficient funds. Ref: FAIL5521. Bal: INR 450.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9932"",
+  ""counterparty"": ""GROCERY STORE"",
+  ""date"": null,
+  ""reference_id"": ""FAIL5521"",
+  ""balance_after"": 450.00
+}"
+AutoPay Deducted: INR 750.00 debited from A/c XX1188 on 29-Nov via UPI for MANDATE to HOTSTAR. Ref: MND6677. Bal: INR 3200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1188"",
+  ""counterparty"": ""HOTSTAR"",
+  ""date"": null,
+  ""reference_id"": ""MND6677"",
+  ""balance_after"": 3200.00
+}"
+AutoPay mandate executed: INR 9500 debited to LOAN EMI. Ref: LN8829. A/c xx2347. Bal: 41000.50 via IMPS,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 9500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""2347"",
+  ""counterparty"": ""LOAN EMI"",
+  ""date"": null,
+  ""reference_id"": ""LN8829"",
+  ""balance_after"": 41000.50
+}"
+"INR 7000.00 withdrawn at ATM AXIS BLR on 20-OCT-24. A/c XX4499. Ref: AT2266. Avail Bal: INR 62,500.00. Stay alert for scams.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 7000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4499"",
+  ""counterparty"": ""ATM AXIS BLR"",
+  ""date"": ""2024-10-20"",
+  ""reference_id"": ""AT2266"",
+  ""balance_after"": 62500.00
+}"
+"Refund of INR 675.00 credited to A/c XX9900 by BOOKMYSHOW on 18-OCT-24. Ref: REV5544. Reversal processed. Bal: INR 11,200.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 675.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""BOOKMYSHOW"",
+  ""date"": ""2024-10-18"",
+  ""reference_id"": ""REV5544"",
+  ""balance_after"": 11200.50
+}"
+e-Mandate for Loan Repayment Rs 12000.00 executed from A/c 4410 on 01-Jun-24. Ref: 7710293. Bal: Rs 6000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4410"",
+  ""counterparty"": ""Loan Repayment"",
+  ""date"": ""2024-06-01"",
+  ""reference_id"": ""7710293"",
+  ""balance_after"": 6000.00
+}"
+Payment Error: INR 1100.00 failed for A/c XX1155 on 18-Nov. Txn to UBER declined. Ref: FAIL5544. Bal: INR 50.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1155"",
+  ""counterparty"": ""UBER"",
+  ""date"": null,
+  ""reference_id"": ""FAIL5544"",
+  ""balance_after"": 50.00
+}"
+INR 600 refund processed for ZOMATO order. Amount credited back. A/c xx4568. Bal: 3200.75. Ref: ZOM992,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4568"",
+  ""counterparty"": ""ZOMATO"",
+  ""date"": null,
+  ""reference_id"": ""ZOM992"",
+  ""balance_after"": 3200.75
+}"
+Refund of INR 2700 credited back from MAKEMYTRIP. Flight cancelled. A/c xx2349. Bal: 14000.25. Ref: MMT882,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2700.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2349"",
+  ""counterparty"": ""MAKEMYTRIP"",
+  ""date"": null,
+  ""reference_id"": ""MMT882"",
+  ""balance_after"": 14000.25
+}"
+e-Mandate execution: INR 8800 debited for INSURANCE PREM. Ref: INS7729. A/c xx3456. Bal: 34000.25 via NEFT,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 8800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""3456"",
+  ""counterparty"": ""INSURANCE PREM"",
+  ""date"": null,
+  ""reference_id"": ""INS7729"",
+  ""balance_after"": 34000.25
+}"
+"Payment of Rs. 2,500.00 to BigBasket failed. Ref: 2233445566. No amount was debited from your A/c XX4412.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""BigBasket"",
+  ""date"": null,
+  ""reference_id"": ""2233445566"",
+  ""balance_after"": null
+}"
+Payment INR 1200 from A/c 1155 to BIGBAZAAR failed. Reason: Account frozen. Ref: FT1155. Date: 2023-12-14. Avl Bal: 4500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1155"",
+  ""counterparty"": ""BIGBAZAAR"",
+  ""date"": ""2023-12-14"",
+  ""reference_id"": ""FT1155"",
+  ""balance_after"": 4500.00
+}"
+Cash withdrawn: INR 2000.00 debited from A/c XX1123 at ATM SBI DELHI on 10-Oct. Ref: ATM7732. Available Balance: INR 5600.25.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1123"",
+  ""counterparty"": ""ATM SBI DELHI"",
+  ""date"": null,
+  ""reference_id"": ""ATM7732"",
+  ""balance_after"": 5600.25
+}"
+"Rs 1,500.00 credited back to A/c 4491 from MakeMyTrip for booking cancellation. Ref: RFN1102.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4491"",
+  ""counterparty"": ""MakeMyTrip"",
+  ""date"": null,
+  ""reference_id"": ""RFN1102"",
+  ""balance_after"": null
+}"
+Standing Instruction for Home Loan EMI of Rs 22500.00 executed from A/c 6612 on 01-Jan-24. Ref: 55610293. Avail Bal: Rs 12000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 22500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6612"",
+  ""counterparty"": ""Home Loan EMI"",
+  ""date"": ""2024-01-01"",
+  ""reference_id"": ""55610293"",
+  ""balance_after"": 12000.00
+}"
+INR 950 reversed to A/c 1144 from FOODPANDA. Ref: RF9900. Restaurant closed. Avl Bal: 6700.75. Date: 2023-12-15.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 950.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1144"",
+  ""counterparty"": ""FOODPANDA"",
+  ""date"": ""2023-12-15"",
+  ""reference_id"": ""RF9900"",
+  ""balance_after"": 6700.75
+}"
+Refund of INR 3300 credited back from BOOKMYSHOW. Show cancelled. A/c xx8901. Bal: 9900.25. Ref: BMS882,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8901"",
+  ""counterparty"": ""BOOKMYSHOW"",
+  ""date"": null,
+  ""reference_id"": ""BMS882"",
+  ""balance_after"": 9900.25
+}"
+Failed payment: INR 25000 to CAR RENTAL unsuccessful. Fraud alert triggered. A/c xx2348. Call helpline.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2348"",
+  ""counterparty"": ""CAR RENTAL"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Your A/c 3345 has been credited with Rs 850.00 as a reversal for the failed transaction to Uber India. Ref: REV77123.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3345"",
+  ""counterparty"": ""Uber India"",
+  ""date"": null,
+  ""reference_id"": ""REV77123"",
+  ""balance_after"": null
+}"
+Payment Failed: INR 1800.00 could not be debited from A/c XX3344 on 04-Dec. Payment to FOODPANDA unsuccessful. Ref: FAIL4455. Bal: INR 250.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""FOODPANDA"",
+  ""date"": null,
+  ""reference_id"": ""FAIL4455"",
+  ""balance_after"": 250.00
+}"
+Payment of INR 290 from A/c 1071 to CHAI SUTTA failed. Reason: Low balance. Ref: FT1071. Date: 2023-12-22. Avl Bal: 150.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 290.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1071"",
+  ""counterparty"": ""CHAI SUTTA"",
+  ""date"": ""2023-12-22"",
+  ""reference_id"": ""FT1071"",
+  ""balance_after"": 150.00
+}"
+"Txn failed for INR 1,800.00 at SWIGGY via CARD. A/c XX5533. Reason: Transaction declined. Ref: NP3399. Bal: INR 7,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""5533"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": null,
+  ""reference_id"": ""NP3399"",
+  ""balance_after"": 7200.00
+}"
+"A/c 1102 debited for INR 5,000.00 on 2024-12-05. Channel: ATM withdrawal. Available balance: INR 14,200.00. Ref: ATM11022","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": null,
+  ""date"": ""2024-12-05"",
+  ""reference_id"": ""ATM11022"",
+  ""balance_after"": 14200.00
+}"
+A/c 2291 debited for Rs 4000.00 at ATM on 16-Feb-24. Ref: 3381029. Bal: Rs 21000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2291"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-16"",
+  ""reference_id"": ""3381029"",
+  ""balance_after"": 21000.00
+}"
+A/c 7710 debited for Rs 5000.00 at ATM on 17-Mar-24. Ref: 1102938. Bal: Rs 12000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7710"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-17"",
+  ""reference_id"": ""1102938"",
+  ""balance_after"": 12000.00
+}"
+"Payment of Rs 2,000.00 to Nykaa failed. Transaction was unsuccessful. A/c XX9921. Ref: 77889900.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9921"",
+  ""counterparty"": ""Nykaa"",
+  ""date"": null,
+  ""reference_id"": ""77889900"",
+  ""balance_after"": null
+}"
+"Refund of INR 550.00 credited to A/c XX6622 by UDN on 21-OCT-24. Ref: REV7733. Credited back to account. Bal: INR 9,100.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 550.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6622"",
+  ""counterparty"": ""UDN"",
+  ""date"": ""2024-10-21"",
+  ""reference_id"": ""REV7733"",
+  ""balance_after"": 9100.50
+}"
+Refund of INR 850.00 from Flipkart processed successfully to A/c XX3341. Ref: 7766554433. Balance updated.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3341"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": null,
+  ""reference_id"": ""7766554433"",
+  ""balance_after"": null
+}"
+A/c 6612 debited by Rs 600.00 via Standing Instruction for iCloud storage. Ref: SI77889.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""6612"",
+  ""counterparty"": ""iCloud storage"",
+  ""date"": null,
+  ""reference_id"": ""SI77889"",
+  ""balance_after"": null
+}"
+"e-Mandate: INR 1,500.00 debited from A/c 3311 on 2024-10-05 for gym membership. Ref: GYM441. Bal: 6,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3311"",
+  ""counterparty"": ""gym membership"",
+  ""date"": ""2024-10-05"",
+  ""reference_id"": ""GYM441"",
+  ""balance_after"": 6000.00
+}"
+Txn of Rs 400.00 to Ola failed on 03-Feb-24. A/c 5521 not debited. Ref: 3391028. Please retry the payment.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5521"",
+  ""counterparty"": ""Ola"",
+  ""date"": ""2024-02-03"",
+  ""reference_id"": ""3391028"",
+  ""balance_after"": null
+}"
+e-MANDATE debit INR 3500 from A/c 5544 for INSURANCE PREM. Ref: MD5544. Avl Bal: 11200.50. Date: 2023-11-27.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""INSURANCE PREM"",
+  ""date"": ""2023-11-27"",
+  ""reference_id"": ""MD5544"",
+  ""balance_after"": 11200.50
+}"
+"SI Execution: INR 12,000.00 debited from A/c 4491 on 2024-01-15 for Home Loan EMI mandate. Ref: HL99281. Bal: 45,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4491"",
+  ""counterparty"": ""Home Loan EMI"",
+  ""date"": ""2024-01-15"",
+  ""reference_id"": ""HL99281"",
+  ""balance_after"": 45000.00
+}"
+Transaction failed: INR 15000 to MERCHANT XYZ unsuccessful. Network error. A/c xx1234. Retry after some time.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1234"",
+  ""counterparty"": ""MERCHANT XYZ"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+INR 120 reversed to A/c 9981 from BASKIN ROBBINS. Ref: RF4455. Order cancelled. Avl Bal: 1900.75. Date: 2023-12-31.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 120.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9981"",
+  ""counterparty"": ""BASKIN ROBBINS"",
+  ""date"": ""2023-12-31"",
+  ""reference_id"": ""RF4455"",
+  ""balance_after"": 1900.75
+}"
+SI MANDATE of INR 6000 debited from A/c 1100 for HOME LOAN. Ref: MD1100. Avl Bal: 45000.25. Date: 2023-12-01.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 6000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1100"",
+  ""counterparty"": ""HOME LOAN"",
+  ""date"": ""2023-12-01"",
+  ""reference_id"": ""MD1100"",
+  ""balance_after"": 45000.25
+}"
+Refund received: INR 2200 credited back from MYNTRA. Order reversed. A/c xx5678. Bal: 11200.00. Ref: MYN332,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5678"",
+  ""counterparty"": ""MYNTRA"",
+  ""date"": null,
+  ""reference_id"": ""MYN332"",
+  ""balance_after"": 11200.00
+}"
+Reversal Credit: INR 560.00 credited back to A/c XX3366 on 13-Dec for failed UPI. Counterparty: BHIM. Ref: REF8899. Bal: INR 2900.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 560.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3366"",
+  ""counterparty"": ""BHIM"",
+  ""date"": null,
+  ""reference_id"": ""REF8899"",
+  ""balance_after"": 2900.00
+}"
+INR 600.00 credited back to A/c XX9911 as refund for failed txn at Blinkit. Ref: 2211004433.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9911"",
+  ""counterparty"": ""Blinkit"",
+  ""date"": null,
+  ""reference_id"": ""2211004433"",
+  ""balance_after"": null
+}"
+Transaction Failed: INR 5000.00 could not be debited from A/c XX6678 on 02-Nov. Payment to FLIPKART unsuccessful. Ref: FAIL8832. Bal: INR 1200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6678"",
+  ""counterparty"": ""FLIPKART"",
+  ""date"": null,
+  ""reference_id"": ""FAIL8832"",
+  ""balance_after"": 1200.00
+}"
+"ATM withdrawal of INR 5,000.00 from A/c XX3321 at City Centre Mall ATM. Ref: 88100293. Bal: Rs 18,100.50","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""City Centre Mall ATM"",
+  ""date"": null,
+  ""reference_id"": ""88100293"",
+  ""balance_after"": 18100.50
+}"
+Notification: INR 850.00 credited back to A/c XX4412 on 15-Oct as refund for order cancellation by AMAZON INDIA. Ref: REF9921. Avail Bal: INR 12000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""AMAZON INDIA"",
+  ""date"": null,
+  ""reference_id"": ""REF9921"",
+  ""balance_after"": 12000.00
+}"
+MANDATE execution INR 2100 from A/c 6600 for ELECTRICITY BILL. Ref: MD6600. Avl Bal: 7800.25. Date: 2023-12-05.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6600"",
+  ""counterparty"": ""ELECTRICITY BILL"",
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""MD6600"",
+  ""balance_after"": 7800.25
+}"
+Transaction unsuccessful: INR 450 to STARBUCKS failed. Do not retry immediately. A/c xx6781.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 450,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6781"",
+  ""counterparty"": ""STARBUCKS"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+AutoPay mandate executed: INR 12000 debited to LIC PREMIUM. Ref: LIC99283. A/c xx1122. Bal: 45000.50 via UPI,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 12000,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""LIC PREMIUM"",
+  ""date"": null,
+  ""reference_id"": ""LIC99283"",
+  ""balance_after"": 45000.50
+}"
+"Your A/c 1121 credited with Rs 5,500.00 as a refund from Indigo Airlines. Ref: RFN4410.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 5500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1121"",
+  ""counterparty"": ""Indigo Airlines"",
+  ""date"": null,
+  ""reference_id"": ""RFN4410"",
+  ""balance_after"": null
+}"
+"ATM withdrawal of INR 1,000.00 from A/c XX6678 at Metro Station ATM. Ref: 2210093. Bal: Rs 9,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6678"",
+  ""counterparty"": ""Metro Station ATM"",
+  ""date"": null,
+  ""reference_id"": ""2210093"",
+  ""balance_after"": 9200.00
+}"
+"Cash withdrawn at ATM for INR 10,000.00 from A/c 3341 on 2024-06-15. Available balance is INR 2,150.60. Ref: ATM77210","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-06-15"",
+  ""reference_id"": ""ATM77210"",
+  ""balance_after"": 2150.60
+}"
+Rs 2500 debited for Netflix AutoPay on A/c 8821. Ref MX9921. Bal Rs 14300.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""8821"", ""counterparty"": ""Netflix"", ""date"": null, ""reference_id"": ""MX9921"", ""balance_after"": 14300.5}"
+Payment of INR 5600 to FLIPKART failed. Transaction declined by issuer. A/c xx3344. Please check limits.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""failed"", ""amount"": 5600.00, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""3344"", ""counterparty"": ""FLIPKART"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"INR 4500.00 debited from A/c XX7821 for MANDATE EXEC by HDFC LIFE on 12-OCT-24. Ref: MD99821. Avail Bal: INR 32,100.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7821"",
+  ""counterparty"": ""HDFC LIFE"",
+  ""date"": ""2024-10-12"",
+  ""reference_id"": ""MD99821"",
+  ""balance_after"": 32100.50
+}"
+Cash withdrawn at ATM Rs 2000.00 from A/c 3319 on 07-Apr-24. Ref: 8821039. Bal: Rs 11200.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3319"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-04-07"",
+  ""reference_id"": ""8821039"",
+  ""balance_after"": 11200.00
+}"
+"INR 2500.00 withdrawn at ATM HDFC CHENNAI on 18-OCT-24. A/c XX6688. Ref: AT4433. Avail Bal: INR 43,700.00. Ignore if not you.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6688"",
+  ""counterparty"": ""HDFC CHENNAI"",
+  ""date"": ""2024-10-18"",
+  ""reference_id"": ""AT4433"",
+  ""balance_after"": 43700.00
+}"
+INR 2000 debited from A/c 6655 via ATM at KORAMANGALA. Ref: ATM9988. Avl Bal: 15000.00. Date: 2023-11-18.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""KORAMANGALA"",
+  ""date"": ""2023-11-18"",
+  ""reference_id"": ""ATM9988"",
+  ""balance_after"": 15000.00
+}"
+"Refund of INR 1500.00 credited to A/c XX2231 by MMYT on 15-OCT-24. Ref: REV1122. Amount reversed to source. Bal: INR 34,500.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2231"",
+  ""counterparty"": ""MMYT"",
+  ""date"": ""2024-10-15"",
+  ""reference_id"": ""REV1122"",
+  ""balance_after"": 34500.50
+}"
+Withdrawal of INR 8000 from A/c 9971 at ATM COLABA. Ref: ATM2020. Avl Bal: 60000.00. Date: 2024-01-01.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8000,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9971"",
+  ""counterparty"": ""ATM COLABA"",
+  ""date"": ""2024-01-01"",
+  ""reference_id"": ""ATM2020"",
+  ""balance_after"": 60000.00
+}"
+"AutoPay: INR 1,200.00 debited from A/c 5519 on 2024-04-05 for mobile postpaid mandate. Ref: AIR441. Bal: 9,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5519"",
+  ""counterparty"": ""mobile postpaid mandate"",
+  ""date"": ""2024-04-05"",
+  ""reference_id"": ""AIR441"",
+  ""balance_after"": 9000.00
+}"
+Refund Processed: INR 780.00 credited back to A/c XX5588 on 09-Dec for returned goods. Counterparty: FIRSTCITY. Ref: REF6677. Bal: INR 4100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 780.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5588"",
+  ""counterparty"": ""FIRSTCITY"",
+  ""date"": null,
+  ""reference_id"": ""REF6677"",
+  ""balance_after"": 4100.00
+}"
+Payment failed: INR 3300 to NETFLIX could not be completed. Card expired. A/c xx8904. Update card details.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3300.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""8904"",
+  ""counterparty"": ""NETFLIX"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c 3321 has been credited with Rs 1,100.00 as a refund from Airbnb. Ref: RFD00912.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""Airbnb"",
+  ""date"": null,
+  ""reference_id"": ""RFD00912"",
+  ""balance_after"": null
+}"
+Payment of Rs 300.00 to Spotify failed on 03-Apr-24. A/c 8821 not debited. Ref: 5561029. Try again.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""Spotify"",
+  ""date"": ""2024-04-03"",
+  ""reference_id"": ""5561029"",
+  ""balance_after"": null
+}"
+SI for Electricity Bill Rs 3200.00 executed from A/c 4419 on 01-Mar-24. Ref: 6610283. Bal: Rs 11200.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4419"",
+  ""counterparty"": ""Electricity Bill"",
+  ""date"": ""2024-03-01"",
+  ""reference_id"": ""6610283"",
+  ""balance_after"": 11200.00
+}"
+"txn failed: Rs 12,000.00 payment to Apple Store India could not be completed. A/c XX4432. Ref: 99011234.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4432"",
+  ""counterparty"": ""Apple Store India"",
+  ""date"": null,
+  ""reference_id"": ""99011234"",
+  ""balance_after"": null
+}"
+"Cash withdrawn at ATM: Rs 5,000.00 from A/c XX3341. Ref: ATM11223. Balance: Rs 40,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""ATM11223"",
+  ""balance_after"": 40000.00
+}"
+Merchant Reversal: INR 320.00 credited back to A/c XX6699 on 05-Dec as refund for cancelled sub. Counterparty: PRIME VIDEO. Ref: REF5566. Bal: INR 1500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 320.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6699"",
+  ""counterparty"": ""PRIME VIDEO"",
+  ""date"": null,
+  ""reference_id"": ""REF5566"",
+  ""balance_after"": 1500.00
+}"
+Refund of INR 850 credited to A/c 7734 from FLIPKART. Ref: RF1122. Original txn failed. Avl Bal: 3200.50. Date: 2023-11-17.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7734"",
+  ""counterparty"": ""FLIPKART"",
+  ""date"": ""2023-11-17"",
+  ""reference_id"": ""RF1122"",
+  ""balance_after"": 3200.50
+}"
+Alert: INR 2500.00 debited for MANDATE execution to ELECTRICITY BOARD via UPI. Ref: EMD789201. Acct xx4521. Bal: 43200.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4521"", ""counterparty"": ""ELECTRICITY BOARD"", ""date"": null, ""reference_id"": ""EMD789201"", ""balance_after"": 43200.5}"
+Cash Withdrawn: INR 5000.00 debited from A/c XX4477 at ATM IND JAIPUR on 28-Nov. Ref: ATM2211. Available Balance: INR 13000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4477"",
+  ""counterparty"": ""ATM IND JAIPUR"",
+  ""date"": null,
+  ""reference_id"": ""ATM2211"",
+  ""balance_after"": 13000.00
+}"
+AutoPay for Insurance Premium Rs 12000.00 executed from A/c 8810 on 10-Feb-24. Ref: 22910384. Bal: Rs 35000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8810"",
+  ""counterparty"": ""Insurance Premium"",
+  ""date"": ""2024-02-10"",
+  ""reference_id"": ""22910384"",
+  ""balance_after"": 35000.00
+}"
+Refund of Rs 1500.00 received in A/c 2210 on 05-May-24 for txn Ref 881029. Merchant: Amazon. Bal: Rs 17800.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""Amazon"",
+  ""date"": ""2024-05-05"",
+  ""reference_id"": ""881029"",
+  ""balance_after"": 17800.00
+}"
+"Refund of INR 2200.00 credited to A/c XX8899 by AJIO on 17-OCT-24. Ref: REV6677. Credited back successfully. Bal: INR 29,100.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""AJIO"",
+  ""date"": ""2024-10-17"",
+  ""reference_id"": ""REV6677"",
+  ""balance_after"": 29100.75
+}"
+Failed txn of INR 2300 from A/c 9912 to AMAZON. Reason: Insufficient funds. Ref: FT9921. Date: 2023-11-16. Avl Bal: 500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9912"",
+  ""counterparty"": ""AMAZON"",
+  ""date"": ""2023-11-16"",
+  ""reference_id"": ""FT9921"",
+  ""balance_after"": 500.00
+}"
+SI Paid: INR 3800.00 debited from A/c XX3399 on 25-Nov via NEFT for MANDATE to CAR LOAN EMI. Ref: MND5566. Bal: INR 42000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""3399"",
+  ""counterparty"": ""CAR LOAN EMI"",
+  ""date"": null,
+  ""reference_id"": ""MND5566"",
+  ""balance_after"": 42000.00
+}"
+"Your A/c 4412 debited for Rs 10,000.00 towards Credit Card payment via AutoPay. Ref: AP11223.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Credit Card payment"",
+  ""date"": null,
+  ""reference_id"": ""AP11223"",
+  ""balance_after"": null
+}"
+Txn of Rs 200.00 to Swiggy failed on 12-May-24. A/c 6611 not debited. Ref: 1102938. ICICI Bank,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6611"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": ""2024-05-12"",
+  ""reference_id"": ""1102938"",
+  ""balance_after"": null
+}"
+"Your A/c XX4921 is debited for Rs. 2,499.00 on 12-Oct-23 via e-Mandate for Netflix. Ref No: 329847102938. Bal: Rs. 12,400.50","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2499.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4921"",
+  ""counterparty"": ""Netflix"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""329847102938"",
+  ""balance_after"": 12400.50
+}"
+INR 950 refund credited back from BIGBASKET. Order cancelled. A/c xx6782. Bal: 8800.75. Ref: BB332,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 950.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6782"",
+  ""counterparty"": ""BIGBASKET"",
+  ""date"": null,
+  ""reference_id"": ""BB332"",
+  ""balance_after"": 8800.75
+}"
+Cash withdrawal of Rs 5000.00 made at ATM on 02-Dec-23 from A/c 1102. Ref No: 4452109. Balance: Rs 15600.20. Please report unauthorized txns.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2023-12-02"",
+  ""reference_id"": ""4452109"",
+  ""balance_after"": 15600.20
+}"
+"Rs. 5,000.00 withdrawn at ATM. A/c XX8800 debited on 05-May-24. Ref: 2211443355. Bal: Rs. 4,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8800"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-05-05"",
+  ""reference_id"": ""2211443355"",
+  ""balance_after"": 4100.00
+}"
+"AutoPay Alert: INR 1,999.00 debited from A/c 1029 on 2024-07-01 for Netflix subscription mandate. Ref: NETFLX001. Bal: 8,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1999.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1029"",
+  ""counterparty"": ""Netflix"",
+  ""date"": ""2024-07-01"",
+  ""reference_id"": ""NETFLX001"",
+  ""balance_after"": 8400.00
+}"
+Payment of Rs 2500.00 via UPI to ShopClue failed on 12-Jan-24. A/c 7710 not debited. Ref: 6610293. SBI,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7710"",
+  ""counterparty"": ""ShopClue"",
+  ""date"": ""2024-01-12"",
+  ""reference_id"": ""6610293"",
+  ""balance_after"": null
+}"
+"A/c 2210 debited for INR 10,000.00 on 2024-03-15 via ATM withdrawal. Bal: 2,500.00. Ref: ATM22101","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2210"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-15"",
+  ""reference_id"": ""ATM22101"",
+  ""balance_after"": 2500.00
+}"
+"Dear Customer, INR 4500.00 debited from A/c XX7821 on 12-Oct via UPI for MANDATE execution to ELECTRIC BOARD. Ref: MND882910. Avail Bal: INR 23400.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7821"",
+  ""counterparty"": ""ELECTRIC BOARD"",
+  ""date"": null,
+  ""reference_id"": ""MND882910"",
+  ""balance_after"": 23400.50
+}"
+"A/c XX9911 debited for Rs. 1,000.00 on 10-May-24 via e-Mandate for Donation. Ref: DON887766. Bal: Rs. 15,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9911"",
+  ""counterparty"": ""Donation"",
+  ""date"": ""2024-05-10"",
+  ""reference_id"": ""DON887766"",
+  ""balance_after"": 15000.00
+}"
+"A/c 7711 credited with INR 1,500.00 on 2024-05-20 as a refund for failed payment to Nykaa. Ref: NYK112. Bal: 12,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""Nykaa"",
+  ""date"": ""2024-05-20"",
+  ""reference_id"": ""NYK112"",
+  ""balance_after"": 12000.00
+}"
+"INR 500.00 reversed and credited back to A/c 8811 on 2024-02-10 for failed txn at Blinkit. Ref: BLK441. Bal: 3,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8811"",
+  ""counterparty"": ""Blinkit"",
+  ""date"": ""2024-02-10"",
+  ""reference_id"": ""BLK441"",
+  ""balance_after"": 3000.00
+}"
+ATM Cash Out: INR 2000.00 debited from A/c XX9922 at ATM IDBI AHMEDABAD on 06-Dec. Ref: ATM7766. Available Balance: INR 6800.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9922"",
+  ""counterparty"": ""IDBI AHMEDABAD"",
+  ""date"": null,
+  ""reference_id"": ""ATM7766"",
+  ""balance_after"": 6800.00
+}"
+Payment of INR 5600 from A/c 3321 to ZOMATO failed. Reason: Network error. Ref: FT5543. Date: 2023-11-20. Avl Bal: 10200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5600.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""ZOMATO"",
+  ""date"": ""2023-11-20"",
+  ""reference_id"": ""FT5543"",
+  ""balance_after"": 10200.00
+}"
+Payment Declined: INR 2500.00 failed for A/c XX3321 on 06-Nov. Txn to ZOMATO could not be completed. Ref: FAIL2211. Bal: INR 500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3321"",
+  ""counterparty"": ""ZOMATO"",
+  ""date"": null,
+  ""reference_id"": ""FAIL2211"",
+  ""balance_after"": 500.00
+}"
+"INR 1,500.00 reversed and credited back to A/c XX7799 for txn at Nykaa. Ref: 3344556677.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7799"",
+  ""counterparty"": ""Nykaa"",
+  ""date"": null,
+  ""reference_id"": ""3344556677"",
+  ""balance_after"": null
+}"
+"Payment of INR 1,250.00 failed at NETFLIX via CARD. A/c XX6677. Reason: Expired card. Ref: NP4455. Bal: INR 3,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""NETFLIX"",
+  ""date"": null,
+  ""reference_id"": ""NP4455"",
+  ""balance_after"": 3200.00
+}"
+Txn Failed: INR 3900.00 could not be debited from A/c XX4411 on 16-Dec. Payment to NYKAA declined. Ref: FAIL7788. Bal: INR 200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3900.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4411"",
+  ""counterparty"": ""NYKAA"",
+  ""date"": null,
+  ""reference_id"": ""FAIL7788"",
+  ""balance_after"": 200.00
+}"
+"Refund of INR 450.00 credited to A/c XX7734 by ZOMATO on 16-OCT-24. Ref: REV3321. Reversal complete. Bal: INR 6,700.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7734"",
+  ""counterparty"": ""ZOMATO"",
+  ""date"": ""2024-10-16"",
+  ""reference_id"": ""REV3321"",
+  ""balance_after"": 6700.25
+}"
+INR 4500 withdrawn at ATM KOTAK CHENNAI. A/c xx2346. Bal: 13000.00 on 18-05-24. Ref: ATM778899,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2346"",
+  ""counterparty"": ""KOTAK CHENNAI"",
+  ""date"": ""2024-05-18"",
+  ""reference_id"": ""ATM778899"",
+  ""balance_after"": 13000.00
+}"
+Refund Processed: INR 150.00 credited back to A/c XX9900 on 03-Nov for failed UPI txn. Counterparty: PHONEPE. Ref: REF4421. Bal: INR 3300.50.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""PHONEPE"",
+  ""date"": null,
+  ""reference_id"": ""REF4421"",
+  ""balance_after"": 3300.50
+}"
+INR 4500 debited from A/c 1011 via ATM at Juhu. Ref: ATM1010. Avl Bal: 38000.00. Date: 2023-12-28.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1011"",
+  ""counterparty"": ""Juhu"",
+  ""date"": ""2023-12-28"",
+  ""reference_id"": ""ATM1010"",
+  ""balance_after"": 38000.00
+}"
+"INR 3,000.00 credited back to A/c XX5577 as refund from Amazon. Ref: 8877665544. Bal: Rs. 17,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5577"",
+  ""counterparty"": ""Amazon"",
+  ""date"": null,
+  ""reference_id"": ""8877665544"",
+  ""balance_after"": 17000.00
+}"
+"Rs 2,000.00 withdrawn at ATM located at MG Road Branch. A/c XX9901 debited. Txn Ref: 1100293. Balance: INR 12,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9901"",
+  ""counterparty"": ""MG Road Branch"",
+  ""date"": null,
+  ""reference_id"": ""1100293"",
+  ""balance_after"": 12400.00
+}"
+Refund Received: INR 350.00 credited back to A/c XX6622 on 19-Nov for failed recharge. Counterparty: PAYTM. Ref: REF2233. Bal: INR 1800.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 350.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6622"",
+  ""counterparty"": ""PAYTM"",
+  ""date"": null,
+  ""reference_id"": ""REF2233"",
+  ""balance_after"": 1800.00
+}"
+"Transaction of Rs. 12,000.00 via NETBANKING was unsuccessful. Ref: 2211334455. A/c XX9900.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""2211334455"",
+  ""balance_after"": null
+}"
+Your e-Mandate for LIC Premium of Rs 8500.00 has been successfully executed from A/c 3391 on 05-Dec-23. Ref: 88271635. Bal: Rs 42000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 8500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3391"",
+  ""counterparty"": ""LIC"",
+  ""date"": ""2023-12-05"",
+  ""reference_id"": ""88271635"",
+  ""balance_after"": 42000.00
+}"
+Failed: INR 2300 payment to AMAZON INDIA could not be completed due to insufficient funds. A/c xx9912. Try again later.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9912"",
+  ""counterparty"": ""AMAZON INDIA"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 10000.00 withdrawn at ATM ICICI DELHI on 15-OCT-24. A/c XX4455. Ref: AT9900. Avail Bal: INR 88,300.00. Beware of fraud.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4455"",
+  ""counterparty"": ""ICICI DELHI"",
+  ""date"": ""2024-10-15"",
+  ""reference_id"": ""AT9900"",
+  ""balance_after"": 88300.00
+}"
+A/c 1102 debited for Rs 3000.00 at ATM on 17-May-24. Ref: 3381029. Bal: Rs 11000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": null,
+  ""date"": ""2024-05-17"",
+  ""reference_id"": ""3381029"",
+  ""balance_after"": 11000.00
+}"
+UPI payment of Rs 750.00 to Zomato failed on 12-Feb-24. A/c 1102 not debited. Ref: 9920183. ICICI Bank,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""Zomato"",
+  ""date"": ""2024-02-12"",
+  ""reference_id"": ""9920183"",
+  ""balance_after"": null
+}"
+Your AutoPay for Airtel Broadband Rs 999.00 has been processed from A/c 2210 on 10-Jan-24. Ref: 11290384. Bal: Rs 14500.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 999.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""Airtel Broadband"",
+  ""date"": ""2024-01-10"",
+  ""reference_id"": ""11290384"",
+  ""balance_after"": 14500.00
+}"
+Declined Txn: INR 5500.00 failed for A/c XX1166 on 08-Dec. Payment to CROMA could not be completed. Ref: FAIL2233. Bal: INR 100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1166"",
+  ""counterparty"": ""CROMA"",
+  ""date"": null,
+  ""reference_id"": ""FAIL2233"",
+  ""balance_after"": 100.00
+}"
+"Transaction failed: INR 1,500.00 to Myntra could not be completed. A/c XX5541. Ref: 88990011.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5541"",
+  ""counterparty"": ""Myntra"",
+  ""date"": null,
+  ""reference_id"": ""88990011"",
+  ""balance_after"": null
+}"
+Payment of INR 500.00 to Zomato via UPI failed due to technical error. Ref: 4002918374. Please try again later.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""4002918374"",
+  ""balance_after"": null
+}"
+Txn of INR 920 from A/c 9951 to PANTALOONS failed. Reason: System maintenance. Ref: FT9951. Date: 2024-01-03. Avl Bal: 3300.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 920.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9951"",
+  ""counterparty"": ""PANTALOONS"",
+  ""date"": ""2024-01-03"",
+  ""reference_id"": ""FT9951"",
+  ""balance_after"": 3300.00
+}"
+"Transaction unsuccessful. Your attempt to pay Rs 2,500 to Airtel via UPI has failed. Ref: AIR88129. A/c 3312","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""Airtel"",
+  ""date"": null,
+  ""reference_id"": ""AIR88129"",
+  ""balance_after"": null
+}"
+"ATM withdrawal of Rs 8,000.00 from A/c XX8812 at Railway Station ATM. Ref: 7710023. Bal: Rs 22,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8812"",
+  ""counterparty"": ""Railway Station ATM"",
+  ""date"": null,
+  ""reference_id"": ""7710023"",
+  ""balance_after"": 22000.00
+}"
+"INR 3200.00 debited from A/c XX9981 for MANDATE EXEC by BAJAJ FIN on 11-OCT-24. Ref: MD5566. Avail Bal: INR 41,200.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9981"",
+  ""counterparty"": ""BAJAJ FIN"",
+  ""date"": ""2024-10-11"",
+  ""reference_id"": ""MD5566"",
+  ""balance_after"": 41200.75
+}"
+"Cash withdrawn at ATM: Rs 2,000.00 from A/c XX4401. Ref: ATM55123. Balance: INR 3,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4401"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""ATM55123"",
+  ""balance_after"": 3100.00
+}"
+"Your payment of Rs 2,000 to Zomato failed and was unsuccessful. A/c 6612. Ref: ZOM11203","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6612"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""ZOM11203"",
+  ""balance_after"": null
+}"
+INR 3500 withdrawn at ATM YES BANK PUNE. A/c xx4569. Bal: 11000.50 on 20-05-24. Ref: ATM556677,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4569"",
+  ""counterparty"": ""YES BANK PUNE"",
+  ""date"": ""2024-05-20"",
+  ""reference_id"": ""ATM556677"",
+  ""balance_after"": 11000.50
+}"
+Your AutoPay for Gym Membership Rs 1500.00 processed from A/c 5512 on 10-Mar-24. Ref: 4491023. Bal: Rs 19000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5512"",
+  ""counterparty"": ""Gym Membership"",
+  ""date"": ""2024-03-10"",
+  ""reference_id"": ""4491023"",
+  ""balance_after"": 19000.00
+}"
+Cash Debit: INR 1000.00 withdrawn at ATM ALLAHABAD PATNA on 14-Dec from A/c XX6644. Ref: ATM1122. Available Balance: INR 5100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6644"",
+  ""counterparty"": ""ATM ALLAHABAD PATNA"",
+  ""date"": null,
+  ""reference_id"": ""ATM1122"",
+  ""balance_after"": 5100.00
+}"
+Refund of Rs 800.00 received in A/c 3312 on 06-Mar-24 for txn Ref 771029. Merchant: Nykaa. Balance: Rs 4500.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""Nykaa"",
+  ""date"": ""2024-03-06"",
+  ""reference_id"": ""771029"",
+  ""balance_after"": 4500.00
+}"
+"Your A/c XX7712 is debited for Rs. 1,100.00 on 18-Jan-24 via SI for broadband bill. Ref: 5544332211. Bal: Rs. 15,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""broadband bill"",
+  ""date"": ""2024-01-18"",
+  ""reference_id"": ""5544332211"",
+  ""balance_after"": 15200.00
+}"
+"A/c 2219 credited with Rs 2,100.00 as a refund from Flipkart for Order 881200. Ref: RFND9912.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2219"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": null,
+  ""reference_id"": ""RFND9912"",
+  ""balance_after"": null
+}"
+"Payment of Rs. 1,200.00 to Jio via UPI failed. Ref: 5566778899. A/c XX8800.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8800"",
+  ""counterparty"": ""Jio"",
+  ""date"": null,
+  ""reference_id"": ""5566778899"",
+  ""balance_after"": null
+}"
+"Refund processed: INR 1,250.00 credited back to A/c 6612 on 2024-11-01 for order #44192 at Flipkart. Ref: FLP001. Bal: 7,800.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1250.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6612"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": ""2024-11-01"",
+  ""reference_id"": ""FLP001"",
+  ""balance_after"": 7800.00
+}"
+Cash Debit: INR 3000.00 withdrawn at ATM PNB CHENNAI from A/c XX9911 on 12-Nov. Ref: ATM5544. Available Balance: INR 9000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9911"",
+  ""counterparty"": ""PNB CHENNAI"",
+  ""date"": null,
+  ""reference_id"": ""ATM5544"",
+  ""balance_after"": 9000.00
+}"
+e-MANDATE debit INR 4200 from A/c 1166 for CAR LOAN. Ref: MD1166. Avl Bal: 19000.50. Date: 2023-12-13.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4200,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1166"",
+  ""counterparty"": ""CAR LOAN"",
+  ""date"": ""2023-12-13"",
+  ""reference_id"": ""MD1166"",
+  ""balance_after"": 19000.50
+}"
+Refund received: INR 1800 credited back from AJIO. Return processed. A/c xx0125. Bal: 6500.25. Ref: AJ772,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""0125"",
+  ""counterparty"": ""AJIO"",
+  ""date"": null,
+  ""reference_id"": ""AJ772"",
+  ""balance_after"": 6500.25
+}"
+Mandate execution: INR 4100 debited for GYM MEMBERSHIP. Ref: GYM7729. A/c xx4570. Bal: 5400.50 via UPI,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4100.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4570"",
+  ""counterparty"": ""GYM MEMBERSHIP"",
+  ""date"": null,
+  ""reference_id"": ""GYM7729"",
+  ""balance_after"": 5400.50
+}"
+Refund of INR 1100 credited to A/c 1101 from MINISO. Ref: RF1122. Defective product. Avl Bal: 5400.50. Date: 2023-12-19.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1101"",
+  ""counterparty"": ""MINISO"",
+  ""date"": ""2023-12-19"",
+  ""reference_id"": ""RF1122"",
+  ""balance_after"": 5400.50
+}"
+A/c 6671 credited with Rs 400.00 as a reversal of the duplicate txn to Blinkit. Ref: REV5510.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6671"",
+  ""counterparty"": ""Blinkit"",
+  ""date"": null,
+  ""reference_id"": ""REV5510"",
+  ""balance_after"": null
+}"
+INR 1500 debited from A/c 7700 via ATM at THANE. Ref: ATM3344. Avl Bal: 9000.00. Date: 2023-12-04.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7700"",
+  ""counterparty"": ""THANE"",
+  ""date"": ""2023-12-04"",
+  ""reference_id"": ""ATM3344"",
+  ""balance_after"": 9000.00
+}"
+"Transaction failed: Rs 1,000.00 to Airtel failed. A/c XX4451. Ref: 33445566.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4451"",
+  ""counterparty"": ""Airtel"",
+  ""date"": null,
+  ""reference_id"": ""33445566"",
+  ""balance_after"": null
+}"
+"Txn failed for INR 999.00 at SPOTIFY via UPI. A/c XX5588. Reason: Invalid VPA. Ref: NP1100. Bal: INR 4,500.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5588"",
+  ""counterparty"": ""SPOTIFY"",
+  ""date"": null,
+  ""reference_id"": ""NP1100"",
+  ""balance_after"": 4500.00
+}"
+ATM Debit Alert: INR 2500.00 withdrawn at ATM CANARA HYD on 20-Nov from A/c XX9988. Ref: ATM8899. Available Balance: INR 7200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9988"",
+  ""counterparty"": ""ATM CANARA HYD"",
+  ""date"": null,
+  ""reference_id"": ""ATM8899"",
+  ""balance_after"": 7200.00
+}"
+"INR 4000.00 withdrawn at ATM SBI MUMBAI on 17-OCT-24. A/c XX1133. Ref: AT6655. Avail Bal: INR 36,900.00. Secure your card.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""SBI MUMBAI"",
+  ""date"": ""2024-10-17"",
+  ""reference_id"": ""AT6655"",
+  ""balance_after"": 36900.00
+}"
+Refund of Rs 450.00 received in A/c 5561 on 10-Dec-23 for failed UPI txn to Swiggy. Ref: 2291038. Current Balance: Rs 11200.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5561"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": ""2023-12-10"",
+  ""reference_id"": ""2291038"",
+  ""balance_after"": 11200.00
+}"
+Txn of INR 890 from A/c 9900 to BOOKMYSHOW failed. Reason: Server down. Ref: FT9900. Date: 2023-12-02. Avl Bal: 1500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 890.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""BOOKMYSHOW"",
+  ""date"": ""2023-12-02"",
+  ""reference_id"": ""FT9900"",
+  ""balance_after"": 1500.00
+}"
+"Amount of INR 400.00 reversed to A/c 7712 on 2024-02-20 for failed transaction at Uber. Ref: UBER441. Bal: 2,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""Uber"",
+  ""date"": ""2024-02-20"",
+  ""reference_id"": ""UBER441"",
+  ""balance_after"": 2100.00
+}"
+"Rs. 1,000.00 withdrawn at ATM. A/c XX6677 debited on 10-Mar-24. Ref: 4433221100. Bal: Rs. 5,600.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6677"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-03-10"",
+  ""reference_id"": ""4433221100"",
+  ""balance_after"": 5600.00
+}"
+Cash withdrawn INR 7000 from A/c 1051 at ATM GOREGAON. Ref: ATM8899. Avl Bal: 50000.00. Date: 2023-12-24.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 7000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1051"",
+  ""counterparty"": ""ATM GOREGAON"",
+  ""date"": ""2023-12-24"",
+  ""reference_id"": ""ATM8899"",
+  ""balance_after"": 50000.00
+}"
+"SI Execution: INR 3,000.00 debited from A/c 1121 on 2024-01-05 for electricity bill mandate. Ref: EB992. Bal: 11,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1121"",
+  ""counterparty"": ""electricity bill mandate"",
+  ""date"": ""2024-01-05"",
+  ""reference_id"": ""EB992"",
+  ""balance_after"": 11000.00
+}"
+SI MANDATE of INR 4800 debited from A/c 9961 for GOLD LOAN. Ref: MD9961. Avl Bal: 21000.25. Date: 2024-01-02.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9961"",
+  ""counterparty"": ""GOLD LOAN"",
+  ""date"": ""2024-01-02"",
+  ""reference_id"": ""MD9961"",
+  ""balance_after"": 21000.25
+}"
+ATM Debit: INR 5000.00 withdrawn at ATM ICICI MUMBAI from A/c XX2234 on 04-Nov. Ref: ATM9912. Available Balance: INR 10500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2234"",
+  ""counterparty"": ""ATM ICICI MUMBAI"",
+  ""date"": null,
+  ""reference_id"": ""ATM9912"",
+  ""balance_after"": 10500.00
+}"
+e-Mandate payment: INR 6700 debited to GAS AGENCY. Ref: GAS9921. A/c xx8903. Bal: 23000.00 via UPI,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 6700.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8903"",
+  ""counterparty"": ""GAS AGENCY"",
+  ""date"": null,
+  ""reference_id"": ""GAS9921"",
+  ""balance_after"": 23000.00
+}"
+"A/c XX3344 debited for Rs. 2,200.00 on 12-Mar-24 via e-Mandate for Insurance. Ref: INS887766. Bal: Rs. 11,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""Insurance"",
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""INS887766"",
+  ""balance_after"": 11000.00
+}"
+INR 1000 debited from A/c 6655 via ATM at ANDHERI. Ref: ATM5566. Avl Bal: 34000.00. Date: 2023-11-26.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""ANDHERI"",
+  ""date"": ""2023-11-26"",
+  ""reference_id"": ""ATM5566"",
+  ""balance_after"": 34000.00
+}"
+AutoPay mandate: INR 5500 debited to MUTUAL FUND SIP. Ref: MF9921. A/c xx0123. Bal: 18000.50 via UPI,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""0123"",
+  ""counterparty"": ""MUTUAL FUND SIP"",
+  ""date"": null,
+  ""reference_id"": ""MF9921"",
+  ""balance_after"": 18000.50
+}"
+Txn of Rs 500.00 to Blinkit failed on 12-Mar-24. A/c 6619 not debited. Ref: 8810293. Axis Bank,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6619"",
+  ""counterparty"": ""Blinkit"",
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""8810293"",
+  ""balance_after"": null
+}"
+INR 3500 debited from A/c 1091 via ATM at DADAR. Ref: ATM6677. Avl Bal: 25000.00. Date: 2023-12-20.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1091"",
+  ""counterparty"": ""DADAR"",
+  ""date"": ""2023-12-20"",
+  ""reference_id"": ""ATM6677"",
+  ""balance_after"": 25000.00
+}"
+"Transaction failed: Your payment of Rs 1,500 to Myntra via UPI was unsuccessful. A/c 2291. Ref: MYN8812","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2291"",
+  ""counterparty"": ""Myntra"",
+  ""date"": null,
+  ""reference_id"": ""MYN8812"",
+  ""balance_after"": null
+}"
+ATM Debit: INR 3500.00 withdrawn at ATM VIJAYA LUCKNOW on 02-Dec from A/c XX2255. Ref: ATM4433. Avail Bal: INR 10200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""2255"",
+  ""counterparty"": ""ATM VIJAYA LUCKNOW"",
+  ""date"": null,
+  ""reference_id"": ""ATM4433"",
+  ""balance_after"": 10200.00
+}"
+INR 340 reversed to A/c 2210 from UBER. Ref: RF6677. Merchant initiated refund. Avl Bal: 4500.75. Date: 2023-11-21.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 340.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2210"",
+  ""counterparty"": ""UBER"",
+  ""date"": ""2023-11-21"",
+  ""reference_id"": ""RF6677"",
+  ""balance_after"": 4500.75
+}"
+Txn of INR 550 from A/c 1199 to MCDONALDS failed. Reason: Declined by bank. Ref: FT1199. Date: 2023-12-10. Avl Bal: 890.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 550,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1199"",
+  ""counterparty"": ""MCDONALDS"",
+  ""date"": ""2023-12-10"",
+  ""reference_id"": ""FT1199"",
+  ""balance_after"": 890.00
+}"
+E-Mandate Paid: INR 550.00 debited from A/c XX2244 on 13-Nov via UPI for MANDATE to SPOTIFY. Ref: MND4455. Bal: INR 4400.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 550.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": ""SPOTIFY"",
+  ""date"": null,
+  ""reference_id"": ""MND4455"",
+  ""balance_after"": 4400.00
+}"
+"Transaction Failed: Your payment of INR 5,000.00 to Zomato Ltd was unsuccessful due to a technical error. No funds were debited from A/c 8821.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""Zomato Ltd"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 5500.00 debited from A/c XX7766 for MANDATE EXEC by LIC on 14-OCT-24. Ref: MD8899. Avail Bal: INR 27,800.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 5500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7766"",
+  ""counterparty"": ""LIC"",
+  ""date"": ""2024-10-14"",
+  ""reference_id"": ""MD8899"",
+  ""balance_after"": 27800.25
+}"
+"Payment of INR 750.00 failed at FLIPKART via CARD. A/c XX8821. Reason: Declined by issuer. Ref: NP9912. Bal: INR 22,100.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""FLIPKART"",
+  ""date"": null,
+  ""reference_id"": ""NP9912"",
+  ""balance_after"": 22100.00
+}"
+ATM Cash: INR 4000.00 debited from A/c XX8822 at ATM BOB KOLKATA on 16-Nov. Ref: ATM6677. Avail Bal: INR 11000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8822"",
+  ""counterparty"": ""ATM BOB KOLKATA"",
+  ""date"": null,
+  ""reference_id"": ""ATM6677"",
+  ""balance_after"": 11000.00
+}"
+"Txn failed for INR 450.00 at DOMINOS via CARD. A/c XX2266. Reason: Limit exceeded. Ref: NP6633. Bal: INR 1,800.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""2266"",
+  ""counterparty"": ""DOMINOS"",
+  ""date"": null,
+  ""reference_id"": ""NP6633"",
+  ""balance_after"": 1800.00
+}"
+"Rs. 2,000.00 withdrawn at ATM. A/c XX0022 debited on 15-Apr-24. Ref: 9977665544. Bal: Rs. 10,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""0022"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-04-15"",
+  ""reference_id"": ""9977665544"",
+  ""balance_after"": 10100.00
+}"
+"Transaction of Rs. 2,000.00 to P. Singh via UPI failed. Ref: 6677889900. A/c XX6688.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""6688"",
+  ""counterparty"": ""P. Singh"",
+  ""date"": null,
+  ""reference_id"": ""6677889900"",
+  ""balance_after"": null
+}"
+A/c 3310 debited for Rs 10000.00 at ATM on 15-Jan-24. Ref: 7728190. Bal: Rs 54000.00. Contact bank if not authorized.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3310"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-01-15"",
+  ""reference_id"": ""7728190"",
+  ""balance_after"": 54000.00
+}"
+"INR 2750.00 debited from A/c XX1144 for MANDATE EXEC by RELIANCE GEN on 17-OCT-24. Ref: MD4455. Avail Bal: INR 30,200.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1144"",
+  ""counterparty"": ""RELIANCE GEN"",
+  ""date"": ""2024-10-17"",
+  ""reference_id"": ""MD4455"",
+  ""balance_after"": 30200.25
+}"
+"A/c 8821: Rs. 1,200.00 has been credited back to your account as a refund for the txn at Amazon. Ref: 9928374102.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": ""Amazon"",
+  ""date"": null,
+  ""reference_id"": ""9928374102"",
+  ""balance_after"": null
+}"
+"INR 1200.00 debited from A/c XX5543 for MANDATE EXEC by ICICI PRU on 10-OCT-24. Ref: MD1123. Avail Bal: INR 8,900.25.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5543"",
+  ""counterparty"": ""ICICI PRU"",
+  ""date"": ""2024-10-10"",
+  ""reference_id"": ""MD1123"",
+  ""balance_after"": 8900.25
+}"
+Payment INR 420 from A/c 4433 to STARBUCKS failed. Reason: Limit exceeded. Ref: FT2233. Date: 2023-11-28. Avl Bal: 6700.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 420.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4433"",
+  ""counterparty"": ""STARBUCKS"",
+  ""date"": ""2023-11-28"",
+  ""reference_id"": ""FT2233"",
+  ""balance_after"": 6700.00
+}"
+"INR 2,100.00 reversed and credited back to A/c XX1133 for failed txn at Hotel Taj. Ref: 8877441122.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""Hotel Taj"",
+  ""date"": null,
+  ""reference_id"": ""8877441122"",
+  ""balance_after"": null
+}"
+Failed Txn: INR 3300.00 debit unsuccessful for A/c XX5566 on 10-Nov. Payment to AIRTEL failed. Ref: FAIL9900. Bal: INR 100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""AIRTEL"",
+  ""date"": null,
+  ""reference_id"": ""FAIL9900"",
+  ""balance_after"": 100.00
+}"
+"A/c 1109 debited for Rs 2,200.00 towards Broadband bill via AutoPay on 10-Oct-23. Ref: AP99123.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1109"",
+  ""counterparty"": ""Broadband bill"",
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""AP99123"",
+  ""balance_after"": null
+}"
+INR 2000 withdrawn at ATM ICBC MUMBAI. A/c xx9012. Bal: 6700.50 on 16-05-24. Ref: ATM112233,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""ICBC MUMBAI"",
+  ""date"": ""2024-05-16"",
+  ""reference_id"": ""ATM112233"",
+  ""balance_after"": 6700.50
+}"
+"Your A/c xx4921 is debited for INR 4,500.00 on 2024-03-12 towards your monthly SIP mandate for HDFC Mutual Fund. Ref: 9928374102. Bal: 12,400.50","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4921"",
+  ""counterparty"": ""HDFC Mutual Fund"",
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""9928374102"",
+  ""balance_after"": 12400.50
+}"
+"A/c 7732 debited by Rs 1,100.00 on 05-Nov-23 for your LIC Premium via Standing Instruction. Ref: SI9901234567.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7732"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": ""2023-11-05"",
+  ""reference_id"": ""SI9901234567"",
+  ""balance_after"": null
+}"
+Reversal Credit: INR 450.00 credited back to A/c XX8899 on 07-Nov as refund for duplicate charge by SWIGGY. Ref: REF6655. Bal: INR 2100.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": null,
+  ""reference_id"": ""REF6655"",
+  ""balance_after"": 2100.00
+}"
+Txn of INR 7800 from A/c 8877 to TATA CLiQ failed. Reason: Card expired. Ref: FT7788. Date: 2023-11-24. Avl Bal: 12000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 7800.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""8877"",
+  ""counterparty"": ""TATA CLiQ"",
+  ""date"": ""2023-11-24"",
+  ""reference_id"": ""FT7788"",
+  ""balance_after"": 12000.00
+}"
+Refund of INR 4500 credited to A/c 8800 from MAKEMYTRIP. Ref: RF4455. Booking cancelled. Avl Bal: 22000.50. Date: 2023-12-03.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 4500,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8800"",
+  ""counterparty"": ""MAKEMYTRIP"",
+  ""date"": ""2023-12-03"",
+  ""reference_id"": ""RF4455"",
+  ""balance_after"": 22000.50
+}"
+MANDATE debit of INR 1200 from A/c 4432 for MUTUAL FUND SIP. Ref: MD4432. Avl Bal: 8900.25. Date: 2023-11-19.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4432"",
+  ""counterparty"": ""MUTUAL FUND SIP"",
+  ""date"": ""2023-11-19"",
+  ""reference_id"": ""MD4432"",
+  ""balance_after"": 8900.25
+}"
+"A/c 5521 credited with INR 2,100.00 on 2024-05-10 as a refund for a failed transaction at Amazon India. Ref: AMZ99281. Bal: 15,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5521"",
+  ""counterparty"": ""Amazon India"",
+  ""date"": ""2024-05-10"",
+  ""reference_id"": ""AMZ99281"",
+  ""balance_after"": 15200.00
+}"
+Txn of INR 1800 from A/c 1031 to LIFESTYLE failed. Reason: Fraud alert. Ref: FT1031. Date: 2023-12-26. Avl Bal: 7200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1031"",
+  ""counterparty"": ""LIFESTYLE"",
+  ""date"": ""2023-12-26"",
+  ""reference_id"": ""FT1031"",
+  ""balance_after"": 7200.00
+}"
+Acct end 4589: Rs 2450 debited for AUTOPAY ELECTRIC CO on 2024-05-12. Ref: MND8821. Bal: 18300.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2450.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""4589"", ""counterparty"": ""AUTOPAY ELECTRIC CO"", ""date"": ""2024-05-12"", ""reference_id"": ""MND8821"", ""balance_after"": 18300.5}"
+"Refund of Rs. 300.00 from Uber credited back to A/c XX5566. Ref: 9988776655. Bal: Rs. 4,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": ""Uber"",
+  ""date"": null,
+  ""reference_id"": ""9988776655"",
+  ""balance_after"": 4200.00
+}"
+Reversal of Rs. 450.00 for failed UPI txn at Swiggy credited back to A/c XX9901. Ref: 1029384756.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9901"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""1029384756"",
+  ""balance_after"": null
+}"
+"INR 1800.00 debited from A/c XX4422 for MANDATE EXEC by TATA AIG on 15-OCT-24. Ref: MD3344. Avail Bal: INR 19,500.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1800.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4422"",
+  ""counterparty"": ""TATA AIG"",
+  ""date"": ""2024-10-15"",
+  ""reference_id"": ""MD3344"",
+  ""balance_after"": 19500.75
+}"
+Refund of INR 1500 credited to A/c 7766 from AIR INDIA. Ref: RF3344. Flight cancelled. Avl Bal: 9800.25. Date: 2023-11-25.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7766"",
+  ""counterparty"": ""AIR INDIA"",
+  ""date"": ""2023-11-25"",
+  ""reference_id"": ""RF3344"",
+  ""balance_after"": 9800.25
+}"
+Refund Alert: INR 2200.00 credited back to A/c XX7788 on 11-Nov for cancelled booking. Counterparty: MAKE MY TRIP. Ref: REF1122. Bal: INR 15000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""MAKE MY TRIP"",
+  ""date"": null,
+  ""reference_id"": ""REF1122"",
+  ""balance_after"": 15000.00
+}"
+ATM withdrawal of Rs 3000.00 from A/c 8812 on 06-Jan-24. Ref: 3302918. Bal: Rs 7800.40. Use your PIN securely.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": ""2024-01-06"",
+  ""reference_id"": ""3302918"",
+  ""balance_after"": 7800.40
+}"
+AutoPay MANDATE of INR 999 debited from A/c 9988 for NETFLIX. Ref: MD9988. Avl Bal: 5600.00. Date: 2023-11-23.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 999.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9988"",
+  ""counterparty"": ""NETFLIX"",
+  ""date"": ""2023-11-23"",
+  ""reference_id"": ""MD9988"",
+  ""balance_after"": 5600.00
+}"
+"Refund Alert: Rs 1,200.00 has been credited back to your A/c 0091 from Amazon India for Order ID 403-112233. Ref: RFN99210.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""0091"",
+  ""counterparty"": ""Amazon India"",
+  ""date"": null,
+  ""reference_id"": ""RFN99210"",
+  ""balance_after"": null
+}"
+Withdrawal of INR 6000 from A/c 1133 at ATM BORIVALI. Ref: ATM4455. Avl Bal: 42000.00. Date: 2023-12-16.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 6000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""ATM BORIVALI"",
+  ""date"": ""2023-12-16"",
+  ""reference_id"": ""ATM4455"",
+  ""balance_after"": 42000.00
+}"
+Txn Unsuccessful: INR 6500.00 failed for A/c XX5522 on 30-Nov. Payment to TATA CLIQ declined. Ref: FAIL1122. Bal: INR 400.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 6500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5522"",
+  ""counterparty"": ""TATA CLIQ"",
+  ""date"": null,
+  ""reference_id"": ""FAIL1122"",
+  ""balance_after"": 400.00
+}"
+Payment failed: The transaction of Rs 450.00 to Swiggy failed. Please try again. Ref: 1002938475. A/c XX1102.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""1002938475"",
+  ""balance_after"": null
+}"
+Mandate Alert: INR 3200.00 debited from A/c XX5543 on 01-Nov via NEFT for SI payment to HDFC LOAN. Ref: MND1122. Bal: INR 45000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""5543"",
+  ""counterparty"": ""HDFC LOAN"",
+  ""date"": null,
+  ""reference_id"": ""MND1122"",
+  ""balance_after"": 45000.00
+}"
+Failed payment: INR 990 to UBER RIDE could not be completed. Card declined. A/c xx7890. Contact bank.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 990.00,
+  ""currency"": ""INR"",
+  ""channel"": ""CARD"",
+  ""account_last4"": ""7890"",
+  ""counterparty"": ""UBER RIDE"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"txn failed: Rs 2,500.00 to BigBasket could not be completed. A/c XX3311. Ref: 55667788.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3311"",
+  ""counterparty"": ""BigBasket"",
+  ""date"": null,
+  ""reference_id"": ""55667788"",
+  ""balance_after"": null
+}"
+Your A/c XX4921 is debited for Rs 2499.00 on 12-Oct-23 towards your monthly Netflix subscription via AutoPay. Ref No: 9928374102. Avail Bal: Rs 12400.50,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2499.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4921"",
+  ""counterparty"": ""Netflix"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""9928374102"",
+  ""balance_after"": 12400.50
+}"
+"INR 9200.00 debited from A/c XX8877 for MANDATE EXEC by KOTAK LIFE on 16-OCT-24. Ref: MD7766. Avail Bal: INR 55,100.50.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 9200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8877"",
+  ""counterparty"": ""KOTAK LIFE"",
+  ""date"": ""2024-10-16"",
+  ""reference_id"": ""MD7766"",
+  ""balance_after"": 55100.50
+}"
+AutoPay Success: INR 1600.00 debited from A/c XX9977 on 15-Dec via UPI for MANDATE to GAS AGENCY. Ref: MND4455. Bal: INR 7700.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1600.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9977"",
+  ""counterparty"": ""GAS AGENCY"",
+  ""date"": null,
+  ""reference_id"": ""MND4455"",
+  ""balance_after"": 7700.00
+}"
+"A/c XX1122 debited for Rs. 10,000.00 via ATM withdrawal on 22-Feb-24. Ref: 8877665544. Bal: Rs. 2,100.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""ATM withdrawal"",
+  ""date"": ""2024-02-22"",
+  ""reference_id"": ""8877665544"",
+  ""balance_after"": 2100.00
+}"
+"A/c 9910 debited for INR 2,000.00 on 2024-12-20. Channel: ATM withdrawal. Ref: ATM99101. Bal: 7,200.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9910"",
+  ""counterparty"": null,
+  ""date"": ""2024-12-20"",
+  ""reference_id"": ""ATM99101"",
+  ""balance_after"": 7200.00
+}"
+Payment of Rs 1000.00 to Myntra failed on 03-Jun-24. A/c 9910 not debited. Ref: 8821039. Try again later.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9910"",
+  ""counterparty"": ""Myntra"",
+  ""date"": ""2024-06-03"",
+  ""reference_id"": ""8821039"",
+  ""balance_after"": null
+}"
+Rs 200.00 reversed to A/c 1102 on 15-Mar-24 for failed transaction Ref 339102. Counterparty: Zepto. Bal: Rs 3400.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""Zepto"",
+  ""date"": ""2024-03-15"",
+  ""reference_id"": ""339102"",
+  ""balance_after"": 3400.00
+}"
+"txn failed: Your payment of Rs 1,200 to Zomato via UPI was unsuccessful due to a technical glitch. No funds were debited from A/c 8812. Ref: 441029384","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""8812"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""441029384"",
+  ""balance_after"": null
+}"
+"A/c XX3355 debited for Rs. 1,500.00 on 01-Apr-24 via AutoPay for Spotify. Ref: SPOT445566. Bal: Rs. 14,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3355"",
+  ""counterparty"": ""Spotify"",
+  ""date"": ""2024-04-01"",
+  ""reference_id"": ""SPOT445566"",
+  ""balance_after"": 14000.00
+}"
+"Payment of Rs. 7,000.00 to Merchant via IMPS failed. Ref: 9900112233. A/c XX0022.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 7000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": ""0022"",
+  ""counterparty"": ""Merchant"",
+  ""date"": null,
+  ""reference_id"": ""9900112233"",
+  ""balance_after"": null
+}"
+SI for Mutual Fund Rs 2000.00 executed from A/c 8811 on 01-May-24. Ref: 1102938. Bal: Rs 12000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8811"",
+  ""counterparty"": ""Mutual Fund"",
+  ""date"": ""2024-05-01"",
+  ""reference_id"": ""1102938"",
+  ""balance_after"": 12000.00
+}"
+ATM Withdrawal: INR 1500.00 debited from A/c XX8844 at ATM UNION PUNE on 24-Nov. Ref: ATM1100. Avail Bal: INR 8500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8844"",
+  ""counterparty"": ""ATM UNION PUNE"",
+  ""date"": null,
+  ""reference_id"": ""ATM1100"",
+  ""balance_after"": 8500.00
+}"
+"Refund of INR 3300.00 credited to A/c XX5544 by MAKEMYTRIP on 20-OCT-24. Ref: REV2211. Reversal successful. Bal: INR 38,900.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5544"",
+  ""counterparty"": ""MAKEMYTRIP"",
+  ""date"": ""2024-10-20"",
+  ""reference_id"": ""REV2211"",
+  ""balance_after"": 38900.75
+}"
+"Your A/c XX3355 is debited for Rs. 2,500.00 on 20-May-24 via SI for Insurance. Ref: INS112233. Bal: Rs. 11,500.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3355"",
+  ""counterparty"": ""Insurance"",
+  ""date"": ""2024-05-20"",
+  ""reference_id"": ""INS112233"",
+  ""balance_after"": 11500.00
+}"
+Rs 2450 debited for Amazon Pay mandate. Ref XYZ9876 on 2024-05-12. A/c 8821 bal 15300.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2450.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8821"", ""counterparty"": ""Amazon Pay"", ""date"": ""2024-05-12"", ""reference_id"": ""XYZ9876"", ""balance_after"": 15300.0}"
+"ATM withdrawal of INR 2,000.00 from A/c 3310 on 2024-03-05. Bal: 5,600.00. Ref: ATM33102","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3310"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-05"",
+  ""reference_id"": ""ATM33102"",
+  ""balance_after"": 5600.00
+}"
+Cash withdrawal of INR 5000 at ATM SBI DELHI. A/c xx7788. Bal: 15000.00 on 15-05-24. Ref: ATM99281,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""ATM SBI DELHI"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""ATM99281"",
+  ""balance_after"": 15000.00
+}"
+"Refund of INR 899.00 credited to A/c XX9012 by SWIGGY on 14-OCT-24. Ref: REV8821. Transaction reversed successfully. Bal: INR 12,300.75.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 899.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": ""2024-10-14"",
+  ""reference_id"": ""REV8821"",
+  ""balance_after"": 12300.75
+}"
+Payment of Rs 150.00 to Uber failed on 08-Dec-23. Your A/c 9021 was not debited. Ref: 7716253. Try again later. HDFC Bank,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9021"",
+  ""counterparty"": ""Uber"",
+  ""date"": ""2023-12-08"",
+  ""reference_id"": ""7716253"",
+  ""balance_after"": null
+}"
+"A/c 7712 debited for Rs 2000.00 at ATM on 12-Dec-23. Ref: 11029384. Bal: Rs 23400.10. If not done by you, call 1800-XXX.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": null,
+  ""date"": ""2023-12-12"",
+  ""reference_id"": ""11029384"",
+  ""balance_after"": 23400.10
+}"
+"Payment of Rs 3,000 to Jio failed. The transaction was unsuccessful. A/c 7710. Ref: JIO88123","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7710"",
+  ""counterparty"": ""Jio"",
+  ""date"": null,
+  ""reference_id"": ""JIO88123"",
+  ""balance_after"": null
+}"
+"Your A/c 5561 debited by Rs 1,500.00 via e-Mandate for your gym membership. Date: 15-Nov-23. Ref: EM44012.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5561"",
+  ""counterparty"": ""gym membership"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""EM44012"",
+  ""balance_after"": null
+}"
+A/c XX4521: Rs 2500 debited as e-Mandate payment to RELIANCE JIO on 12-Oct-24. Ref: EM24101299. Avail bal: Rs 14230.50.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""4521"", ""counterparty"": ""RELIANCE JIO"", ""date"": ""2024-10-12"", ""reference_id"": ""EM24101299"", ""balance_after"": 14230.5}"
+"A/c 4419 credited with INR 2,000.00 on 2024-11-15 as a refund from MakeMyTrip. Ref: MMT112. Bal: 18,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4419"",
+  ""counterparty"": ""MakeMyTrip"",
+  ""date"": ""2024-11-15"",
+  ""reference_id"": ""MMT112"",
+  ""balance_after"": 18000.00
+}"
+INR 3000 withdrawn at ATM HDFC KORAMANGALA on 13-05-24. A/c xx4456. Bal: 21000.00. Ref: ATM882910,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4456"",
+  ""counterparty"": ""ATM HDFC KORAMANGALA"",
+  ""date"": ""2024-05-13"",
+  ""reference_id"": ""ATM882910"",
+  ""balance_after"": 21000.00
+}"
+"Payment of Rs 5,000 to landlord failed. The transaction could not be completed. A/c xx7712. Ref: UPI99102837465","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": ""landlord"",
+  ""date"": null,
+  ""reference_id"": ""UPI99102837465"",
+  ""balance_after"": null
+}"
+Cash withdrawn INR 4000 from A/c 3300 at ATM VASHI. Ref: ATM9900. Avl Bal: 28000.00. Date: 2023-12-08.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""3300"",
+  ""counterparty"": ""ATM VASHI"",
+  ""date"": ""2023-12-08"",
+  ""reference_id"": ""ATM9900"",
+  ""balance_after"": 28000.00
+}"
+"A/c 9901 debited for INR 2,000.00 on 2024-09-05 via ATM withdrawal. Bal: 11,200.00. Ref: ATM990123","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9901"",
+  ""counterparty"": null,
+  ""date"": ""2024-09-05"",
+  ""reference_id"": ""ATM990123"",
+  ""balance_after"": 11200.00
+}"
+"Cash withdrawn at ATM: Rs 3,000.00 from A/c XX1123. Ref: ATM99012. Balance: Rs 15,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1123"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""ATM99012"",
+  ""balance_after"": 15400.00
+}"
+INR 430 reversed to A/c 1061 from FAASOS. Ref: RF2233. Cold food. Avl Bal: 3900.75. Date: 2023-12-23.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 430.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1061"",
+  ""counterparty"": ""FAASOS"",
+  ""date"": ""2023-12-23"",
+  ""reference_id"": ""RF2233"",
+  ""balance_after"": 3900.75
+}"
+ATM withdrawal: INR 10000 at ATM AXIS BANGALORE. A/c xx6789. Bal: 25000.75 on 17-05-24. Ref: ATM445566,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""6789"",
+  ""counterparty"": ""ATM AXIS BANGALORE"",
+  ""date"": ""2024-05-17"",
+  ""reference_id"": ""ATM445566"",
+  ""balance_after"": 25000.75
+}"
+"Mandate execution: INR 2,500.00 debited from A/c 6610 on 2024-07-12 for Insurance premium. Ref: ICICI991. Bal: 15,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": ""Insurance premium"",
+  ""date"": ""2024-07-12"",
+  ""reference_id"": ""ICICI991"",
+  ""balance_after"": 15000.00
+}"
+ATM withdrawal: INR 6000 at ATM CANARA JAIPUR. A/c xx0126. Bal: 19000.00 on 21-05-24. Ref: ATM990011,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 6000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""0126"",
+  ""counterparty"": ""ATM CANARA JAIPUR"",
+  ""date"": ""2024-05-21"",
+  ""reference_id"": ""ATM990011"",
+  ""balance_after"": 19000.00
+}"
+Cash withdrawal INR 8000 at ATM PNB HYDERABAD. A/c xx8902. Bal: 29000.00 on 19-05-24. Ref: ATM334455,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8902"",
+  ""counterparty"": ""PNB HYDERABAD"",
+  ""date"": ""2024-05-19"",
+  ""reference_id"": ""ATM334455"",
+  ""balance_after"": 29000.00
+}"
+AutoPay MANDATE of INR 1800 debited from A/c 2200 for GYM MEMBERSHIP. Ref: MD2200. Avl Bal: 5600.50. Date: 2023-12-09.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1800,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2200"",
+  ""counterparty"": ""GYM MEMBERSHIP"",
+  ""date"": ""2023-12-09"",
+  ""reference_id"": ""MD2200"",
+  ""balance_after"": 5600.50
+}"
+INR 225 reversed to A/c 3322 from SWIGGY. Ref: RF8899. Order not delivered. Avl Bal: 2300.75. Date: 2023-11-29.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 225,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": ""2023-11-29"",
+  ""reference_id"": ""RF8899"",
+  ""balance_after"": 2300.75
+}"
+Payment of Rs 1200.00 to Amazon failed on 04-Mar-24. A/c 9921 not debited. Ref: 1102938. Check funds and retry.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9921"",
+  ""counterparty"": ""Amazon"",
+  ""date"": ""2024-03-04"",
+  ""reference_id"": ""1102938"",
+  ""balance_after"": null
+}"
+"A/c 4412 debited for INR 1,000.00 on 2024-06-20. Channel: ATM withdrawal. Bal: 8,900.00. Ref: ATM44120","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": null,
+  ""date"": ""2024-06-20"",
+  ""reference_id"": ""ATM44120"",
+  ""balance_after"": 8900.00
+}"
+"Payment of INR 3,400.00 failed at BIGBASCKET via UPI. A/c XX7799. Reason: Bank server down. Ref: NP2211. Bal: INR 8,100.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 3400.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7799"",
+  ""counterparty"": ""BIGBASCKET"",
+  ""date"": null,
+  ""reference_id"": ""NP2211"",
+  ""balance_after"": 8100.00
+}"
+"A/c XX1133 debited for Rs. 1,200.00 on 20-Apr-24 via SI for Mobile Postpaid. Ref: MOB887766. Bal: Rs. 8,400.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""1133"",
+  ""counterparty"": ""Mobile Postpaid"",
+  ""date"": ""2024-04-20"",
+  ""reference_id"": ""MOB887766"",
+  ""balance_after"": 8400.00
+}"
+"Cash withdrawal of Rs. 5,000.00 from ATM at Sector 15 Gurgaon. A/c XX1029 debited on 15-Nov-23. Ref: 1102938475.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1029"",
+  ""counterparty"": ""ATM at Sector 15 Gurgaon"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""1102938475"",
+  ""balance_after"": null
+}"
+"A/c 8812 debited for INR 5,000.00 on 2024-09-10 via ATM withdrawal. Ref: ATM88121. Bal: 1,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": ""2024-09-10"",
+  ""reference_id"": ""ATM88121"",
+  ""balance_after"": 1000.00
+}"
+"Your A/c XX4412 is debited for Rs 2,499.00 on 12-Oct-23 towards your Netflix monthly subscription via e-Mandate. Ref No: 99281100541.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 2499.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Netflix"",
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""99281100541"",
+  ""balance_after"": null
+}"
+"Cash withdrawal of Rs. 4,000.00 from ATM. A/c XX4466 debited on 25-Apr-24. Ref: 8899001122. Bal: Rs. 3,600.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""4466"",
+  ""counterparty"": ""ATM"",
+  ""date"": ""2024-04-25"",
+  ""reference_id"": ""8899001122"",
+  ""balance_after"": 3600.00
+}"
+"INR 3,000.00 credited back to A/c 1109 on 2024-05-15 as a refund for cancelled flight ticket. Ref: INDIGO44. Bal: 12,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 3000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1109"",
+  ""counterparty"": ""INDIGO44"",
+  ""date"": ""2024-05-15"",
+  ""reference_id"": ""INDIGO44"",
+  ""balance_after"": 12000.00
+}"
+SI Execution: INR 15000.00 debited from A/c XX1199 on 09-Nov via NEFT for MANDATE to LIC PREMIUM. Ref: MND7788. Bal: INR 30000.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""mandate"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""1199"",
+  ""counterparty"": ""LIC PREMIUM"",
+  ""date"": null,
+  ""reference_id"": ""MND7788"",
+  ""balance_after"": 30000.00
+}"
+ATM withdrawal of Rs 1000.00 from A/c 8810 on 08-Mar-24. Ref: 2291038. Bal: Rs 6700.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""8810"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-08"",
+  ""reference_id"": ""2291038"",
+  ""balance_after"": 6700.00
+}"
+"Transaction of Rs. 15,000.00 to Rahul Sharma via IMPS was unsuccessful. Ref: 882736451. Please check your balance.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""IMPS"",
+  ""account_last4"": null,
+  ""counterparty"": ""Rahul Sharma"",
+  ""date"": null,
+  ""reference_id"": ""882736451"",
+  ""balance_after"": null
+}"
+ATM Withdrawal: INR 4500.00 debited from A/c XX7711 at ATM KORAT SURAT on 10-Dec. Ref: ATM9988. Avail Bal: INR 14500.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""ATM KORAT SURAT"",
+  ""date"": null,
+  ""reference_id"": ""ATM9988"",
+  ""balance_after"": 14500.00
+}"
+"Transaction failed: Rs 5,000 payment to Amazon failed. Transaction could not be completed. A/c 3310. Ref: AMZ8812","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3310"",
+  ""counterparty"": ""Amazon"",
+  ""date"": null,
+  ""reference_id"": ""AMZ8812"",
+  ""balance_after"": null
+}"
+INR 670 reversed to A/c 4400 from DOMINOS. Ref: RF6655. Wrong order. Avl Bal: 3400.75. Date: 2023-12-07.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 670.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4400"",
+  ""counterparty"": ""DOMINOS"",
+  ""date"": ""2023-12-07"",
+  ""reference_id"": ""RF6655"",
+  ""balance_after"": 3400.75
+}"
+"Payment of Rs. 10,000.00 via NETBANKING unsuccessful. Ref: 5544112233. A/c XX2244.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NETBANKING"",
+  ""account_last4"": ""2244"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""5544112233"",
+  ""balance_after"": null
+}"
+INR 150 refund credited back from DOMINOS for order #D992. Reversal done. A/c xx2345. Bal: 4500.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 150.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2345"",
+  ""counterparty"": ""DOMINOS"",
+  ""date"": null,
+  ""reference_id"": ""#D992"",
+  ""balance_after"": 4500.00
+}"
+A/c 4412 credited with Rs 1200.00 on 20-Nov-23 as a refund for order ID 55621 from Amazon Pay. Ref: TXN99201. Available Balance: Rs 8900.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Amazon Pay"",
+  ""date"": ""2023-11-20"",
+  ""reference_id"": ""TXN99201"",
+  ""balance_after"": 8900.00
+}"
+Txn of Rs 1000.00 to Flipkart failed on 02-Jan-24. A/c 4481 not debited. Ref: 9910283. Please check your internet connection.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4481"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": ""2024-01-02"",
+  ""reference_id"": ""9910283"",
+  ""balance_after"": null
+}"
+SBI A/c 4821: Rs 2500 debited as e-Mandate for LIC Premium. Ref: MND8832. Bal: 45200.50 on 2024-05-12.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 2500.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""4821"", ""counterparty"": ""LIC Premium"", ""date"": ""2024-05-12"", ""reference_id"": ""MND8832"", ""balance_after"": 45200.5}"
+Alert: Rs.4500 debited from A/c XX7890 for UPI mandate to SWIGGY on 2024-05-12. Ref: MND8821. Bal: Rs.12400.50,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""mandate"", ""amount"": 4500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""7890"", ""counterparty"": ""SWIGGY"", ""date"": ""2024-05-12"", ""reference_id"": ""MND8821"", ""balance_after"": 12400.5}"
+Credit of Rs 120.00 to A/c 9912 on 14-Jan-24 as reversal of duplicate charge by Uber. Ref: 4491023. Bal: Rs 5600.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 120.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9912"",
+  ""counterparty"": ""Uber"",
+  ""date"": ""2024-01-14"",
+  ""reference_id"": ""4491023"",
+  ""balance_after"": 5600.00
+}"
+Rs 400.00 credited back to A/c 5510 on 14-Apr-24 as refund from Uber. Ref: 3381029. Bal: Rs 8900.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 400.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""5510"",
+  ""counterparty"": ""Uber"",
+  ""date"": ""2024-04-14"",
+  ""reference_id"": ""3381029"",
+  ""balance_after"": 8900.00
+}"
+Txn Failed: INR 8000.00 could not be debited from A/c XX6655 on 14-Nov. Payment to RELIANCE JIO unsuccessful. Ref: FAIL3366. Bal: INR 200.00.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""failed"",
+  ""amount"": 8000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6655"",
+  ""counterparty"": ""RELIANCE JIO"",
+  ""date"": null,
+  ""reference_id"": ""FAIL3366"",
+  ""balance_after"": 200.00
+}"
+A/c 9912 debited for Rs 1000.00 at ATM on 16-Apr-24. Ref: 6610293. Bal: Rs 5400.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 1000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""9912"",
+  ""counterparty"": null,
+  ""date"": ""2024-04-16"",
+  ""reference_id"": ""6610293"",
+  ""balance_after"": 5400.00
+}"
+"Cash withdrawal of INR 10,000.00 from ATM at Sector 15 Huda Market. A/c XX5567 debited. Ref: ATM8812001. Bal: Rs 45,200.10","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 10000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""5567"",
+  ""counterparty"": ""Sector 15 Huda Market"",
+  ""date"": null,
+  ""reference_id"": ""ATM8812001"",
+  ""balance_after"": 45200.10
+}"
+"Refund of Rs. 2,500.00 from Airline credited back to A/c XX3355. Ref: 1100223344. Bal: Rs. 22,000.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""refund"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3355"",
+  ""counterparty"": ""Airline"",
+  ""date"": null,
+  ""reference_id"": ""1100223344"",
+  ""balance_after"": 22000.00
+}"
+ATM withdrawal of Rs 4000.00 from A/c 7712 on 07-May-24. Ref: 4491023. Bal: Rs 9000.00,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""7712"",
+  ""counterparty"": null,
+  ""date"": ""2024-05-07"",
+  ""reference_id"": ""4491023"",
+  ""balance_after"": 9000.00
+}"
+INR 2500 debited from A/c 1177 via ATM at MALAD. Ref: ATM2233. Avl Bal: 31000.00. Date: 2023-12-12.,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""ATM"",
+  ""account_last4"": ""1177"",
+  ""counterparty"": ""MALAD"",
+  ""date"": ""2023-12-12"",
+  ""reference_id"": ""ATM2233"",
+  ""balance_after"": 31000.00
+}"

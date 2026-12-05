@@ -1,0 +1,2481 @@
+enhanced_prompt,enhanced_completion
+"Alert: Rs.3,200.00 credited to A/c XX7788 on 01-Dec. Ref...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete reference and missing channel details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1010: Rs.4,200.00 on 22-Nov. Message truncated...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction type and direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1010"",
+  ""counterparty"": null,
+  ""date"": ""22-Nov"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX6610: adjusted by Rs.11,000 on 12-Mar-24. Ref ID 2241.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""2241"",
+  ""balance_after"": null
+}"
+Debit of Rs.100.00 and credit Rs.100.00 on A/c XX3456...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Multiple transactions described ambiguously"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9901: adjusted by Rs.3,000 on 12-Feb-24. Ref ID 99120.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9901"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-12"",
+  ""reference_id"": ""99120"",
+  ""balance_after"": null
+}"
+"A/c XX9001: Rs.3,200.00 on 01-Jan-24 via Ref 7762...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""missing transaction direction and counterparty"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9001"",
+  ""counterparty"": null,
+  ""date"": ""2024-01-01"",
+  ""reference_id"": ""7762"",
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{""result"": ""uncertain"", ""reason"": ""SMS truncated before transaction status"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"A/c XX4401: adjustment of Rs.1,800 processed on 28-Feb-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7722: INR 3,300.00 on 10-Oct via IMPS. Status un...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is incomplete"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7722"",
+  ""counterparty"": null,
+  ""date"": ""10-Oct"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Reversal entry Rs.700. DR/CR missing on A/c XX1101...,"{""result"":""uncertain"",""reason"":""missing debit or credit direction indicator"",""txn_type"":""reversal"",""amount"":700,""currency"":""INR"",""channel"":null,""account_last4"":""1101"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+A/c XX3310: Rs.500 pending confirmation via UPI on 05-Oct-23.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending confirmation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+INR 500.00 on Card XX1129 at,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete sentence lacks transaction type"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4412: correction entry of Rs.1,200 processed on 10-Feb-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3310: Split bill total Rs.1,200, your share Rs.400 on 05-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""unclear if debit or credit"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1001: Rs.4,400 via UPI. Message cuts off at...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""message cuts off missing details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.5,500 debit and Rs.500 fee on A/c XX1144. Total debi...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete text cuts off details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3391: Rs.8,500 adjustment on 10-Oct-23. Ref 5519.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""adjustment type debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3391"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-10"",
+  ""reference_id"": ""5519"",
+  ""balance_after"": null
+}"
+A/c XX6621: DR/CR reversal of Rs.400.00 dated 25-Feb-24.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""DR/CR reversal direction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6621"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-25"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"NPCI deemed approved for Rs.4,000. Settlement pending...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Settlement pending means not final"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5581: DR/CR reversal note for Rs.1,500 on 05-Mar-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""DR/CR reversal direction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5581"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-05"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Auth hold Rs.3,000 on Card XX0808. Pending merchant...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""merchant name and date missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1191: adjustment of Rs.4,000 made on 08-Mar-24. Ref 8810.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1191"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""8810"",
+  ""balance_after"": null
+}"
+"Unclear direction: Rs.3,500 moved on A/c XX4433. Contact...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction is not clearly specified"",
+  ""txn_type"": null,
+  ""amount"": 3500,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4433"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Correction entry Rs.250 in A/c XX1111. Previous balance...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of correction and date missing"",
+  ""txn_type"": null,
+  ""amount"": 250,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1111"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5502: adjusted by Rs.1,200 on 22-Mar-24. Ref 3310.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""adjustment direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX6610: Rs.450 entry updated on 14-Oct-23.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Entry type debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Cheque XX4400 for Rs.9,500 clearing. Funds unavailable n...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status incomplete due to unavailable funds"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4410: Rs.6,700.00 on 20-Jan-24 via Ref 8812...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.1,800 refund vs Rs.2,000 charge on A/c XX8800. Net un...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""multiple conflicting transaction amounts present"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8800"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Bill split Rs.800/ Rs.800 on A/c XX5599. Which is txn?...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if split or two separate transactions"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Hold amount Rs.3,300 on Card XX1212. Merchant pending...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""pending status implies amount not final"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8821 updated with Rs.5,000 on 05-Nov-23 — contact branch for details.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7890: Rs.6,300 on 20-Nov via NEFT. Transaction...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction and type unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7890"",
+  ""counterparty"": null,
+  ""date"": ""20-Nov"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.9,000 order total but partial refund Rs.2,000 on A/c...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and transaction date"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX5512: Transaction Rs.6,000, cash back Rs.200 credited on 02-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if 6000 is debit or credit"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5512"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-02"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lien hold of Rs.15,000 on A/c XX6655. Available bal unce...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing date and full transaction details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6655"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 2,300 on Card XX5510 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete transaction description provided"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Cheque XX6666 under clearing for Rs.4,400. Funds...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending clearing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8812: Rs.15,000.00 on 05-Nov-23 via IMPS Ref 9910...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing debit or credit indicator"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8877: Rs.1,100.00 truncated message on 05-Sep via...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message truncated missing key details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8877"",
+  ""counterparty"": null,
+  ""date"": ""05-Sep"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Correction entry Rs.1,000 on A/c XX5511. Dr or Cr missin...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Debit or credit direction is missing"",
+  ""txn_type"": null,
+  ""amount"": 1000,
+  ""currency"": ""Rs."",
+  ""channel"": null,
+  ""account_last4"": ""5511"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Truncated: Rs.9,900.00 on Card XX0505 at Store ABC...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""truncated text lacks full transaction details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Adjusted by Rs.2,200 due to error on A/c XX5566. Dr or C...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": 2200,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Rs.650.00 and Rs.65.00 fee on A/c XX5050. Net amount...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Net amount and transaction direction missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX7733 is updated with Rs.3,000. Contact branch for more info.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7733"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4401: Rs.2,000 offset on 19-Sep-23. Ref 1192.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""offset direction and balance missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fee Rs.100 + Waived Rs.100 on A/c XX9988. Net change un...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Net change amount is truncated"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9988"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX6671 is credited with Rs.4,500 on 18-Dec","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full date and transaction reference"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6671"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7712: Rs.1,200 movement on 22-Nov-23. Ref 1102.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of movement not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-22"",
+  ""reference_id"": ""1102"",
+  ""balance_after"": null
+}"
+A/c XX2241: Rs.150.00 on 10-Feb-24 via Ref 1102...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5521: Rs.8,900.00 on 22-Nov-23 via Ref 44102...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX0303 updated Rs.8,800. Direction unknown. Ref...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction is explicitly unknown"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""0303"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX2119: Rs.1,100.00 on 14-Jan-24 via UPI Ref 332...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX1022 is debited by Rs.2,400 on 11-Oct","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and transaction reference"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fee Rs.50 waived Rs.50 on A/c XX9955. Net transaction un...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""text truncated prevents full context"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+NPCI deemed-approved pending for Rs.750 on A/c XX1100. S...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending approval"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1100"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4477: Rs.3,100.00 on 20-Aug via UPI. Message ends...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fee Rs.20 + Tax Rs.3.60 vs Waived amount on A/c XX8888...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Conflicting fee and waived amount data"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8888"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 18,500 on Card XX4412 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete sentence lacks transaction context"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1290: Rs.7,800.00 on 02-Nov-23 via Ref 661...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction direction and channel"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1290"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-02"",
+  ""reference_id"": ""661..."",
+  ""balance_after"": null
+}"
+"Card XX2109: Amount Rs.7,000 reconciled on 12-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""reconciliation status lacks transaction direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""2109"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-12"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX2233: correction entry of Rs.3,500 on 20-Mar-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""2233"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.4,000 charge + Rs.200 tax on A/c XX7744. Single amount...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguity between total and base amount"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5510: Amount Rs.3,000 modified on 02-Oct-23. Ref 3310.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Modification type debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Updated with Rs.5,000 — contact branch for A/c XX4455 de...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4455"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Auth hold Rs.2,500 on A/c XX3388. Actual debit unknown n...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""actual debit amount is unknown"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3388"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 12,500 on Card XX4481 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete sentence lacks transaction context"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"NPCI pending for Rs.2,500. A/c XX9191. Settlement...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending settlement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3341: Rs.12,000.00 on 15-Dec-23 via UPI Ref 112...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8802: DR/CR reversal of Rs.2,000.00 dated 15-Mar-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""DR/CR reversal direction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8802"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-15"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3434: Rs.2,100 and Rs.2,100 (duplicate?) on...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Incomplete input with duplicate transaction ambiguity"",
+  ""txn_type"": null,
+  ""amount"": 2100,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3434"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX4412: DR/CR reversal note for Rs.1,100 on 11-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""DR/CR reversal direction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.5,600.00 on 20-Sep-23 for A/c XX3310 via UPI Ref 442...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Cheque XX6677 for Rs.10,000 under clearing. Funds not ye...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending clearing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Amount INR 2,300 on 11-Oct-23 for A/c XX9012 via","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9012"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-11"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lien marked on A/c XX5566 for Rs.8,000. Cheque clearing...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Lien is a hold not final transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5566"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Cheque deposit Rs.7,000 under clearing on A/c XX7700. Ba...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status pending clearing completion"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Temp block auth hold Rs.800 on A/c XX6699. Final amt unk...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""final amount is unknown"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4401: Rs.15,000.00 on 19-Sep-23 via UPI Ref 11...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Correction: Rs.450 added/removed from A/c XX8080...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""ambiguous added or removed direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX8810 has been updated with Rs.4,500. Please contact branch for details.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of funds transfer unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8810"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8812: Total bill Rs.5,400, payment received Rs.5,000 on 12-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""payment amount differs from total bill"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX1102: Order Rs.8,000, partial refund Rs.2,000 on 12-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if extracting order or refund"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lien hold Rs.5,500 on A/c XX4040. Cheque deposit...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete transaction details provided"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Correction entry Rs.3,000 in A/c XX9900. Direction unclea...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction is unclear and truncated"",
+  ""txn_type"": ""correction"",
+  ""amount"": 3000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9900"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX3355 updated with Rs.900. Is this Dr or Cr? Call...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction Dr or Cr not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX2011: Rs.800.00 on 18-Sep-23 via UPI Ref 331...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX2211: Temp hold Rs.10,000, actual txn Rs.4,500 on 18-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if amount is hold or actual"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{""result"": ""uncertain"", ""reason"": ""Message truncated before transaction status"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"A/c XX3312: Rs.1,500 entry change on 05-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of entry change unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-05"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4512: Rs.12,000.00 on 15-Nov-23 via Ref 8812...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""missing transaction type and channel details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4512"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""8812"",
+  ""balance_after"": null
+}"
+"A/c XX9999: Rs.15,000 via UPI. Transaction status...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction status and direction missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX9912: Fee Rs.500 + GST Rs.90, waiver of Rs.590 applied on 11-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if waiver is credit or discount"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Temp hold of Rs.5,000 on A/c XX7788 for card auth. Bal un...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message truncated before completion"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.2,500.00 on 18-Oct-23 for Card XX3310 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""sentence ends abruptly missing merchant"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX0707 adjusted by Rs.2,200. Type unclear. Ref...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction type is explicitly marked unclear"",
+  ""txn_type"": null,
+  ""amount"": 2200,
+  ""currency"": ""Rs."",
+  ""channel"": null,
+  ""account_last4"": ""0707"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1234 updated with Rs.5,000. DR/CR reversal note...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if debit or credit reversal"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1234"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4102: Rs.4,200.00 on 12-Oct-23 via UPI Ref 882103...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""missing debit or credit indicator"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7710: adjustment of Rs.2,500 made on 18-Feb-24. Ref 4412.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""adjustment direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7710"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-18"",
+  ""reference_id"": ""4412"",
+  ""balance_after"": null
+}"
+Reversal note: Rs.600 credited/debited to A/c XX0000...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""ambiguous whether credited or debited"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX3302 is credited with Rs.7,000 on 15-Feb","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and reference ID"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1029 adjusted by Rs.1,500 on 12-Oct-23. Ref 9921.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1029"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""9921"",
+  ""balance_after"": null
+}"
+Adjusted Rs.750 on A/c XX6611. Contact branch for direct...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+DR/CR reversal note for Rs.600 on A/c XX3344. Type unkno...,"{""result"":""uncertain"",""reason"":""Transaction type DR or CR unclear"",""txn_type"":null,""amount"":600,""currency"":""INR"",""channel"":null,""account_last4"":""3344"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Your A/c XX4491 is updated with Rs.5,000. Please check branch.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if credit or debit update"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4491"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pre-auth Rs.500 vs Final Rs.450 on A/c XX8899. Which ap...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguity between two amounts and truncated input"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8899"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Temporary block on Card XX4444. Auth hold Rs.3,500...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full card number and date"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.1,500 and Rs.1,500 refund on A/c XX0909. Net...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if net is zero or separate"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""0909"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8832: Rs.9,000.00 on 25-Jan-24 via UPI Ref 229...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3391: Rs.4,000.00 on 02-Feb-24 via Ref 6610...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3391"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-02"",
+  ""reference_id"": ""6610"",
+  ""balance_after"": null
+}"
+"Pre-auth hold Rs.2,000 on Card XX5678. Final amount...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""final amount not specified yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Debit of Rs.8,200 and credit of Rs.8,200 on A/c XX1122 r...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous debit and credit entries"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8821: Rs.1,100.00 on 05-Nov-23 via IMPS Ref 102...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 1,250.00 on Card XX9012 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction description is incomplete and cut off"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Fee Rs.10 vs Waived Rs.10 on A/c XX0606. Net charge...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous net charge calculation direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Lien hold Rs.12,000 on A/c XX7766. Balance impact pending...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""balance impact explicitly stated as pending"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7766"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Two amounts: Rs.500 + Rs.50 on A/c XX2299. Which is main...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Multiple amounts listed without clear distinction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""2299"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX1234 txn Rs.600 at Store A. Refund Rs.600? A/c X...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if refund is confirmed or questioned"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1021: Order total Rs.3,200, refund of Rs.400 processed on 20-Sep-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if refund is partial or full"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX1104 is credited with Rs.2,100 on 27-Jan","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and transaction reference"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1144: Rs.2,000.00 on 18-Feb-24 via Ref 3301...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1144"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-18"",
+  ""reference_id"": ""3301"",
+  ""balance_after"": null
+}"
+"A/c XX1029: Rs.4,200.00 on 12-Oct-23 via UPI Ref 9921...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Pending NPCI approval for Rs.650 on A/c XX8833. Status u...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending approval"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8833"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 1,250 on 10-Oct-23 for A/c XX3391 via Ref 551...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction type and direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{""result"": ""uncertain"", ""reason"": ""Message truncated before transaction status"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"A/c XX3381: adjusted by Rs.8,000 on 22-Feb-24. Ref ID 1120.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX7710: Pre-authorization Rs.5,000, settled amount Rs.3,200 on 05-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous whether to report auth or settled amount"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Correction of Rs.1,200 on A/c XX1166. Dr/Cr not specified...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Debit or credit direction not specified"",
+  ""txn_type"": null,
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1166"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX2210: adjusted by Rs.6,000 on 03-Mar-24. Ref 7712.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of adjustment is unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8810: Rs.2,500 charged, Rs.1,000 reversed on 14-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""multiple transactions in single entry"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3333: INR 9,500.00 on 15-Nov. Ref 4455. Message...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction direction and type"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3333"",
+  ""counterparty"": null,
+  ""date"": ""15-Nov"",
+  ""reference_id"": ""4455"",
+  ""balance_after"": null
+}"
+A/c XX2211: DR/CR reversal note for Rs.500.00 on 15-Feb-24.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""DR/CR reversal direction is ambiguous"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""2211"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX9900 transaction Rs.450 + GST Rs.81. Final bill...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""GST amount and total unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9900"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Updated A/c XX5533 with Rs.4,200. Direction unclear. Cal...","{""result"":""uncertain"",""reason"":""Transaction direction is unclear"",""txn_type"":null,""amount"":4200,""currency"":""INR"",""channel"":null,""account_last4"":""5533"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"INR 12,500 on Card XX9012 at Merchant XYZ pending final...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending and incomplete"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5501: Rs.4,500.00 on 11-Nov-23 via UPI Ref 88...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Split bill: Rs.1,200 and Rs.800 charged to Card XX2222...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""multiple amounts listed without clear allocation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4401: Total due Rs.1,500, payment of Rs.1,200 made on 19-Sep-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if payment cleared or pending"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX9090 txn Rs.550. GST included? Total unclear...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Total amount unclear due to GST ambiguity"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9090"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX0202 transaction split: Rs.100 + Rs.100...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete sentence lacks transaction details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""0202"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3310: Correction entry of Rs.2,200 made on 20-Sep-23. Ref 4421.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Correction entry direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Txn of Rs.500 and fee Rs.50 debited from A/c XX1122. Total...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction description is incomplete and truncated"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Queued IMPS Rs.900 to A/c XX7878. Completion time...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction status is pending completion"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX2233: Rs.1,200.00 debited on 02-Dec via NEFT Ref...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""incomplete reference ID and missing counterparty"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX7712 is debited by Rs.1,500 on 19-Jan","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and year"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Pre-auth Rs.1,800 vs Final Rs.1,800 on Card XX2020...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if pre-auth or final charge"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Transaction of Rs.450 plus GST Rs.81 on A/c XX5544. Net ...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction and net amount unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5544"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Card XX2011: Account balanced by Rs.600 on 18-Sep-23.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""ambiguous meaning of balanced by"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 2,200 on Card XX5522 at... message cut off mid-sent...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""message cut off mid-sentence"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3391: Rs.4,000 transferred, Rs.50 fee deducted on 11-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Multiple amounts and fees mixed together"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3391"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9012: Entry of Rs.4,000 processed on 14-Nov-23. Ref 8812.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 3,300 on 14-Oct-23 for A/c XX4412 via","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-14"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX9912 is debited by Rs.10,000 on 08-Feb","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and transaction reference"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9912"",
+  ""counterparty"": null,
+  ""date"": ""08-Feb"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 12,500 on Card XX9012 at Merchant XYZ pending auth...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""pending auth implies amount not final"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"DR/CR note for Rs.2,900 on A/c XX3377. Type ambiguous ca...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Unclear if transaction is debit or credit"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Updated with Rs.7,700. Contact branch. A/c XX5656...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of transaction is unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5656"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9922: INR 5,600.00 via NEFT. Text clipped before...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Text clipped missing direction and date"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9922"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX3321 was adjusted by Rs.1,500. Pls contact br...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3321"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.9,100.00 on 01-Nov-23 for Card XX8812 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX6644: Rs.700.00 on 12-Jul via Card. Message trunc...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction and full details missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+IMPS queued for Rs.750 to A/c XX9012. Status pending...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction status is pending"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5555 adjusted. Amount Rs.1,100. Direction unclear...","{""result"": ""uncertain"", ""reason"": ""Transaction direction is not specified"", ""txn_type"": null, ""amount"": 1100, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""5555"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Order total Rs.2,200 vs partial refund Rs.500 on A/c...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if text describes one or two transactions"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{""result"": ""uncertain"", ""reason"": ""SMS truncated before transaction status"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Your A/c XX5544 is updated with Rs.12,000. Contact branch for nature of entry.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""nature of entry explicitly unknown"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5544"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX9911: adjustment of Rs.700 processed on 18-Mar-24.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9911"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-18"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX3312: Rs.2,100.00 on 05-Oct-23 via Ref 990...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction type and direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-05"",
+  ""reference_id"": ""990"",
+  ""balance_after"": null
+}"
+"INR 6,200 on 12-Nov-23 for A/c XX2109 via","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""2109"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-12"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX4410: Pre-auth hold Rs.2,000 and final charge Rs.1,850 on 15-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Multiple amounts and transaction types present"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Card XX6610: Total spent Rs.9,000, reward points value Rs.100 on 14-Oct-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction type and specific date details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX8841 is updated with Rs.15,000. Please visit branch.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous if credit or debit"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...","{""result"": ""uncertain"", ""reason"": ""SMS truncated before transaction status"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Split bill: Rs.2,000 total. Your share Rs.1,000? A/c XX...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Message is a query not a confirmed transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9922: correction entry of Rs.2,200 on 01-Mar-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX6610: Rs.3,400.00 on 14-Oct-23 via Ref 221...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction direction debit or credit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""6610"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-14"",
+  ""reference_id"": ""221"",
+  ""balance_after"": null
+}"
+"Order Rs.1,500 less discount Rs.300 on A/c XX9911. Final...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing final amount and transaction direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+A/c XX3344: correction of Rs.900 applied on 10-Mar-24.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""direction of correction amount unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3344"",
+  ""counterparty"": null,
+  ""date"": ""2024-03-10"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 3,100 on Card XX6671 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction type and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX1102: correction of Rs.1,100 applied on 20-Feb-24.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of correction not specified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": null,
+  ""date"": ""2024-02-20"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Cheque clearing Rs.1,250 on A/c XX0404. Funds available...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing date and transaction direction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Queued transaction Rs.600 to A/c XX1201. Time pending...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction status is pending"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Your A/c XX3344 adjusted by Rs.1,500. Contact branch for...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of adjustment is unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3344"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Adjustment Rs.300 in A/c XX3030. DR or CR not specified...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Debit or credit direction not specified"",
+  ""txn_type"": null,
+  ""amount"": 300,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3030"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 7,500 on 02-Oct-23 for Card XX5510 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction and counterparty missing"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 6,700 on A/c XX4488 at Merchant. String ends abruptl...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction details incomplete and truncated"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX2011: Rs.1,000 credit, offset by Rs.200 charge on 18-Sep-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Ambiguous net amount and transaction type"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""2011"",
+  ""counterparty"": null,
+  ""date"": ""2023-09-18"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Pre-auth Rs.300, Final Rs.280 on A/c XX2255. Conflicting...","{""result"": ""uncertain"", ""reason"": ""Conflicting pre-auth and final amounts"", ""txn_type"": null, ""amount"": null, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""2255"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"A/c XX6060: INR 3,300 via NEFT. Ref 7070. Status...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction direction and date"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX4512: Rs.7,000 debited, correction of Rs.7,000 credited on 15-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""offsetting debit and credit entries"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4512"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-15"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX5501: Rs.1,200.00 on 05-Feb-24 via UPI Ref 994...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""debit or credit direction unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Rs.850.00 debited? A/c XX7777 on 18-Nov. Ref 8899...,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing full account number and currency code"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Queued IMPS Rs.4,400 for A/c XX2211. Outcome pending cle...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction outcome is still pending"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8812: Rs.10,000 balance change on 01-Nov-23.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Direction of balance change unspecified"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-01"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX7781: Rs.5,500.00 on 12-Feb-24 via UPI Ref 441...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""transaction direction credit or debit unclear"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"INR 8,400 on Card XX2231 at","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction type and date"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Rs.45,000.00 on 22-Nov-23 for A/c XX7712 via","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Missing transaction type and channel details"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": null,
+  ""date"": ""2023-11-22"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Pending IMPS Rs.3,300 on A/c XX1177. Success not confirm...","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction success status is unconfirmed"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8219: Your transaction of Rs.12,400.00 is currently under NPCI deemed-approved status. Final confirmation will be sent shortly. Ref 99281734.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction pending final confirmation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8219"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""99281734"",
+  ""balance_after"": null
+}"

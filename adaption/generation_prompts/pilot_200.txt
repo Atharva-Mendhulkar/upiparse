@@ -1,0 +1,28 @@
+Generate 200 synthetic Indian bank SMS and UPI notification parsing examples as prompt-completion pairs for instruction tuning.
+
+Each input ("prompt") is a realistic Indian bank SMS or notification message in English or Hindi (Devanagari). Use ONLY synthetic/fake account last-4 digits (e.g. XX1234), fake UPI VPAs (e.g. store@fakebank), fake names, and fake reference IDs. Never use real PII.
+
+Include a balanced mix:
+- ~60% "parsed" transactions covering: debit, credit, refund, failed, mandate (AutoPay), and balance_alert across UPI, CARD, IMPS, NEFT, ATM, and NETBANKING. Include Indian amount formats (Rs., INR, ₹, lakh grouping like 1,00,000, paise like 1250.50).
+- ~30% "not_transaction" hard negatives: OTP messages (with amounts), loan/cashback promos, credit card bill-due/min-due reminders, EMI reminders, and phishing/scam look-alikes.
+- ~10% "uncertain" messages: truncated SMS, two competing amounts with no clear label, or conflicting debit/credit wording.
+
+Each output ("completion") MUST be a single valid JSON object matching this exact schema (use null for missing fields, never empty string ""):
+{
+  "result": "parsed | not_transaction | uncertain",
+  "reason": "short text only when result is uncertain or not_transaction, else null",
+  "txn_type": "debit | credit | refund | failed | mandate | balance_alert | null",
+  "amount": 1250.50,
+  "currency": "INR",
+  "channel": "UPI | CARD | IMPS | NEFT | ATM | NETBANKING | OTHER | null",
+  "account_last4": "1234 or null",
+  "counterparty": "merchant, VPA or person verbatim from text, or null",
+  "date": "YYYY-MM-DD or null",
+  "reference_id": "string verbatim from text or null",
+  "balance_after": 10432.75
+}
+
+Rules:
+1. Every non-null account_last4, counterparty, and reference_id must appear verbatim in the message text.
+2. When result is "not_transaction", all transaction fields (txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after) must be null.
+3. For "parsed", amount must match the transaction amount in the message (for balance_alert, amount is null and balance_after has the balance).

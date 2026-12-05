@@ -1,0 +1,159 @@
+enhanced_prompt,enhanced_completion
+"A/c XX3344 debited ₹250.00 for Quarterly SMS Charges on 01-Oct-23. Total Balance: ₹1,050.25. Kotak Bank","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""3344"",
+  ""counterparty"": ""Quarterly SMS Charges"",
+  ""date"": ""2023-10-01"",
+  ""reference_id"": ""KOTAK-SMS-Q3-2023"",
+  ""balance_after"": 1050.25
+}"
+UPI: ₹500.00 sent to RAJESH KUMAR (rajesh@okaxis) via GPay. Txn ID: 312456789012. A/c XX9012 debited. 2023-11-05,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""9012"", ""counterparty"": ""rajesh@okaxis"", ""date"": ""2023-11-05"", ""reference_id"": ""312456789012"", ""balance_after"": 14230.5}"
+"PNB Alert: Rs.45000 credited to A/C 5544332211 via UPI/NEFT. Available Balance Rs.67,890.00","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 45000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""2211"",
+  ""counterparty"": ""UPI/NEFT"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 67890.00
+}"
+"BOB: Debit of Rs.2000 made from A/C XX9988 via UPI to GROCERY STORE. Balance Rs.14,300.00","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":2000.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""9988"",""counterparty"":""GROCERY STORE"",""date"":null,""reference_id"":null,""balance_after"":14300.00}"
+"Dear User, your request for a limit increase on Credit Card XX8899 to ₹2,00,000 has been approved. IDFC First Bank","{""result"":""not_transaction"",""reason"":""Credit card limit approval notification is not a financial transaction"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Your Axis Bank A/c XX8877 debited for ₹2,499.00 on 21-Oct-23 for Amazon Pay. Ref No: 394857610293. Bal: ₹12,000.00","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":2499.00,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""8877"",""counterparty"":""Amazon Pay"",""date"":""2023-10-21"",""reference_id"":""394857610293"",""balance_after"":12000.00}"
+"IndusInd Bank Alert: A/C 3322110099 credited Rs.9500 via UPI. Current Balance Rs.41,200.00","{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":9500.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""0099"",""counterparty"":""IndusInd Bank Alert"",""date"":null,""reference_id"":null,""balance_after"":41200.0}"
+IN-SBI 145678 Rs.25000 cr UPI/890123456789/JOHN DOE/Ref123 Avail Bal Rs.45230.50,"{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":25000.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""6789"",""counterparty"":""JOHN DOE"",""date"":null,""reference_id"":""Ref123"",""balance_after"":45230.5}"
+"ICICI: INR 780.00 debited via UPI to ZOMATO ORDER #9928. A/C XXXX6677. Avl Bal: INR 4,210.80. Safe banking.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 780.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""6677"", ""counterparty"": ""ZOMATO"", ""date"": null, ""reference_id"": ""9928"", ""balance_after"": 4210.8}"
+"Txn of ₹15,000.00 at AMAZON PAY on 10-Oct-23 using Card XX4567. Available limit: ₹45,000.00. Axis Bank","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":15000.00,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""4567"",""counterparty"":""AMAZON PAY"",""date"":""2023-10-10"",""reference_id"":""TXN987654321"",""balance_after"":45000.00}"
+"Alert: Your A/c XX4321 is debited for Rs.15,000.00 on 18-Oct-23 10:00 IST. UPI ID: merchant@paytm. Ref: 321456789012","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 15000.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4321"", ""counterparty"": ""merchant@paytm"", ""date"": ""2023-10-18"", ""reference_id"": ""321456789012"", ""balance_after"": 85000.0}"
+"Rs 2,000.00 received from Rahul Sharma via UPI. Ref No: 310293847561. Your HDFC Bank A/c XX9876 is credited.","{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":2000.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""9876"",""counterparty"":""Rahul Sharma"",""date"":null,""reference_id"":""310293847561"",""balance_after"":null}"
+"A/c XX4129 debited for ₹12,450.00 on 12-Oct-23 14:20 IST. Ref: 329812345678. Bal: ₹45,120.50. HDFC Bank","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 12450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""4129"",
+  ""counterparty"": null,
+  ""date"": ""2023-10-12"",
+  ""reference_id"": ""329812345678"",
+  ""balance_after"": 45120.50
+}"
+"UPI Transfer of ₹2,100.00 to 9876543210@ybl failed. Amount will be refunded to A/c XX0011 within 3-5 business days.","{""result"":""parsed"",""reason"":null,""txn_type"":""failed"",""amount"":2100.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""0011"",""counterparty"":""9876543210@ybl"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Canara Bank: A/C XX7766 debited Rs.850 via UPI for ELECTRIC BILL. Bal Rs.3,200.50. Ref: 112233","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":850,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""7766"",""counterparty"":""ELECTRIC BILL"",""date"":null,""reference_id"":""112233"",""balance_after"":3200.50}"
+"IDFC First Bank: Rs.6000 debited from A/C XX4455 via UPI payment. Available Balance Rs.18,750.25","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":6000.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""4455"",""counterparty"":""UPI payment"",""date"":null,""reference_id"":null,""balance_after"":18750.25}"
+"KTKB: Dr INR 9900.00 on 27-OCT via BillPay for ELECTRICITY. A/C XXXX2211. Avl Bal: INR 45,000.00.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 9900.0, ""currency"": ""INR"", ""channel"": ""NETBANKING"", ""account_last4"": ""2211"", ""counterparty"": ""ELECTRICITY"", ""date"": ""2023-10-27"", ""reference_id"": ""BP27OCT9900"", ""balance_after"": 45000.0}"
+"Credited INR 150.00 to XXXX3321 via UPI from FRIEND. Ref: 9928374. Avl Bal: INR 2,300.00. Thank you.","{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":150.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""3321"",""counterparty"":""FRIEND"",""date"":null,""reference_id"":""9928374"",""balance_after"":2300.00}"
+Kotak Mahindra Bank: Rs.15000 deducted from A/C 9876543210 for UPI payment. Current Bal Rs.8900.50,"{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 15000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3210"",
+  ""counterparty"": ""UPI payment"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 8900.50
+}"
+"ALERT: INR 10000.00 credited to XXXX4455 via IMPS from MOTHER. Avl Bal: INR 23,450.00. Ref: I9988776.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""credit"", ""amount"": 10000.0, ""currency"": ""INR"", ""channel"": ""IMPS"", ""account_last4"": ""4455"", ""counterparty"": ""MOTHER"", ""date"": null, ""reference_id"": ""I9988776"", ""balance_after"": 23450.0}"
+"Your Loan EMI of ₹8,400 for Loan A/c 778899 has been successfully debited from A/c XX5566 on 01-Nov-23. ICICI Bank","{""result"":""not_transaction"",""reason"":""Loan EMI debit notification, not a standard banking transaction alert"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"ICICI Bank: Credit of Rs.3500 received in A/C XX5678 via UPI from AMIT. Available balance Rs.22,100.00","{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":3500.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""5678"",""counterparty"":""AMIT"",""date"":null,""reference_id"":null,""balance_after"":22100.0}"
+"Dear Customer, your Credit Card ending 1122 is overdue by ₹4,200. Please pay by 15th to avoid late fees. SBI Card","{""result"":""not_transaction"",""reason"":""Payment reminder for overdue credit card bill, not a transaction event"",""txn_type"":null,""amount"":null,""currency"":""INR"",""channel"":""CARD"",""account_last4"":""1122"",""counterparty"":""SBI Card"",""date"":null,""reference_id"":null,""balance_after"":null}"
+HDFC: UPI payment of INR 340.50 failed to AMAZON. Reason: Insufficient funds. A/C XXXX1123. Avl Bal: INR 100.00.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""failed"", ""amount"": 340.5, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""1123"", ""counterparty"": ""AMAZON"", ""date"": null, ""reference_id"": null, ""balance_after"": 100.0}"
+"A/c XX7711 credited with ₹45,000.00 on 14-Oct-23 09:00. Info: SALARY OCT 23. Bal: ₹52,100.40. Yes Bank","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 45000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""7711"",
+  ""counterparty"": ""SALARY OCT 23"",
+  ""date"": ""2023-10-14"",
+  ""reference_id"": ""SALARY OCT 23"",
+  ""balance_after"": 52100.40
+}"
+"INF-AXSB: INR 4500.00 debited from A/C XXXX8821 on 24-OCT via UPI to MERCHANT PAYMENT. Avl Bal: INR 12,340.50.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 4500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8821"", ""counterparty"": ""MERCHANT PAYMENT"", ""date"": ""2024-10-24"", ""reference_id"": ""INF-AXSB"", ""balance_after"": 12340.5}"
+"Payment of ₹1,150.00 made to Zomato via UPI (txn 3211456789) from A/c XX2233. Balance: ₹8,400.10. PhonePe","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":1150.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""2233"",""counterparty"":""Zomato"",""date"":null,""reference_id"":""3211456789"",""balance_after"":8400.10}"
+Rs.2450 debited from A/c XX1234 via UPI to MERCHANT@OKHDFC on 25-OCT-23. Bal Rs.15200.50. Ref 987654321.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 2450.00, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""1234"", ""counterparty"": ""MERCHANT@OKHDFC"", ""date"": ""2023-10-25"", ""reference_id"": ""987654321"", ""balance_after"": 15200.50}"
+ICICI: INR 120.00 credited via UPI from REFUND. Ref: R4433221. A/C XXXX6622. Avl Bal: INR 760.00.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""refund"", ""amount"": 120.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""6622"", ""counterparty"": ""REFUND"", ""date"": null, ""reference_id"": ""R4433221"", ""balance_after"": 760.0}"
+"Payment of Rs 250.00 to Swiggy successful via UPI. Txn ID: 3298475610. A/c XX1122 debited. Bal: Rs 1,100.00","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""debit"",
+""amount"": 250.00,
+""currency"": ""INR"",
+""channel"": ""UPI"",
+""account_last4"": ""1122"",
+""counterparty"": ""Swiggy"",
+""date"": null,
+""reference_id"": ""3298475610"",
+""balance_after"": 1100.00
+}"
+"Your ICICI Bank A/c XX5678 has been debited by Rs.1,200.00 on 15/10/23 for Monthly Subscription. Available Bal: INR 45,000.00","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 1200.0, ""currency"": ""INR"", ""channel"": ""OTHER"", ""account_last4"": ""5678"", ""counterparty"": ""Monthly Subscription"", ""date"": ""2023-10-15"", ""reference_id"": ""SUB1510235678"", ""balance_after"": 45000.0}"
+"Rs.8,000.00 debited from A/c XX6677 on 25-Oct-23 18:30 via UPI to Airtel Payments Bank. Ref No: 384756102934","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 8000.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""6677"", ""counterparty"": ""Airtel Payments Bank"", ""date"": ""2023-10-25"", ""reference_id"": ""384756102934"", ""balance_after"": null}"
+UPI SUCCESS: INR 65.00 paid to CHAI POINT via XXXX8899. Ref: 7766554. Avl Bal: INR 890.50. Keep OTP secret.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 65.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8899"", ""counterparty"": ""CHAI POINT"", ""date"": null, ""reference_id"": ""7766554"", ""balance_after"": 890.5}"
+SBI: UPI request of INR 200.00 from MERCHANT pending. Approve in app or ignore. A/C XXXX7788. Avl Bal: INR 500.00.,"{""result"":""uncertain"",""reason"":""Transaction is pending and not yet completed; direction unclear until approved."",""txn_type"":null,""amount"":200.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""7788"",""counterparty"":""MERCHANT"",""date"":null,""reference_id"":null,""balance_after"":500.00}"
+"Union Bank: Credit alert! Rs.1200 received in A/C 9988776655 via UPI from RAJ. Bal Rs.9,450.00","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""credit"", ""amount"": 1200.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""6655"", ""counterparty"": ""RAJ"", ""date"": null, ""reference_id"": null, ""balance_after"": 9450.0}"
+"Credited Rs.10,500.00 to A/c XX0011 on 20/10/23 09:15:00 via NEFT from Company XYZ Ltd. Total Bal: Rs.85,200.00","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""credit"", ""amount"": 10500.0, ""currency"": ""INR"", ""channel"": ""NEFT"", ""account_last4"": ""0011"", ""counterparty"": ""Company XYZ Ltd"", ""date"": ""2023-10-20"", ""reference_id"": ""NEFT20231020091500XYZ"", ""balance_after"": 85200.0}"
+SBIN: Dr INR 1200.00 on 25-OCT at SWIGGY via UPI. A/C XXXX4432. Avl Bal INR 8900.50. Never share OTP.,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 1200.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4432"", ""counterparty"": ""SWIGGY"", ""date"": ""2023-10-25"", ""reference_id"": ""SBIN25OCT4432"", ""balance_after"": 8900.5}"
+"UPI payment of INR 1,200.00 to landlord@upi failed. Amount will be refunded to A/c XX2233 within 3-5 business days.","{""result"":""parsed"",""reason"":null,""txn_type"":""failed"",""amount"":1200.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""2233"",""counterparty"":""landlord@upi"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Credited INR 25000.00 to XXXX7765 via NEFT from SALARY CORP. Avl Bal: INR 34,200.00. Ref: N2938475.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""credit"", ""amount"": 25000.0, ""currency"": ""INR"", ""channel"": ""NEFT"", ""account_last4"": ""7765"", ""counterparty"": ""SALARY CORP"", ""date"": null, ""reference_id"": ""N2938475"", ""balance_after"": 34200.0}"
+UPI Transfer of INR 500.00 to mobile 9876543210 successful. Transaction ID: 40021938475. Bank: SBI,"{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""3210"", ""counterparty"": ""9876543210"", ""date"": null, ""reference_id"": ""40021938475"", ""balance_after"": null}"
+"A/c XX3344 debited by Rs.50.00 on 22-Oct-23 for SMS charges. Available balance is Rs.4,200.00","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":50.0,""currency"":""INR"",""channel"":""OTHER"",""account_last4"":""3344"",""counterparty"":""SMS charges"",""date"":""2023-10-22"",""reference_id"":null,""balance_after"":4200.0}"
+"Rs 1,500 received from Priti via UPI. Transaction ID 30948576123. Credited to A/c XX4455. Bal: Rs 5,600.00","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""credit"", ""amount"": 1500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4455"", ""counterparty"": ""Priti"", ""date"": null, ""reference_id"": ""30948576123"", ""balance_after"": 5600.0}"
+"DEBIT ALERT: INR 5000.00 withdrawn from XXXX5544 via ATM at DELHI MAIN on 26-OCT. Avl Bal: INR 15,430.20.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 5000.0, ""currency"": ""INR"", ""channel"": ""ATM"", ""account_last4"": ""5544"", ""counterparty"": ""DELHI MAIN"", ""date"": ""2023-10-26"", ""reference_id"": ""ATM26OCT5544"", ""balance_after"": 15430.2}"
+"Your Overdraft limit of ₹50,000 on A/c XX4455 has been renewed till 31-Dec-23. Please review terms. IndusInd Bank","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an informational alert regarding overdraft limit renewal, not a financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Yes Bank: Debit of Rs.3200 from A/C XX6677 via UPI to FOOD APP. Bal Rs.7,890.50. Ref: 556677","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":3200.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""6677"",""counterparty"":""FOOD APP"",""date"":null,""reference_id"":""556677"",""balance_after"":7890.5}"
+"Your Fixed Deposit (FD) No. 55667788 of ₹1,00,000 has matured on 11-Oct-23. Funds credited to A/c XX9900. BOB","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 100000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""OTHER"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""BOB"",
+  ""date"": ""2023-10-11"",
+  ""reference_id"": ""55667788"",
+  ""balance_after"": null
+}"
+"A/c XX1234 debited for Rs.4,500.00 on 12-Oct-23 14:20:11 via UPI to Zomato Ltd (Ref no 329847102934). Bal: Rs.12,400.50","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":4500.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1234"",""counterparty"":""Zomato Ltd"",""date"":""2023-10-12"",""reference_id"":""329847102934"",""balance_after"":12400.50}"
+"Alert: ₹1,200.00 credited to A/c XX1122 via UPI from SNEHA SHARMA (sneha@paytm) on 08-Oct-23. Bal: ₹12,400.00","{""result"":""parsed"",""reason"":null,""txn_type"":""credit"",""amount"":1200.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1122"",""counterparty"":""SNEHA SHARMA"",""date"":""2023-10-08"",""reference_id"":null,""balance_after"":12400.00}"
+"Axis Bank Alert: Your A/C 1122334455 is credited with Rs.750 via UPI. Bal Rs.5,600.25. Ref: 998877","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 750.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""5555"",
+  ""counterparty"": ""user@fakeupi"",
+  ""date"": ""2023-10-27"",
+  ""reference_id"": ""998877"",
+  ""balance_after"": 5600.25
+}"
+"ALERT: HDFC A/C XX1234 debited Rs.500 on 25-OCT via UPI to MERCHANT. Bal Rs.12,450.00","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":500.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1234"",""counterparty"":""MERCHANT"",""date"":""2023-10-25"",""reference_id"":""UPI25OCT500REF"",""balance_after"":12450.0}"

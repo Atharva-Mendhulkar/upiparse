@@ -1,0 +1,30 @@
+Generate 200 synthetic Indian bank SMS examples where the parser MUST abstain ("uncertain") because it looks like a transaction or balance-related message, but amount or txn_type cannot be determined with confidence.
+
+STRICT FORMAT REQUIREMENT FOR "prompt" AND "completion":
+- "prompt" MUST contain ONLY the raw SMS text itself (20 to 200 characters). NO persona, NO instructions, NO "Parse this", NO quotes around the SMS, NO hints.
+- "completion" MUST contain ONLY a single raw JSON object (no markdown ```json fences).
+
+COVER AT LEAST 4 DISTINCT KINDS OF AMBIGUITY EVENLY (~50 rows each):
+1. Truncated / clipped SMS: cut off mid-sentence before the debit/credit verb, amount, or completion status (e.g. "A/c XX4812: Rs.2,450.00 on 14-Nov-26 via UPI Ref 7823...", "INR 12,500 on Card XX9012 at").
+2. Two or more competing amounts with no single clear transaction amount: split bills, pre-auth vs final bill, fee + GST vs waived, order total vs partial refund.
+3. Conflicting or unclear direction / type: "adjusted by Rs.1,500", "correction entry", "DR/CR reversal note", "updated with Rs.5,000 — contact branch", missing debit/credit verb.
+4. Pending / hold / unconfirmed outcome: temporary card block/authorisation hold, NPCI deemed-approved/pending, queued IMPS, cheque under clearing, lien hold.
+
+EXCLUSIONS (DO NOT GENERATE):
+- Do NOT use app-style push notifications ("You paid Rs N to X"), romanised Hinglish SMS, or pipe-delimited compact alerts ("TXN:...|DR|..."). Use standard English bank SMS formats only.
+- Use ONLY fake account last-4 digits and fake reference IDs.
+
+JSON SCHEMA FOR "completion":
+{
+  "result": "uncertain",
+  "reason": "short 4-10 word explanation of the ambiguity",
+  "txn_type": null,
+  "amount": null,
+  "currency": null,
+  "channel": null,
+  "account_last4": null,
+  "counterparty": null,
+  "date": null,
+  "reference_id": null,
+  "balance_after": null
+}
