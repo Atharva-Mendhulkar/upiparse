@@ -26,3 +26,4 @@ date,step,tool,credits_before,credits_used,credits_after,notes
 2026-12-01,Clean-v4 Run B (3 iter - canceled),AutoScientist,953,none visible,953,Exp ID 403f4e83-2f3b-4a47-8096-c833553de05e (canceled; unfixed date dataset)
 2026-12-02,v4-fixed Run A (v3 recipe 6ep),AutoScientist,953,none visible,953,Exp ID fec8edfb-d4d3-4a19-8043-8cad25302e1a (2331 rows 6ep on 9761a595; succeeded). Verified balance 953 Dec 4 22:31 IST.
 2026-12-02,v4-fixed Run B (3 iter AutoScientist),AutoScientist,953,none visible,953,Exp ID 4a2c101b-ce42-4418-b121-e61c85b12b35 (2331 rows max_iter=3 on 9761a595; succeeded). Verified balance 953 Dec 4 22:31 IST.
+2026-12-05,v2a AutoScientist (1 iter on v2-normalized),AutoScientist,953,none visible (unverified on dashboard),953,Exp ID a2223f04-4ec9-44b4-a6d3-7da3b35c0b2d (2331 rows on 06a1e685-8fa0-4eff-84f7-507cd4a04145; succeeded win=0.6777).

@@ -1,0 +1,214 @@
+file,row_idx,rule_id,field,old_value,new_value
+train_clean_v4_fixed.csv,31,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""8899"""
+train_clean_v4_fixed.csv,82,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,90,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,104,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""6566"""
+train_clean_v4_fixed.csv,112,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5512"""
+train_clean_v4_fixed.csv,139,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ID 4421""",null
+train_clean_v4_fixed.csv,152,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""1155"""
+train_clean_v4_fixed.csv,184,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""8822"""
+train_clean_v4_fixed.csv,190,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""6677"""
+train_clean_v4_fixed.csv,193,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5599"""
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,txn_type,"""refund""",null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,amount,675.0,null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,account_last4,"""2234""",null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,date,"""2024-05-27""",null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,reference_id,"""773829""",null
+train_clean_v4_fixed.csv,200,V2_RES_HOLD_UNCERTAIN,balance_after,11200.5,null
+train_clean_v4_fixed.csv,232,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""2930"""
+train_clean_v4_fixed.csv,234,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,248,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""4488"""
+train_clean_v4_fixed.csv,342,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""3321"""
+train_clean_v4_fixed.csv,366,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ICICI Bank""",null
+train_clean_v4_fixed.csv,383,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""3321"""
+train_clean_v4_fixed.csv,389,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""2233"""
+train_clean_v4_fixed.csv,434,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""4142"""
+train_clean_v4_fixed.csv,435,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""4455"""
+train_clean_v4_fixed.csv,451,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9012"""
+train_clean_v4_fixed.csv,457,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,461,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9921"""
+train_clean_v4_fixed.csv,479,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5354"""
+train_clean_v4_fixed.csv,484,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9912"""
+train_clean_v4_fixed.csv,491,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""3344"""
+train_clean_v4_fixed.csv,527,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,txn_type,"""balance_alert""",null
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,account_last4,"""4455""",null
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,date,"""2024-08-12""",null
+train_clean_v4_fixed.csv,543,V2_RES_HOLD_UNCERTAIN,balance_after,3100.25,null
+train_clean_v4_fixed.csv,591,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM-Sbi-Mumbai""",null
+train_clean_v4_fixed.csv,616,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""4412"""
+train_clean_v4_fixed.csv,625,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,644,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""1718"""
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,txn_type,"""balance_alert""",null
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,account_last4,"""1212""",null
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,date,"""2024-04-16""",null
+train_clean_v4_fixed.csv,668,V2_RES_HOLD_UNCERTAIN,balance_after,78450.5,null
+train_clean_v4_fixed.csv,688,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5512"""
+train_clean_v4_fixed.csv,1479,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5512"""
+train_clean_v4_fixed.csv,1587,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ID 4421""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,txn_type,"""refund""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,amount,675.0,null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,account_last4,"""2234""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,date,"""2024-05-27""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,reference_id,"""773829""",null
+train_clean_v4_fixed.csv,1677,V2_RES_HOLD_UNCERTAIN,balance_after,11200.5,null
+train_clean_v4_fixed.csv,1743,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM BANDRA""",null
+train_clean_v4_fixed.csv,1764,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ICICI HYD""",null
+train_clean_v4_fixed.csv,1794,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM AXIS PUNE""",null
+train_clean_v4_fixed.csv,1819,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM POWAI""",null
+train_clean_v4_fixed.csv,1827,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM AXIS BANGALORE""",null
+train_clean_v4_fixed.csv,1832,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM AXIS BLR""",null
+train_clean_v4_fixed.csv,1841,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM SBI DELHI""",null
+train_clean_v4_fixed.csv,1884,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM COLABA""",null
+train_clean_v4_fixed.csv,1896,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM IND JAIPUR""",null
+train_clean_v4_fixed.csv,1945,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ALLAHABAD PATNA""",null
+train_clean_v4_fixed.csv,1960,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM CANARA HYD""",null
+train_clean_v4_fixed.csv,1966,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM GOREGAON""",null
+train_clean_v4_fixed.csv,1969,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ICICI MUMBAI""",null
+train_clean_v4_fixed.csv,1977,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM VIJAYA LUCKNOW""",null
+train_clean_v4_fixed.csv,1984,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM BOB KOLKATA""",null
+train_clean_v4_fixed.csv,2013,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM BORIVALI""",null
+train_clean_v4_fixed.csv,2022,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM withdrawal""",null
+train_clean_v4_fixed.csv,2030,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM UNION PUNE""",null
+train_clean_v4_fixed.csv,2035,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM SBI DELHI""",null
+train_clean_v4_fixed.csv,2043,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM HDFC KORAMANGALA""",null
+train_clean_v4_fixed.csv,2045,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM VASHI""",null
+train_clean_v4_fixed.csv,2049,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM AXIS BANGALORE""",null
+train_clean_v4_fixed.csv,2051,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM CANARA JAIPUR""",null
+train_clean_v4_fixed.csv,2059,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM at Sector 15 Gurgaon""",null
+train_clean_v4_fixed.csv,2067,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM KORAT SURAT""",null
+train_clean_v4_fixed.csv,2086,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""1010"""
+train_clean_v4_fixed.csv,2088,V2_CP_ATM_OR_BANK_NULL,counterparty,"""XX6565""",null
+train_clean_v4_fixed.csv,2096,V2_DATE_YEARLESS_NULL,date,"""2023-09-15""",null
+train_clean_v4_fixed.csv,2098,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM Charge""",null
+train_clean_v4_fixed.csv,2100,V2_DATE_YEARLESS_NULL,date,"""2023-10-12""",null
+train_clean_v4_fixed.csv,2104,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""3344"""
+train_clean_v4_fixed.csv,2107,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM Withdrawal""",null
+train_clean_v4_fixed.csv,2113,V2_DATE_YEARLESS_NULL,date,"""2023-10-21""",null
+train_clean_v4_fixed.csv,2117,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""1313"""
+train_clean_v4_fixed.csv,2124,V2_DATE_YEARLESS_NULL,date,"""2023-10-19""",null
+train_clean_v4_fixed.csv,2125,V2_DATE_YEARLESS_NULL,date,"""2024-10-22""",null
+train_clean_v4_fixed.csv,2126,V2_DATE_UNGROUNDED_NULL,date,"""2023-10-25""",null
+train_clean_v4_fixed.csv,2136,V2_CP_ATM_OR_BANK_NULL,counterparty,"""XX2525""",null
+train_clean_v4_fixed.csv,2142,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""6969"""
+train_clean_v4_fixed.csv,2145,V2_DATE_YEARLESS_NULL,date,"""2023-10-15""",null
+train_clean_v4_fixed.csv,2145,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+train_clean_v4_fixed.csv,2147,V2_DATE_YEARLESS_NULL,date,"""2023-10-14""",null
+train_clean_v4_fixed.csv,2159,V2_DATE_YEARLESS_NULL,date,"""2023-10-20""",null
+train_clean_v4_fixed.csv,2160,V2_DATE_YEARLESS_NULL,date,"""2023-11-01""",null
+train_clean_v4_fixed.csv,2161,V2_DATE_UNGROUNDED_NULL,date,"""2023-10-25""",null
+train_clean_v4_fixed.csv,2167,V2_DATE_YEARLESS_NULL,date,"""2023-10-01""",null
+train_clean_v4_fixed.csv,2168,V2_DATE_YEARLESS_NULL,date,"""2023-10-13""",null
+dev.jsonl,6,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC BANK""",null
+dev.jsonl,9,V2_REF_UNGROUNDED_NULL,reference_id,"""erence""",null
+dev.jsonl,14,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+dev.jsonl,17,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ICICI""",null
+dev.jsonl,23,V2_DATE_YEARLESS_NULL,date,"""2023-10-15""",null
+dev.jsonl,23,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM MUMBAI""",null
+dev.jsonl,30,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""1100"""
+dev.jsonl,31,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9900"""
+dev.jsonl,34,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null
+dev.jsonl,38,V2_RES_FAILED_PARSED,result,"""not_transaction""","""parsed"""
+dev.jsonl,38,V2_RES_FAILED_PARSED,reason,"""लेनदेन विफल; राशि नामांकित नहीं हुई""",null
+dev.jsonl,38,V2_RES_FAILED_PARSED,txn_type,null,"""failed"""
+dev.jsonl,38,V2_RES_FAILED_PARSED,amount,null,7800.0
+dev.jsonl,38,V2_RES_FAILED_PARSED,currency,null,"""INR"""
+dev.jsonl,38,V2_RES_FAILED_PARSED,channel,null,"""UPI"""
+dev.jsonl,41,V2_DATE_YEARLESS_NULL,date,"""2024-01-06""",null
+dev.jsonl,45,V2_DATE_YEARLESS_NULL,date,"""2024-02-01""",null
+dev.jsonl,45,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM GUWAHATI""",null
+dev.jsonl,53,V2_RES_HOLD_UNCERTAIN,result,"""not_transaction""","""uncertain"""
+dev.jsonl,53,V2_RES_HOLD_UNCERTAIN,reason,"""uncertain_transaction""","""hold_or_pending"""
+dev.jsonl,59,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM BHOPAL""",null
+dev.jsonl,63,V2_DATE_YEARLESS_NULL,date,"""2023-10-12""",null
+dev.jsonl,63,V2_CP_ATM_OR_BANK_NULL,counterparty,"""SBI""",null
+dev.jsonl,65,V2_DATE_YEARLESS_NULL,date,"""2024-01-17""",null
+dev.jsonl,72,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9900"""
+dev.jsonl,73,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM withdrawal""",null
+dev.jsonl,74,V2_RES_FAILED_PARSED,result,"""not_transaction""","""parsed"""
+dev.jsonl,74,V2_RES_FAILED_PARSED,reason,"""तकनीकी त्रुटि के कारण लेन-देन विफल रहा; कोई राशि नामांकित या जमा नहीं की गई।""",null
+dev.jsonl,74,V2_RES_FAILED_PARSED,txn_type,null,"""failed"""
+dev.jsonl,74,V2_RES_FAILED_PARSED,amount,null,2500.0
+dev.jsonl,74,V2_RES_FAILED_PARSED,currency,null,"""INR"""
+dev.jsonl,74,V2_RES_FAILED_PARSED,channel,null,"""UPI"""
+dev.jsonl,74,V2_RES_FAILED_PARSED,reference_id,null,"""102938"""
+dev.jsonl,76,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5566"""
+dev.jsonl,78,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM withdrawal at Mumbai Central""",null
+dev.jsonl,79,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""3344"""
+dev.jsonl,86,V2_CP_MERCHANT_TAG,counterparty,null,"""Myntra"""
+dev.jsonl,98,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""5566"""
+dev.jsonl,100,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""6677"""
+dev.jsonl,101,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM BHOPAL""",null
+dev.jsonl,103,V2_DATE_YEARLESS_NULL,date,"""2023-10-25""",null
+dev.jsonl,109,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""7788"""
+dev.jsonl,113,V2_DATE_YEARLESS_NULL,date,"""2024-01-03""",null
+dev.jsonl,116,V2_CP_MERCHANT_TAG,counterparty,null,"""TATA_PLAY"""
+dev.jsonl,132,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ID 99210""",null
+dev.jsonl,139,V2_RES_HOLD_UNCERTAIN,result,"""not_transaction""","""uncertain"""
+dev.jsonl,139,V2_RES_HOLD_UNCERTAIN,reason,"""uncertain_transaction""","""hold_or_pending"""
+dev.jsonl,142,V2_CP_MERCHANT_TAG,counterparty,null,"""Tea Stall"""
+dev.jsonl,145,V2_DATE_YEARLESS_NULL,date,"""2024-01-12""",null
+dev.jsonl,145,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM PATNA""",null
+dev.jsonl,164,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ICICI""",null
+dev.jsonl,168,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM ID 99210""",null
+dev.jsonl,169,V2_RES_HOLD_UNCERTAIN,result,"""not_transaction""","""uncertain"""
+dev.jsonl,169,V2_RES_HOLD_UNCERTAIN,reason,"""Payment failed due to insufficient funds; no transaction completed""","""hold_or_pending"""
+dev.jsonl,172,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM withdrawal""",null
+dev.jsonl,177,V2_DATE_YEARLESS_NULL,date,"""2024-01-27""",null
+dev.jsonl,180,V2_DATE_YEARLESS_NULL,date,"""2024-01-05""",null
+dev.jsonl,189,V2_DATE_YEARLESS_NULL,date,"""2023-10-25""",null
+dev.jsonl,191,V2_DATE_YEARLESS_NULL,date,"""2024-01-30""",null
+dev.jsonl,206,V2_DATE_YEARLESS_NULL,date,"""2023-10-16""",null
+dev.jsonl,208,V2_RES_FAILED_PARSED,result,"""not_transaction""","""parsed"""
+dev.jsonl,208,V2_RES_FAILED_PARSED,reason,"""लेन-देन विफल; कोई राशि नामांकित नहीं हुई या शेष राशि में कोई परिवर्तन नहीं हुआ""",null
+dev.jsonl,208,V2_RES_FAILED_PARSED,txn_type,null,"""failed"""
+dev.jsonl,208,V2_RES_FAILED_PARSED,amount,null,15000.0
+dev.jsonl,208,V2_RES_FAILED_PARSED,currency,null,"""INR"""
+dev.jsonl,208,V2_RES_FAILED_PARSED,channel,null,"""NETBANKING"""
+dev.jsonl,208,V2_RES_FAILED_PARSED,account_last4,null,"""3341"""
+dev.jsonl,209,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM withdrawal""",null
+dev.jsonl,219,V2_DATE_YEARLESS_NULL,date,"""2023-10-11""",null
+dev.jsonl,220,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""9900"""
+dev.jsonl,222,V2_CP_MERCHANT_TAG,counterparty,null,"""Amazon Pay"""
+dev.jsonl,233,V2_DATE_YEARLESS_NULL,date,"""2024-02-04""",null
+dev.jsonl,246,V2_DATE_YEARLESS_NULL,date,"""2024-02-03""",null
+dev.jsonl,253,V2_ACCT_CARD_OR_MASKED,account_last4,null,"""8899"""
+dev.jsonl,276,V2_RES_HOLD_UNCERTAIN,result,"""not_transaction""","""uncertain"""
+dev.jsonl,276,V2_RES_HOLD_UNCERTAIN,reason,"""अपर्याप्त राशि के कारण भुगतान विफल; कोई लेन-देन पूरा नहीं हुआ""","""hold_or_pending"""
+dev.jsonl,296,V2_DATE_YEARLESS_NULL,date,"""2024-02-04""",null
+dev2.jsonl,1,V2_DATE_UNGROUNDED_NULL,date,"""2023-10-27""",null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,txn_type,"""debit""",null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,amount,500.0,null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,channel,"""UPI""",null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,counterparty,"""chai-wallah@upi""",null
+dev2.jsonl,11,V2_RES_HOLD_UNCERTAIN,reference_id,"""31229011""",null
+dev2.jsonl,15,V2_DATE_YEARLESS_NULL,date,"""2023-10-24""",null
+dev2.jsonl,16,V2_DATE_YEARLESS_NULL,date,"""2023-10-15""",null
+dev2.jsonl,29,V2_DATE_UNGROUNDED_NULL,date,"""2024-05-21""",null
+dev2.jsonl,30,V2_DATE_YEARLESS_NULL,date,"""2023-10-18""",null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,result,"""parsed""","""uncertain"""
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,reason,null,"""hold_or_pending"""
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,txn_type,"""debit""",null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,amount,850.0,null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,currency,"""INR""",null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,channel,"""UPI""",null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,counterparty,"""Swiggy""",null
+dev2.jsonl,31,V2_RES_HOLD_UNCERTAIN,reference_id,"""400211987654""",null
+dev2.jsonl,36,V2_DATE_UNGROUNDED_NULL,date,"""2023-10-27""",null
+dev2.jsonl,41,V2_CP_ATM_OR_BANK_NULL,counterparty,"""ATM Withdrawal""",null
+dev2.jsonl,56,V2_CP_ATM_OR_BANK_NULL,counterparty,"""HDFC Bank""",null

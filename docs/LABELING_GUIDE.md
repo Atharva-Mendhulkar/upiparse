@@ -54,3 +54,27 @@ Audited all `400` rows of `data/test.jsonl` against the rules above (no edits ma
 2. Save the reviewed anonymised lines to `data/real_anon.txt` (one SMS per line).
 3. Run `python3 scripts/prelabel_anon.py --input data/real_anon.txt --out data/real_anon_prelabeled.jsonl` (never prints or logs message text; flags `uncertain`, `channel="OTHER"`, and `txn_type="mandate"` for human review).
 4. Review and verify labels, score once, keep the file private, and publish only the aggregate score.
+
+## 7. v2 Frozen Conventions (for `*_v2` Datasets Only)
+
+These rules are frozen for all v2 datasets (`train_clean_v4_fixed_v2.csv`, `dev_v2.jsonl`, `dev2_v2.jsonl`, `test_v2`). **v1 (`data/test.jsonl`) remains untouched.**
+
+- **`date`**: Yearless dates (e.g., `26-JAN`, `14 जनवरी`) become `null`. Never infer a year. Only dates with an explicit year in the message (`DD-MM-YY`, `DD-MMM-YYYY`, `YYYY-MM-DD`) are extracted.
+- **`counterparty`**: The payee, payer, or merchant name as it appears in the text, including `MERCHANT:<name>` and VPA names. `null` if none. An ATM location (`ATM NAGPUR`, `ATM-HDFC`, `ATM withdrawal`) or standalone bank name (`SBI`, `HDFC`, `ICICI`) is **not** a counterparty (`null`).
+- **`account_last4`**: Any 4 masked digits that identify the account **or card** (`XX1234`, `ending 1234`, `Card XX7712`). `null` if none.
+  - **Conflict with v1 §4:** Existing §4 restricted `account_last4` to bank-account prefixes only and forced card-only messages to `null`. For v2, card-identifying masked digits are included in `account_last4`; v1 (`data/test.jsonl`) retains the original §4 convention.
+- **`result`**: Money-movement alerts are `parsed`, including failed and declined attempts (`txn_type: "failed"`). Holds and pending authorisations (`on hold`, `temporary hold`, `pending`, `लंबित`) are `uncertain`. OTPs, promos, KYC, and non-money alerts are `not_transaction`.
+- **`reference_id`**: `null` unless the exact token/substring appears as a standalone reference in the message (never partial-word matches like `"erence"` from `"Reference"`).
+
+## 8. v2 Result-Class & `txn_type` Conventions (DRAFT — Not Frozen)
+
+Proposed rules from the Task 1 census (`train_clean_v4_fixed_v2.csv`, `dev_v2.jsonl`, `dev2_v2.jsonl`), pending approval:
+
+- **8a. Minimum-balance warnings vs. balance-info alerts:** Balance-info alerts without a debit/credit event (`"Avl Bal is"`, `"balance is ... as of"`) are `result="parsed", txn_type="balance_alert", amount=null, balance_after=<bal>`. Minimum-balance *warnings* (`"below minimum"`, `"penalty may apply"`, `"maintain avg balance"`) are `result="not_transaction"`. _(Clarifies §7, where warnings caused `not_transaction→parsed` errors.)_
+- **8b. Mandate notices vs. mandate debits:** Mandate/AutoPay registration, activation, cancellation, or upcoming reminder notices (`"registered"`, `"active"`, `"upcoming"`, `"scheduled"`, `"next date"`) with no money moved are `result="not_transaction"`. Executed mandate debits are `result="parsed", txn_type="mandate"`.
+- **8c. Service, SMS, and annual fee debits:** Confirmed fee debits (`"debited ... for Monthly SMS Charges"`, `"annual fee debited"`) are `result="parsed", txn_type="debit"`. Uncharged fee/penalty warnings remain `result="not_transaction"`.
+- **8d. Failed/declined with `"will be refunded"` vs. `"pending"`:** Failed/declined messages with boilerplate `"will be refunded"` / `"will be reversed"` are `result="parsed", txn_type="failed"`. Only messages with explicit conflicting finality (`"Transaction pending"`, `"status pending"`) are `result="uncertain"`.
+- **8e. Missing reference / `"incomplete"` text with clear amount & account:** If direction (`debited`/`credited`) and amount are clear, classify as `result="parsed"` with `reference_id=null` (consistent with §1).
+- **8f. Cashback, refund, reversal, credit-back:** Completed refunds, reversals, credit-backs (`"वापस किए गए"`), and credited cashback (`"credited ... as cashback"`, `"कैशबैक जमा"`) are `result="parsed", txn_type="refund"`. Cashback *offers/promos* are `result="not_transaction"`.
+- **8g. Debits with no channel in text:** Set `channel=null` when no payment rail is stated; use `channel="OTHER"` only for explicit non-listed rails (`RTGS`, `ECS`, `NACH`, `cheque`, `wallet`). _(Resolves conflict where `train_v2` had 50 `OTHER` vs. 4 `null` on no-rail AutoPay debits.)_
+- **8h. Credit card spend with `"available limit"`:** Set `balance_after=null` (never put available credit limit in `balance_after`).

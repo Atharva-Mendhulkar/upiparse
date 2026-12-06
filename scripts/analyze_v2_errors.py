@@ -8,7 +8,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from eval import normalize_str, record_exact_match
+from eval import record_exact_match
+
+
+def normalize_str(v):
+    return None if v is None else str(v).strip().lower()
 
 FIELDS_10 = [
     "result", "txn_type", "amount", "currency", "channel",
