@@ -66,9 +66,9 @@ These rules are frozen for all v2 datasets (`train_clean_v4_fixed_v2.csv`, `dev_
 - **`result`**: Money-movement alerts are `parsed`, including failed and declined attempts (`txn_type: "failed"`). Holds and pending authorisations (`on hold`, `temporary hold`, `pending`, `लंबित`) are `uncertain`. OTPs, promos, KYC, and non-money alerts are `not_transaction`.
 - **`reference_id`**: `null` unless the exact token/substring appears as a standalone reference in the message (never partial-word matches like `"erence"` from `"Reference"`).
 
-## 8. v2 Result-Class & `txn_type` Conventions (DRAFT — Not Frozen)
+## 8. v2 Result-Class & `txn_type` Conventions (FROZEN)
 
-Proposed rules from the Task 1 census (`train_clean_v4_fixed_v2.csv`, `dev_v2.jsonl`, `dev2_v2.jsonl`), pending approval:
+Frozen rules for all `*_v2` datasets (`train_clean_v4_fixed_v2.csv`, `dev_v2.jsonl`, `dev2_v2.jsonl`, `dev_new.jsonl`, `test_v2.jsonl`), verified against `train_clean_v4_fixed_v2.csv`, `dev_v2.jsonl`, and `dev2_v2.jsonl`:
 
 - **8a. Minimum-balance warnings vs. balance-info alerts:** Balance-info alerts without a debit/credit event (`"Avl Bal is"`, `"balance is ... as of"`) are `result="parsed", txn_type="balance_alert", amount=null, balance_after=<bal>`. Minimum-balance *warnings* (`"below minimum"`, `"penalty may apply"`, `"maintain avg balance"`) are `result="not_transaction"`. _(Clarifies §7, where warnings caused `not_transaction→parsed` errors.)_
 - **8b. Mandate notices vs. mandate debits:** Mandate/AutoPay registration, activation, cancellation, or upcoming reminder notices (`"registered"`, `"active"`, `"upcoming"`, `"scheduled"`, `"next date"`) with no money moved are `result="not_transaction"`. Executed mandate debits are `result="parsed", txn_type="mandate"`.

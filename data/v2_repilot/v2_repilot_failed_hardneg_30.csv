@@ -1,0 +1,268 @@
+enhanced_prompt,enhanced_completion
+"ICICI Bank: Your A/c XX4411 is below the minimum average balance of Rs.25,000.00. To avoid non-maintenance charges, please fund your account.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""4411"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_after"": null
+}"
+"PhonePe: Mandate for LIC Premium of Rs.12,500.00 is scheduled for 20-Jan-2025. Ensure sufficient funds in A/c XX3381.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": ""LIC"",
+  ""account_last4"": ""3381"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_after"": null
+}"
+"Paytm: Your OTP for the transaction of Rs.8,999.00 at Amazon India is 449201. Valid for 10 mins. Do not share this OTP with anyone for security reasons.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": null,
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_after"": null,
+  ""description"": ""OTP notification for a transaction, not a transaction record itself.""
+}"
+"IDFC First Bank: Your credit card bill of Rs.15,420.00 is due on 05-Nov. Please pay to avoid late fees. Pay now via the mobile app or website.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": null,
+  ""reference_id"": null,
+  ""channel"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""balance_before"": null,
+  ""balance_after"": null,
+  ""description"": ""Credit card bill due notice""
+}"
+PNB Alert: KYC update required for A/c XX7788. Click hxxp://pnb-kyc[dot]net to verify or account will be blocked.,"{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""balance_after"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""7788"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""description"": ""KYC update required warning with suspicious link""
+}"
+"Kotak Bank: Reminder! Your credit card bill of Rs.8,450.00 is due on 05-DEC. Please pay to avoid late payment fees and interest.","{""result"":""not_transaction"",""txn_type"":""bill_due"",""amount"":null,""currency"":""INR"",""date"":null,""counterparty"":""Kotak Bank"",""account_last4"":null,""reference_id"":null,""channel"":null,""balance_after"":null}"
+"SBI Alert: UPI txn of Rs.2,450 to Reliance Fresh from A/c XX8821 on 14-Jan failed. Amount will be reversed. Ref SB77219.","{
+  ""result"": ""parsed(failed)"",
+  ""txn_type"": ""payment"",
+  ""amount"": 2450.00,
+  ""currency"": ""INR"",
+  ""date"": null,
+  ""counterparty"": ""Reliance Fresh"",
+  ""account_last4"": ""8821"",
+  ""reference_id"": ""SB77219"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null,
+  ""description"": ""UPI txn of Rs.2,450 to Reliance Fresh from A/c XX8821 on 14-Jan failed. Amount will be reversed.""
+}"
+Kotak Mahindra Bank: Your account access is limited due to incomplete verification. Confirm details now at hxxp://kotak-secure-update[dot]example,"{""result"":""not_transaction"",""txn_type"":""security_alert"",""amount"":null,""currency"":null,""date"":null,""counterparty"":null,""account_last4"":null,""reference_id"":null,""channel"":null,""description"":""Fake account restriction message attempting to phish for details via a suspicious link.""}"
+Axis Bank: AutoPay mandate registered for Netflix Rs.499. Next debit on 20-Aug-24. Ref AX88302. Manage in app.,"{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""counterparty"": null,
+  ""account_last4"": null,
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_after"": null,
+  ""description"": ""AutoPay mandate registration notice""
+}"
+"SBI Alert: UPI txn of Rs.2,450 to Amazon failed from A/c XX8821 on 15-Mar-24. Amount will be reversed. Ref SB99201.","{
+  ""result"": ""parsed(failed)"",
+  ""txn_type"": ""payment"",
+  ""amount"": 2450,
+  ""currency"": ""INR"",
+  ""date"": ""2024-03-15"",
+  ""counterparty"": ""Amazon"",
+  ""account_last4"": ""8821"",
+  ""reference_id"": ""SB99201"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null,
+  ""description"": ""UPI txn of Rs.2,450 to Amazon failed from A/c XX8821 on 15-Mar-24. Amount will be reversed.""
+}"
+"HDFC Bank OTP: 549102 is your OTP for Rs.8,500.00 purchase on Card XX9933. Never share OTP with anyone.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""balance_after"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""9933"",
+  ""reference_id"": ""549102"",
+  ""channel"": null,
+  ""description"": ""OTP for purchase""
+}"
+"HDFC Bank: Your A/c XX4499 balance is below minimum Rs.5,000. Penalty of Rs.150 may apply. Maintain avg bal immediately.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""4499"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""currency"": null,
+  ""amount"": null,
+  ""balance_after"": null,
+  ""description"": ""Minimum balance warning message""
+}"
+"SBI: UPI txn of Rs.12,500.00 to Rajesh Kumar from A/c XX1104 on 14-Oct-23 declined: Insufficient Funds. Ref No: 9921045562.","{
+  ""result"": ""parsed(failed)"",
+  ""txn_type"": ""payment"",
+  ""amount"": 12500.00,
+  ""currency"": ""INR"",
+  ""date"": ""2023-10-14"",
+  ""counterparty"": ""Rajesh Kumar"",
+  ""account_last4"": ""1104"",
+  ""reference_id"": ""9921045562"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null,
+  ""description"": ""UPI txn declined: Insufficient Funds""
+}"
+Paytm: AutoPay mandate registered for Netflix Rs.199.00. Next debit on 10-Sep-24. Ref PT88392.,"{""result"":""not_transaction"",""txn_type"":""mandate_notice"",""amount"":null,""currency"":""INR"",""date"":null,""counterparty"":""Netflix"",""account_last4"":null,""reference_id"":""PT88392"",""channel"":null}"
+"HDFC Bank: Your UPI payment of Rs.4,200.00 to Zomato failed due to technical issues. A/c XX9012. Ref ID: 414522901. Amount will be credited back shortly.","{
+  ""result"": ""parsed(failed)"",
+  ""txn_type"": ""payment"",
+  ""amount"": 4200.00,
+  ""currency"": ""INR"",
+  ""date"": null,
+  ""counterparty"": ""Zomato"",
+  ""account_last4"": ""9012"",
+  ""reference_id"": ""414522901"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null,
+  ""description"": ""Your UPI payment of Rs.4,200.00 to Zomato failed due to technical issues. Amount will be credited back shortly.""
+}"
+"HDFC Bank: UPI txn of Rs.4,500.00 to Zomato from A/c XX9012 failed due to technical error. Amount will be credited back. Ref HDFN209112.","{
+  ""result"": ""parsed(failed)"",
+  ""txn_type"": ""payment"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""date"": null,
+  ""counterparty"": ""Zomato"",
+  ""account_last4"": ""9012"",
+  ""reference_id"": ""HDFN209112"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null,
+  ""description"": ""UPI txn of Rs.4,500.00 to Zomato from A/c XX9012 failed due to technical error. Amount will be credited back.""
+}"
+"ICICI Alert: 582910 is your OTP for Rs.45,000 purchase on Card XX1122. Valid for 10 mins. Never share this code with anyone.","{""result"":""not_transaction"",""txn_type"":null,""amount"":null,""currency"":null,""date"":null,""counterparty"":null,""account_last4"":""1122"",""reference_id"":""582910"",""channel"":null,""balance_before"":null,""balance_after"":null}"
+"BOB Notice: AutoPay mandate registered for LIC Premium Rs.2,500. Next debit scheduled on 28-Feb. Ref BOB99281.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": ""LIC Premium"",
+  ""account_last4"": null,
+  ""reference_id"": ""BOB99281"",
+  ""channel"": null,
+  ""balance_before"": null,
+  ""balance_after"": null,
+  ""description"": ""AutoPay mandate registered for LIC Premium Rs.2,500. Next debit scheduled on 28-Feb.""
+}"
+"SBI Alert: UPI txn of Rs.2,450.00 to Amazon from A/c XX8821 on 12-Aug-24 failed. Amount will be reversed. Ref SB77201.","{""result"":""parsed(failed)"",""txn_type"":""debit"",""amount"":null,""currency"":""INR"",""date"":""2024-08-12"",""counterparty"":""Amazon"",""account_last4"":""8821"",""reference_id"":""SB77201"",""channel"":""UPI"",""balance_after"":null}"
+"Dear Kotak customer, your account will be frozen today. Share OTP now for urgent verification.","{""result"": ""not_transaction"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""date"": null, ""counterparty"": null, ""account_last4"": null, ""reference_id"": null, ""channel"": null, ""description"": ""OTP request scam message""}"
+"ICICI Alert: Your A/c XX4455 balance is below minimum. Rs.600 penalty may apply. Maintain avg bal Rs.15,000.","{""result"":""not_transaction"",""txn_type"":""min_bal_warning"",""amount"":null,""currency"":null,""date"":null,""counterparty"":null,""account_last4"":""4455"",""reference_id"":null,""channel"":null,""balance_after"":null}"
+"ICICI Alert: A/c XX7733 balance below minimum Rs.10,000. Penalty Rs.500 may apply. Maintain avg balance immediately.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""7733"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""balance_after"": null
+}"
+"SBI: OTP 449102 for your transaction of Rs.18,200.00 at Amazon.in using Card XX8812. Do not share this OTP with anyone for security.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""8812"",
+  ""reference_id"": ""449102"",
+  ""channel"": null,
+  ""description"": ""OTP notification for transaction"",
+  ""balance_after"": null
+}"
+"PNB Alert: Bill due reminder for Credit Card XX5566. Min amount Rs.1,200 due by 05-Mar. Late fees apply if unpaid.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""5566"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""amount"": null,
+  ""balance_after"": null,
+  ""currency"": null
+}"
+"Axis Bank: UPI txn of Rs.3,200.00 to Swiggy from A/c XX1122 on 05-Jan declined. Insufficient funds. Ref AX55410.","{""result"":""parsed(failed)"",""txn_type"":""debit"",""amount"":null,""currency"":""INR"",""date"":null,""counterparty"":""Swiggy"",""account_last4"":""1122"",""reference_id"":""AX55410"",""channel"":""UPI"",""balance_after"":null}"
+"HDFC Bank: Your OTP is 582910 for Rs.5,000 purchase on Card XX4499. Do not share. Valid for 5 mins only.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""date"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""4499"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_before"": null,
+  ""balance_after"": null
+}"
+"Axis Bank: UPI payment of Rs.1,200.00 to Rahul Sharma from A/c XX1109 on 14-Nov failed. Ref ID: AXIS99201. Please retry later.","{
+  ""result"": ""parsed"",
+  ""txn_type"": ""failed"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""date"": null,
+  ""counterparty"": ""Rahul Sharma"",
+  ""account_last4"": ""1109"",
+  ""reference_id"": ""AXIS99201"",
+  ""channel"": ""UPI"",
+  ""balance_after"": null
+}"
+"HDFC Bnk: UPI txn of Rs.4,500.00 to Zomato from A/c XX8821 on 12-Mar-24 failed. Amount will be reversed. Ref HD77291.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""failed"", ""amount"": 4500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""8821"", ""counterparty"": ""Zomato"", ""date"": ""2024-03-12"", ""reference_id"": ""HD77291"", ""balance_after"": null}"
+"ICICI Bank: Your A/c XX5581 is currently below the required average monthly balance. To avoid a penalty of Rs.200, please maintain the minimum balance of Rs.25,000.","{
+  ""result"": ""not_transaction"",
+  ""txn_type"": null,
+  ""date"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""counterparty"": null,
+  ""account_last4"": ""5581"",
+  ""reference_id"": null,
+  ""channel"": null,
+  ""balance_after"": null,
+  ""description"": ""Minimum balance warning""
+}"
+KOTAK BANK ALERT: Your KYC has expired. Update immediately to avoid account suspension: hxxp://bit[dot]ly/kotak-verify,"{""result"": ""not_transaction"", ""txn_type"": null, ""amount"": null, ""balance_after"": null, ""currency"": null, ""date"": null, ""counterparty"": null, ""account_last4"": null, ""reference_id"": null, ""channel"": null}"

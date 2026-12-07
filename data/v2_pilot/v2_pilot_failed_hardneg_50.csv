@@ -1,0 +1,1617 @@
+enhanced_prompt,enhanced_completion
+"From a fintech user-experience perspective, we need to test our parser's ability to distinguish between actual fund movements and high-salience noise in Indian banking SMS. Analyze this batch: (1) 'HDFC Bank: Transaction of Rs.7,890 to Merchant 'Flipkart' declined. Will be refunded. Ref: H99283.' (2) 'Your OTP for Rs.7,890 is 554433. Valid for 5 mins.' (3) 'KYC Update Required: Click http://fake-bank-kyc.in to verify account and claim Rs.5,000 bonus.' (4) 'NACH Mandate registration for Rs.1,200/month SIP activated successfully.' For each, determine if it is a parsed transaction, a non-transactional alert, or a phishing attempt, paying close attention to how the presence of a rupee amount in the OTP and phishing messages should not trigger a 'parsed' transaction status.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": ""Msg1: Declined txn w/ refund promise (parsed). Msg2: OTP (not_transaction). Msg3: Phishing/KYC (not_transaction). Msg4: Mandate reg (not_transaction). Schema limits output to single object."",
+  ""txn_type"": ""payment"",
+  ""amount"": 7890,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Flipkart"",
+  ""date"": null,
+  ""reference_id"": ""H99283"",
+  ""balance_after"": null
+}
+```"
+"Dear Customer, your Credit Card ending 4421 has a minimum due of ₹1,200 by 25-Oct. Pay now to avoid late fees. Login to netbanking.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Bill due reminder with no money movement"",
+  ""txn_type"": ""bill_due_reminder"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4421"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Extract transaction details from this SMS: 'Txn Failed: Your payment of Rs. 4,500.00 to Zomato was declined by your bank. The amount will be refunded to your account XX4412 within 3-5 business days. Ref: 9928374105.' Follow the FROZEN v2 schema.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": ""Payment of Rs. 4,500.00 to Zomato was declined by the bank and will be refunded."",
+  ""txn_type"": ""payment"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""9928374105"",
+  ""balance_after"": null
+}
+```"
+"Parse this message: 'Your HDFC Bank Credit Card XX4122 minimum amount due is Rs. 1,250.00. Please pay by 15-OCT to avoid late fees.' Use the FROZEN v2 conventions for result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Bill payment reminder for minimum amount due; no money movement occurred."",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4122"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"Optimize this dataset of Indian fintech SMS logs to train a model on distinguishing failed transaction refunds from high-risk non-transaction messages containing rupee amounts (OTPs, KYC scams, min-due, mandates). The output must be a JSON object per message with fields: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Strict rules: 'date' = null if year missing; 'counterparty' != ATM/Bank Name; 'result' = 'not_transaction' for OTPs/promos; 'balance_after' = null for CC limits.
+
+Log Entries:
+- 'TJSB Sahakari: Failed txn Rs. 4100. Refund soon. Ref: TJ9988.'
+- 'Suryoday: OTP 778899 for Rs. 600.'
+- 'Alert: Update KYC http://evil.com for Rs. 7000.'
+- 'Ujjivan: Card XX1122 min due Rs. 3100.'
+- 'Capital Small Finance: Mandate reg Rs. 800 confirmed.'
+- 'Amazon Pay: Failed to Merchant. Rs. 1200 refund. Ref: AP5566.'
+- 'Offer: Rs. 300 cashback on spends.'
+- 'Fincare: Pending Rs. 2500.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund notification"",
+    ""txn_type"": ""refund"",
+    ""amount"": 4100,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""TJ9988"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP alert"",
+    ""txn_type"": null,
+    ""amount"": 600,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing alert"",
+    ""txn_type"": null,
+    ""amount"": 7000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum balance penalty warning"",
+    ""txn_type"": null,
+    ""amount"": 3100,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice"",
+    ""txn_type"": null,
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction refund"",
+    ""txn_type"": ""refund"",
+    ""amount"": 1200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Amazon Pay"",
+    ""date"": null,
+    ""reference_id"": ""AP5566"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotional offer"",
+    ""txn_type"": null,
+    ""amount"": 300,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction pending"",
+    ""txn_type"": null,
+    ""amount"": 2500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"As a financial planner specializing in healthcare costs, I need to reconcile my records for a client with a chronic condition who received conflicting notifications. Please parse the following two SMS messages from their Indian bank account to determine the net impact on their liquidity today. Message 1: 'Alert: Txn failed for Rs.4,500.00 at Apollo Pharmacy. Refund will be credited within 24 hrs. Ref: TXN998877.' Message 2: 'OTP for transaction of Rs.4,500.00 is 882219. Do not share with anyone.' Identify the transaction type, result status, and whether the second message constitutes a completed money movement or a security alert.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": ""Message 1: Failed transaction at Apollo Pharmacy with refund pending. Message 2: OTP security alert, not a completed money movement."",
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Apollo Pharmacy"",
+  ""date"": null,
+  ""reference_id"": ""TXN998877"",
+  ""balance_after"": null
+}
+```"
+"Educate users on identifying safe versus risky Indian banking SMS by analyzing these examples. Distinguish between failed transactions with refund assurances and hard-negative non-transaction messages containing rupee figures, such as OTPs, KYC phishing links, credit card minimum due notices, and mandate reminders. For each example, generate a JSON response with: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Constraints: Nullify 'date' if no year is shown; do not list ATM locations as 'counterparty'; mark promos as 'not_transaction'; set 'balance_after' to null for credit card limits.
+
+Examples to Analyze:
+1. 'Dena Bank: Txn failed Rs. 3300. Refund in 5 days. Ref: DB6677.'
+2. 'Corporation Bank: OTP 223344 for Rs. 750.'
+3. 'Phishing Alert: Click http://bad.com to verify Rs. 9000.'
+4. 'Catholic Syrian: Min due Rs. 1200 on Card XX8899.'
+5. 'Lakshmi Vilas: Mandate reminder Rs. 300 due 20-JUN.'
+6. 'FreeCharge: Payment failed Rs. 550. Refund initiated. Ref: FC2233.'
+7. 'Cashback: Get Rs. 250 on first transfer.'
+8. 'Nainital Bank: Hold on Rs. 1000 transaction.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund assurance qualifies as a confirmed money-movement alert"",
+    ""txn_type"": ""refund"",
+    ""amount"": 3300,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""DB6677"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP alert"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing link"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due notice"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""8899"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate reminder notice with no money moved"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund assurance qualifies as a confirmed money-movement alert"",
+    ""txn_type"": ""refund"",
+    ""amount"": 550,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""FC2233"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promo"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold"",
+    ""txn_type"": null,
+    ""amount"": 1000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"I received this SMS from Union Bank regarding a failed transaction. Can you parse it and tell me the details in JSON format?
+
+SMS: ""Union Bank: Txn declined for Rs 2450.00 to MERCHANT XYZ. Amount will be refunded to A/c XX1234 within 24 hrs. Ref: UBN889900. Avail Bal: Rs 15000.00. (03-Dec-2025)""","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction with explicit refund confirmation"",
+  ""txn_type"": ""failed"",
+  ""amount"": 2450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1234"",
+  ""counterparty"": ""MERCHANT XYZ"",
+  ""date"": ""2025-12-03"",
+  ""reference_id"": ""UBN889900"",
+  ""balance_after"": 15000.00
+}"
+"A family I advise in Mumbai is confused about their consortium payment alerts versus actual bank debits. Please parse the following Indian bank SMS logs to clarify their actual cash outflow: (1) 'Consortium Installment Rs.10,000 due on 15-FEB. Ensure sufficient balance.' (2) 'Failed: Rs.10,000 debit for Consortium. Will be refunded. Ref: CONS554.' (3) 'Your Card XX4433 was charged Rs.200 for ATM usage at Nagpur.' (4) 'Bill Due: Rs.5,000 for Credit Card XX4433.' Differentiate between the non-transactional due reminders containing rupee figures, the failed transaction that counts as a parsed event with a refund trajectory, and the specific fee debit, noting that ATM locations should not be listed as counterparties.","```json
+[
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Due reminder for upcoming installment; no money moved"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 10000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Consortium"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed debit with refund trajectory classified as parsed event"",
+    ""txn_type"": ""debit"",
+    ""amount"": 10000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Consortium"",
+    ""date"": null,
+    ""reference_id"": ""CONS554"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""ATM usage fee debit; ATM location not listed as counterparty"",
+    ""txn_type"": ""debit"",
+    ""amount"": 200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""4433"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card bill due reminder; no money moved"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 5000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""4433"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"Extract data from this SMS: 'Your UPI txn of Rs. 1,200 to Rahul Sharma failed due to technical issues. Amount will be reversed to your bank account XX9012 shortly. UPI Ref: 3299102231.' Follow the FROZEN v2 schema.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed money-movement alert with promised reversal"",
+  ""txn_type"": ""debit"",
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""Rahul Sharma"",
+  ""date"": null,
+  ""reference_id"": ""3299102231"",
+  ""balance_after"": null
+}"
+"Analyze the following SMS: 'ALERT: Your KYC is pending. Failure to update may lead to account suspension. Please visit https://bit.ly/sbi-kyc-update to verify and avoid a penalty of Rs. 500. Ref: KYC992.' Use the FROZEN v2 schema: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""KYC update reminder with link and potential penalty warning, no actual money movement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""KYC992"",
+  ""balance_after"": null
+}"
+"Review this set of simulated Indian financial text messages to test our compliance filtering logic for false positives involving rupee amounts. The goal is to correctly classify failed transactions that promise refunds against hard-negative cases like OTPs with embedded values, phishing links disguised as KYC updates, credit card minimum due notices, and mandate registration reminders. Apply the following parsing rules strictly: set 'date' to null if no explicit year is present; exclude ATM locations from the 'counterparty' field; mark cashback promotions as 'not_transaction'; and ensure 'balance_after' is null for credit card limit updates. Generate the output as a single JSON object per message containing: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.
+
+Messages to process:
+- 'Canara Bank: Declined txn of Rs. 3200 at SHOP ABC. Refund initiated. Ref: C9911.'
+- 'BOI: OTP 883322 for Rs. 500 payment. Valid for 5 mins.'
+- 'Alert: Update your KYC details here http://scam.site to unlock Rs. 10,000 limit.'
+- 'HDFC: Credit Card XX9988 minimum due Rs. 1500 overdue.'
+- 'SBI: NACH mandate for Rs. 200 registered successfully. Next debit on 01-FEB-2024.'
+- 'PhonePe: Payment to Merchant failed. Rs. 999 will be credited back. Ref: PP5544.'
+- 'Offer: Earn Rs. 50 cashback on first UPI scan.'
+- 'IDFC: Transaction under clearing for Rs. 7500. Status pending.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Declined transaction with refund initiated"",
+    ""txn_type"": ""refund"",
+    ""amount"": 3200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""SHOP ABC"",
+    ""date"": null,
+    ""reference_id"": ""C9911"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP alert"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing link"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 10000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due notice"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 1500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""9988"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 200,
+    ""currency"": ""INR"",
+    ""channel"": ""NACH"",
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": ""2024-02-01"",
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed payment with refund promise"",
+    ""txn_type"": ""refund"",
+    ""amount"": 999,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Merchant"",
+    ""date"": null,
+    ""reference_id"": ""PP5544"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotion"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold/pending"",
+    ""txn_type"": ""uncertain"",
+    ""amount"": 7500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Extract data from this text: 'UPI Transaction Declined: Payment of Rs. 12,000 to Amazon Pay failed due to insufficient funds in A/c XX9012. Ref ID: 400211983.' Follow the FROZEN v2 conventions: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": ""insufficient funds"",
+  ""txn_type"": ""payment"",
+  ""amount"": 12000,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""Amazon Pay"",
+  ""date"": null,
+  ""reference_id"": ""400211983"",
+  ""balance_after"": null
+}"
+"As a financial literacy specialist explaining credit scoring in India, I need to break down how different SMS alerts affect a user's perception of their credit activity. Consider these messages: 'Cadastro Positive Alert: Rs.25,000 loan EMI due on 30-JAN. Pay minimum Rs.2,500.' 'Transaction Declined: Rs.25,000 EMI payment failed. Refund processing.' 'Secure OTP: Rs.25,000 verification code 123456.' 'Mandate Registered: Rs.25,000 auto-debit setup complete.' Explain the data extraction for each, emphasizing that the due reminder, the OTP, and the mandate registration are 'not_transaction' events despite the prominent rupee amounts, whereas the failed EMI is a 'parsed' transaction event indicating a negative liquidity event that was reversed.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction Declined: Rs.25,000 EMI payment failed. Refund processing. Other messages (Due, OTP, Mandate) are not_transaction."",
+  ""txn_type"": ""payment_failed"",
+  ""amount"": 25000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Transaction Failed: ₹200 sent to Swiggy. Reference ID 987654321012. Amount will be refunded.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction with explicit refund confirmation"",
+  ""txn_type"": ""debit"",
+  ""amount"": 200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""987654321012"",
+  ""balance_after"": null
+}"
+Alert: Payment of ₹320 to Zomato failed. Insufficient funds. No money was deducted.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed payment alert indicating no money movement due to insufficient funds"",
+  ""txn_type"": ""failed_payment"",
+  ""amount"": 320.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Parse this SMS: 'Congrats! You have won a cashback of Rs. 150 on your last recharge. Check the app to claim your reward. T&C apply.' Follow the FROZEN v2 schema.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Cashback promo notification requiring claim, not a completed transaction"",
+  ""txn_type"": ""promo"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: ECS debit of ₹3,200 for Loan EMI scheduled for 05-NOV-2026. Ensure sufficient balance in account XX1122. Ref: ECS998877.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration/activation/reminder notice with no money moved yet"",
+  ""txn_type"": ""mandate_reminder"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": ""ECS"",
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": ""2026-11-05"",
+  ""reference_id"": ""ECS998877"",
+  ""balance_after"": null
+}"
+"I am consulting for a Brazilian fintech expanding to India and need to map their notification logic to local SMS patterns. Please analyze these Indian bank messages for a compliance report: 'BOI: Rs.3,300 transferred to UPI ID 'merchant@oksbi' failed. Refund in 3 days.' 'Alert: Minimum balance penalty of Rs.500 will be levied if balance drops below Rs.1,000.' 'KYC Link: Verify now to unlock Rs.10,000 limit: http://bit.ly/fake.' 'NACH Registration: Rs.800 monthly donation mandate active.' Strictly categorize these into 'parsed' (for the failed transaction), 'not_transaction' (for the penalty warning, phishing link with amount, and mandate registration), and ensure the counterparty field is null for the standalone bank references and penalty warnings where no specific merchant is named.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed UPI transfer alert with refund notice"",
+  ""txn_type"": ""transfer"",
+  ""amount"": 3300,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""merchant@oksbi"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+Your UPI transaction of ₹450 to BigBazaar has been declined by your bank. The amount will be credited back to your account within 24 hours.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction with explicit refund promise"",
+  ""txn_type"": ""debit"",
+  ""amount"": 450,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""BigBazaar"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Extract details from this message: 'Your OTP for the transaction of Rs. 2,100 at Myntra is 449102. Do not share this with anyone.' Follow the FROZEN v2 schema: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is an OTP notification, not a confirmation of money movement."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Parse this credit card alert: 'Reminder: The minimum amount due on your HDFC Card ending 1102 is Rs. 2,450. Please pay by 15-OCT to avoid late fees. Ignore if already paid.' Follow the FROZEN v2 schema.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Bill-due reminder for minimum amount; no money movement confirmed."",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": 2450.0,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+Transaction Declined: ₹850 debit to SWIGGY failed. Reason: Card expired. Amount not deducted. Card XX9988.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Card expired"",
+  ""txn_type"": ""declined"",
+  ""amount"": 850,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9988"",
+  ""counterparty"": ""SWIGGY"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"I am reviewing a middle-income client's cash flow and found a confusing sequence of alerts regarding a declined utility payment. Here are the raw SMS logs: 'SBI: Your txn of Rs.2,300 for Electricity Dept failed due to insufficient funds. Amount will be refunded. Bal: Rs.14,200.' followed by 'Reminder: Minimum due Rs.500 on Credit Card XX1234 is overdue. Pay now to avoid penalty.' and 'Cashback Offer: Get Rs.100 on next UPI transaction!' Please extract the structured data for each message, specifically distinguishing between the failed transaction that will reverse, the non-transactional billing reminder containing a rupee amount, and the promotional offer, ensuring the 'result' field accurately reflects that no money moved for the latter two.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed utility payment alert with refund notice"",
+    ""txn_type"": ""payment"",
+    ""amount"": 2300,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Electricity Dept"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 14200
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due reminder"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""1234"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotional offer"",
+    ""txn_type"": ""not_transaction"",
+    ""amount"": 100,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Parse this alert: 'Transaction Declined: Payment of INR 2,100 to Swiggy failed. Your balance is insufficient. Account XX3312. Ref: 88271635.' Follow the FROZEN v2 schema.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Transaction declined due to insufficient funds"",
+  ""txn_type"": ""debit"",
+  ""amount"": 2100,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""88271635"",
+  ""balance_after"": null
+}"
+"Help me categorize these Indian banking SMS examples for a family financial safety guide, focusing on identifying failed transactions that will be refunded versus misleading messages with rupee amounts like OTPs, KYC scams, minimum due reminders, and mandate alerts. For each message, extract the details into a JSON object with the following fields: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Remember to set 'date' to null if the year is missing, ignore ATM locations as counterparties, and label cashback promos as 'not_transaction'.
+
+Messages:
+1. 'Bank of Baroda: Txn failed Rs. 2200 at STORE 123. Amount will be refunded. Ref: BB9900.'
+2. 'IOB: OTP 554433 for Rs. 1100 transaction.'
+3. 'Warning: Update KYC at http://fake.org to secure Rs. 8000.'
+4. 'RBL Bank: Minimum due Rs. 1800 on Credit Card XX2233.'
+5. 'South Indian Bank: Mandate reminder for Rs. 400 monthly subscription.'
+6. 'BHIM: Payment to 9988776655 failed. Rs. 350 refund initiated. Ref: BH7788.'
+7. 'Offer: Win Rs. 500 cashback on loan application.'
+8. 'Central Bank: Balance info Rs. 0. Current balance Rs. 5500.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Confirmed failed transaction alert with refund confirmation"",
+    ""txn_type"": ""failed_transaction"",
+    ""amount"": 2200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""STORE 123"",
+    ""date"": null,
+    ""reference_id"": ""BB9900"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP message, no money moved"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing link"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due reminder"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""2233"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate reminder notice, no money moved"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Refund initiated for failed payment"",
+    ""txn_type"": ""refund"",
+    ""amount"": 350,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""9988776655"",
+    ""date"": null,
+    ""reference_id"": ""BH7788"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotion"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Balance information alert"",
+    ""txn_type"": ""balance_alert"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 5500
+  }
+]"
+"Analyze the following batch of Indian banking SMS logs to distinguish between actual failed transaction alerts and deceptive non-transaction messages containing rupee figures. Specifically, identify entries where a transaction is declined with a refund promise versus those that are OTPs, KYC phishing attempts, or minimum due reminders. For each entry, output the strictly required JSON schema with fields: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, and balance_after. Ensure that yearless dates are null, ATM locations are not treated as counterparties, and cashback promos are marked as 'not_transaction'.
+
+Input Data:
+1. 'HDFC Bank: Txn declined for Rs. 4500.00 at MERCHANT XYZ. Amount will be refunded in 3 days. Ref: H998877.'
+2. 'SBI Alert: Your OTP is 492015 for transaction of Rs. 1200. Do not share.'
+3. 'ICICI Bank: Urgent KYC update required. Click http://fake-link.com to verify account holding Rs. 50,000.'
+4. 'Axis Bank: Minimum due Rs. 2300 on Credit Card XX1234 is pending. Pay now to avoid interest.'
+5. 'Kotak: Mandate registration for Rs. 500 monthly upcoming on 25-JAN. No action needed yet.'
+6. 'UPI Fail: Transaction to 9876543210 for Rs. 800 failed. Funds will be reversed shortly. Ref: UPI7722.'
+7. 'Cashback Offer: Get Rs. 100 on your next bill payment via our app!'
+8. 'PNB: Balance inquiry Rs. 0 charged. Available balance: Rs. 14,500.50.'","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction declined with refund promise"",
+    ""txn_type"": ""failed"",
+    ""amount"": 4500.00,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""MERCHANT XYZ"",
+    ""date"": null,
+    ""reference_id"": ""H998877"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP message, no money moved"",
+    ""txn_type"": ""notification"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing attempt, no money moved"",
+    ""txn_type"": ""notification"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum due reminder, no money moved"",
+    ""txn_type"": ""notification"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""1234"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice, no money moved"",
+    ""txn_type"": ""notification"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed UPI transaction with refund promise"",
+    ""txn_type"": ""failed"",
+    ""amount"": 800.00,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": null,
+    ""counterparty"": ""9876543210"",
+    ""date"": null,
+    ""reference_id"": ""UPI7722"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotional offer"",
+    ""txn_type"": ""notification"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Balance inquiry alert"",
+    ""txn_type"": ""balance_alert"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 14500.50
+  }
+]
+```"
+"Your OTP for verifying a payment of ₹5,000 to Amazon is 482910. Do not share this with anyone.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP verification message, no money movement occurred"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Acting as a regulatory compliance expert, I need to validate the classification of disputed SMS alerts for a consumer rights case in India. The customer claims unauthorized debits based on these messages: 'Axis Bank: Rs.15,000 debited for Insurance Premium. Ref: AX88291.' (Actually a mandate reminder sent in error), 'Failed: Rs.15,000 txn to ICICI Prudential. Refund initiated.', and 'Min due Rs.2,000 on Card XX9988. Pay by 25-JAN.' Please rigorously apply the logic that mandate reminders without actual debits and minimum due notices are 'not_transaction' types, while the failed transaction with a refund promise is a 'parsed' event with a specific result status, ensuring no false positives for money movement where none occurred.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Classified as not_transaction because the prompt context identifies this as a mandate reminder sent in error with no actual money movement."",
+  ""txn_type"": ""mandate_reminder"",
+  ""amount"": 15000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""AX88291"",
+  ""balance_after"": null
+}
+```"
+"Parse this message: 'Dear Customer, your KYC is expired. To avoid account suspension and a penalty of Rs. 500, update your details immediately at https://sbi-kyc-update.in/portal. Ref: SBI882.' Follow the FROZEN v2 schema.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""KYC update notice with phishing link and penalty warning; no money moved"",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""SBI882"",
+  ""balance_after"": null
+}
+```"
+"Analyze this SMS: 'Txn Failed: Rs 500.00 debited from A/c XX1122 for payment to Swiggy. Amount will be reversed shortly. Ref: 991023481.' Use the FROZEN v2 conventions for result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","```json
+{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed debit transaction with reversal notice"",
+  ""txn_type"": ""debit"",
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""991023481"",
+  ""balance_after"": null
+}
+```"
+"Reminder: Your NACH mandate registration for SIP of ₹5,000 in Mutual Fund XYZ is pending approval. No money has been deducted yet. Ref: MND12345.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration reminder with no money moved"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Mutual Fund XYZ"",
+  ""date"": null,
+  ""reference_id"": ""MND12345"",
+  ""balance_after"": null
+}"
+"Hi Pooja, this Diwali get up to ₹150 cashback on UPI bill payments. Offer valid till 03 November 2026. T&C apply.
+
+Reply STOP to opt out of promotional messages.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a promotional cashback offer notice, not an executed transaction or balance alert."",
+  ""txn_type"": ""promo_notice"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": ""2026-11-03"",
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Extract details from this message: 'Alert: Your upcoming mandate for LIC Premium of Rs. 4,500 will be debited from your account XX1122 on 05-NOV. Please maintain sufficient balance.' Follow the FROZEN v2 schema.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration/activation/reminder notice with no money moved yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"As a consumer rights specialist, I need to verify the classification of these Indian bank SMS messages to protect users from confusion between genuine failed transaction refunds and fraudulent or informational messages containing rupee amounts (OTPs, KYC links, min-due, mandates). Parse each message into a JSON object with keys: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Apply these rules: 'date' is null for yearless dates; 'counterparty' is null for ATMs and bank names; 'result' is 'not_transaction' for OTPs, promos, and reminders; 'balance_after' is null for credit card limits.
+
+SMS Samples:
+- 'Andhra Bank: Declined Rs. 5500 txn. Refund processing. Ref: AB1122.'
+- 'UCO Bank: OTP 667788 for Rs. 900 payment.'
+- 'Alert: Verify identity at http://scam.net for Rs. 12000 limit.'
+- 'IndusInd: Card XX5566 min due Rs. 2900.'
+- 'City Union: Mandate registered for Rs. 600. Debit starts 05-MAY.'
+- 'MobiKwik: Failed recharge Rs. 200. Will be refunded. Ref: MK4455.'
+- 'Promo: Flat Rs. 100 cashback on bills.'
+- 'J&K Bank: Transaction pending Rs. 4000.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund processing"",
+    ""txn_type"": ""refund"",
+    ""amount"": 5500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""AB1122"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP message, no money movement"",
+    ""txn_type"": ""otp"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing link, no money movement"",
+    ""txn_type"": ""phishing_alert"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum due reminder, no money movement"",
+    ""txn_type"": ""bill_due"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""5566"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice, no debit executed yet"",
+    ""txn_type"": ""mandate_registration"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund assurance"",
+    ""txn_type"": ""refund"",
+    ""amount"": 200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""MK4455"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Promotional cashback offer, no transaction"",
+    ""txn_type"": ""promo"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction pending"",
+    ""txn_type"": ""pending"",
+    ""amount"": 4000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Validate the following dataset of Indian financial SMS notifications against FGC and consumer protection standards by correctly categorizing failed transactions versus non-transactional messages containing rupee amounts. Specifically, isolate failed transactions stating 'will be refunded' from hard negatives such as OTPs with amounts, KYC phishing URLs, credit card minimum due alerts, and mandate registration notices. Enforce strict schema compliance: 'date' is null without an explicit year; 'counterparty' excludes ATM locations and generic bank names; 'balance_after' is null for credit card limits; 'result' is 'not_transaction' for promos and OTPs. Provide the output as a JSON object for each entry with keys: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.
+
+Test Inputs:
+- 'Indian Bank: Transaction declined Rs. 1500. Refund expected in 24h. Ref: IB5566.'
+- 'TMB: OTP 998877 for Rs. 3000 UPI payment.'
+- 'Alert: Click http://phish.com to update KYC for Rs. 5000 account.'
+- 'Standard Chartered: Card XX7788 min due Rs. 4200.'
+- 'DCB Bank: Mandate activation for Rs. 750 successful. Next date 15-APR.'
+- 'Paytm: Payment failed to Merchant. Rs. 600 will be reversed. Ref: PT3344.'
+- 'Cashback: Receive Rs. 150 on wallet load.'
+- 'Karur Vysya: Pending txn Rs. 900 under clearing.'","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction alert with refund expectation"",
+    ""txn_type"": ""failed"",
+    ""amount"": 1500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""IB5566"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP notification"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": ""UPI"",
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""998877"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing alert"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due alert"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate activation notice"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Payment failed with reversal"",
+    ""txn_type"": ""refund"",
+    ""amount"": 600,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Merchant"",
+    ""date"": null,
+    ""reference_id"": ""PT3344"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotion"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction pending clearing"",
+    ""txn_type"": ""pending"",
+    ""amount"": 900,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"Execute a regulatory compliance check on the following Indian bank SMS samples to ensure accurate segregation of transactional failures versus non-transactional alerts containing monetary values. Focus on distinguishing declined transactions with refund clauses from OTPs, fraudulent KYC links, credit card minimum due reminders, and mandate notifications. Adhere to these data extraction protocols: 'result' must be 'parsed' for confirmed money movements (including failed+refund), 'not_transaction' for OTPs and promos, and 'uncertain' for pending holds. 'counterparty' must be null for standalone bank names or ATM locations. 'date' must be null for yearless formats. Output the analysis for each message in the specified JSON format: {result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after}.
+
+Sample Messages:
+1. 'Union Bank: Txn failed Rs. 6000. Will be refunded. Ref: UB7733.'
+2. 'Punjab National Bank: Your OTP is 112233 for Rs. 250 transfer.'
+3. 'Security Alert: Verify KYC at http://bad-link.net to manage Rs. 20,000.'
+4. 'Citi Bank: Min due Rs. 3400 on Card XX4455. Pay immediately.'
+5. 'Federal Bank: Mandate reminder: Rs. 1000 debit scheduled for 10-MAR.'
+6. 'GPay: Failed payment to Friend. Rs. 450 refund processing. Ref: GP9922.'
+7. 'Promo: Get Rs. 200 cashback on insurance purchase.'
+8. 'Yes Bank: ATM withdrawal failed at ATM MUMBAI. Rs. 2000 held.'","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction with refund clause"",
+    ""txn_type"": ""refund"",
+    ""amount"": 6000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""UB7733"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP alert"",
+    ""txn_type"": ""otp"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""KYC phishing link"",
+    ""txn_type"": ""phishing_alert"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card minimum due reminder"",
+    ""txn_type"": ""minimum_due_reminder"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""4455"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate reminder notice"",
+    ""txn_type"": ""mandate_reminder"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed payment refund processing"",
+    ""txn_type"": ""refund"",
+    ""amount"": 450,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Friend"",
+    ""date"": null,
+    ""reference_id"": ""GP9922"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promo"",
+    ""txn_type"": ""promo"",
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""ATM withdrawal failed with hold"",
+    ""txn_type"": ""hold"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+KYC Update Required: Your account will be blocked. Click http://secure-bank-update.com/kyc to verify details and claim ₹500 bonus. Valid till 30-Jan.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is a phishing attempt regarding KYC update with a bonus offer, not a confirmed money movement or balance alert."",
+  ""txn_type"": ""phishing_alert"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! You have won a ₹10,000 cashback voucher on your recent spends. Click here to claim: http://promo-link.in/claim. T&C apply.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Cashback promo notification with no executed money movement"",
+  ""txn_type"": ""cashback_promo"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Extract transaction info: 'Your OTP for the transaction of Rs. 12,000.00 at Amazon is 554321. Valid for 10 mins. Do not share this with anyone.' Follow the FROZEN v2 schema.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""OTP authentication message, no confirmed money movement"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Amazon"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"I am advising a retail investor in India who is concerned about phantom charges during market volatility. They provided these SMS snippets: 'Transaction under clearing for Rs.50,000 to Zerodha. Status: Pending.' 'Alert: Cashback of Rs.250 credited to your account. Ref: CB1122.' 'Promo: Earn 5% up to Rs.500 on grocery spends this weekend.' 'OTP: Rs.50,000 authorization code 998877.' Classify each message according to strict banking standards: identify which represents an uncertain hold, which is a confirmed refund/inflow, which is a non-transactional promotion despite mentioning money, and which is a security token, ensuring the 'balance_after' field is only populated where explicitly stated in the text.","[
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction is pending clearing"",
+    ""txn_type"": ""hold"",
+    ""amount"": 50000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Zerodha"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Cashback credited to account"",
+    ""txn_type"": ""refund"",
+    ""amount"": 250,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""CB1122"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Promotional offer for grocery spends"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP authorization code"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Debited ₹1,250.00 from your bank account for PhonePe payment to Swiggy. Transaction Failed. Amount will be refunded shortly.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction with explicit refund confirmation"",
+  ""txn_type"": ""debit_failed"",
+  ""amount"": 1250.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Process this SMS: 'Get Rs. 50 cashback on your next recharge of min Rs. 199 using Google Pay! Offer valid till 20-NOV-2023. T&C apply.' Output using the 11-field FROZEN v2 schema: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Cashback promotional offer notification; no money movement occurred"",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"SMS from HDFC: OTP 543210 for UPI payment of ₹5,000 to Electric Board. Do not share this OTP with anyone. Valid for 10 mins.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message is an OTP verification alert, not a transaction confirmation"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"I received this SMS from my bank: 'SBI Alert: Your BHIM AutoPay mandate regn for Rs 499/mth to Netflix is scheduled for 25-Oct. No funds will be deducted today.' Is this a transaction I should track in my expense ledger, or just a reminder? Please parse it into the standard JSON format with fields for result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, and balance_after.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration/reminder notice with no money moved"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Netflix"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Extract details from: 'Your mandate of Rs. 899 for Netflix has been successfully registered for your account XX7710. No amount has been debited yet. Ref ID: MAND8821.' Follow the FROZEN v2 schema.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration notice; no amount has been debited yet."",
+  ""txn_type"": ""mandate_registration"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7710"",
+  ""counterparty"": ""Netflix"",
+  ""date"": null,
+  ""reference_id"": ""MAND8821"",
+  ""balance_after"": null
+}"
+"Hi Rahul, your request to register a new UPI AutoPay mandate for ₹99/month subscription is under review. No transaction has occurred yet.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate registration notice with no money moved yet"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Alert: Your UPI transaction of ₹2,450 to MERCHANT XYZ failed due to insufficient funds. The amount will be refunded to your account within 24 hours. Ref: TXN998877. Balance: ₹120.50.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction alert with refund confirmation"",
+  ""txn_type"": ""failed_payment"",
+  ""amount"": 2450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""MERCHANT XYZ"",
+  ""date"": null,
+  ""reference_id"": ""TXN998877"",
+  ""balance_after"": 120.50
+}"
+"Extract information from this SMS: 'Txn failed: Rs. 4,500.00 to Zomato via UPI. Amount will be refunded to your account within 3-5 business days. Ref: 329847102934.' Follow the FROZEN v2 schema: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed transaction alert with refund confirmation"",
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""329847102934"",
+  ""balance_after"": null
+}"
+"Parse the following: 'Your mandate for LIC Premium (Rs. 8,400) is scheduled for 05-DEC. Please ensure sufficient balance in your account ending 5512.' Use the FROZEN v2 conventions: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after.","```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Mandate reminder notice for a scheduled payment; no money moved yet"",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5512"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"

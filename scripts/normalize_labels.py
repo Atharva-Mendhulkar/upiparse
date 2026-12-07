@@ -424,25 +424,37 @@ def main():
     print("Categories < 100 rows:", under_100)
 
 
-def dry_run_section8():
-    """Dry-run Section 8 rules on *_v2 files without writing any files."""
+def dry_run_section8(apply: bool = False):
+    """Run Section 8 rules on *_v2 files; if apply=True, overwrite *_v2 files and append to label_changes.csv."""
     files = [
         ("train_clean_v4_fixed_v2.csv", Path("data/train_clean_v4_fixed_v2.csv")),
         ("dev_v2.jsonl", Path("data/dev_v2.jsonl")),
         ("dev2_v2.jsonl", Path("data/dev2_v2.jsonl")),
     ]
+    explicit_non_enum_re = re.compile(
+        r"\b(?:nach|ecs|rtgs|cheque|wallet|fastag|netc|bbps|ach|pos|imps|neft|upi|atm|card|netbanking)\b",
+        re.I,
+    )
     changes = []
     totals = {}
+    corrected_data = {}
     for name, path in files:
         if path.suffix == ".csv":
-            rows = [(r["prompt"].replace("Parse bank/UPI SMS to JSON:\n", "", 1), json.loads(r["completion"])) for r in csv.DictReader(open(path, encoding="utf-8"))]
+            raw_rows = list(csv.DictReader(open(path, encoding="utf-8")))
+            rows = [(r["prompt"].replace("Parse bank/UPI SMS to JSON:\n", "", 1), json.loads(r["completion"])) for r in raw_rows]
         else:
-            rows = [(r["message"], r["output"]) for r in (json.loads(l) for l in open(path, encoding="utf-8") if l.strip())]
+            raw_rows = [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+            rows = [(r["message"], r["output"]) for r in raw_rows]
         totals[name] = len(rows)
         norm_rows = [(m, normalize_section8_row(m, g, name, i, changes)) for i, (m, g) in enumerate(rows)]
         verify_invariants(norm_rows, changes, name)
+        for ch in changes:
+            if ch["file"] == name and ch["rule_id"] == "V2_SEC8G_NO_CHANNEL_NULL":
+                m_txt = rows[int(ch["row_idx"])][0]
+                assert not explicit_non_enum_re.search(m_txt), f"8g invariant broken in {name} row {ch['row_idx']}: {m_txt}"
+        corrected_data[name] = (path, raw_rows, norm_rows)
 
-    print("SECTION 8 DRY-RUN INVARIANTS PASSED WITH 0 VIOLATIONS.")
+    print("SECTION 8 INVARIANTS PASSED WITH 0 VIOLATIONS (including 8g non-enum channel check).")
     rule_rows = defaultdict(set)
     for ch in changes:
         rule_rows[(ch["file"], ch["rule_id"])].add(ch["row_idx"])
@@ -454,11 +466,36 @@ def dry_run_section8():
                 found = True
                 print(f"  {rid}: {len(idxs)} rows ({len(idxs)/tot*100:.1f}%)")
         if not found:
-            print("  0 rows would change")
+            print("  0 rows changed")
+
+    if apply:
+        for name, (path, raw_rows, norm_rows) in corrected_data.items():
+            if path.suffix == ".csv":
+                out_csv = [{"prompt": r["prompt"], "completion": json.dumps(g, ensure_ascii=False)} for r, (_, g) in zip(raw_rows, norm_rows)]
+                with open(path, "w", newline="", encoding="utf-8") as f:
+                    w = csv.DictWriter(f, fieldnames=["prompt", "completion"])
+                    w.writeheader()
+                    w.writerows(out_csv)
+            else:
+                with open(path, "w", encoding="utf-8") as f:
+                    for r, (_, g) in zip(raw_rows, norm_rows):
+                        rn = dict(r)
+                        rn["output"] = g
+                        f.write(json.dumps(rn, ensure_ascii=False) + "\n")
+        # Append to results/v2/label_changes.csv
+        lc_path = Path("results/v2/label_changes.csv")
+        existing_lc = list(csv.DictReader(open(lc_path, encoding="utf-8"))) if lc_path.exists() else []
+        with open(lc_path, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["file", "row_idx", "rule_id", "field", "old_value", "new_value"])
+            w.writeheader()
+            w.writerows(existing_lc + changes)
+        print(f"\nApplied Section 8 changes ({len(changes)} field edits) and logged to {lc_path}.")
 
 
 if __name__ == "__main__":
     if "--dry-run-sec8" in sys.argv:
-        dry_run_section8()
+        dry_run_section8(apply=False)
+    elif "--apply-sec8" in sys.argv:
+        dry_run_section8(apply=True)
     else:
         main()

@@ -1,0 +1,33 @@
+file,row_idx,flag,gold_result,gold_txn_type,message
+train_clean_v4_fixed_v2.csv,932,not_txn_with_amt_verb_acct,not_transaction,,"Alert: Your account XX1123 has been credited with a simulated reward of Rs.1,000. Claim at http://bank-gift.in/win"
+train_clean_v4_fixed_v2.csv,1000,not_txn_with_amt_verb_acct,not_transaction,,"Reminder: Your car loan EMI of Rs 7,500 will be debited from A/c XX2210 on 7th October. Maintain balance."
+train_clean_v4_fixed_v2.csv,1030,not_txn_with_amt_verb_acct,not_transaction,,"Warning: Your account XX8871 has been debited with a penalty of Rs.2,000 for non-maintenance of minimum balance."
+train_clean_v4_fixed_v2.csv,1062,not_txn_with_amt_verb_acct,not_transaction,,"EMI Alert: Your home loan installment of Rs 22,000 will be debited from A/c XX6633 on 1st Nov. Maintain funds."
+train_clean_v4_fixed_v2.csv,1130,not_txn_with_amt_verb_acct,not_transaction,,Cashback Offer: Spend Rs 10k on XX1122 this week & get Rs 500 cashback. Auto-credited by Friday.
+train_clean_v4_fixed_v2.csv,1144,not_txn_with_amt_verb_acct,not_transaction,,"Alert: Your account XX6610 has been credited with a refund of Rs.1,200 from the merchant. This is a notification only."
+train_clean_v4_fixed_v2.csv,1189,uncertain_all_fields_no_hold,uncertain,,"Card XX5512: Transaction Rs.6,000, cash back Rs.200 credited on 02-Nov-23."
+train_clean_v4_fixed_v2.csv,1234,uncertain_all_fields_no_hold,uncertain,,"A/c XX8812: Total bill Rs.5,400, payment received Rs.5,000 on 12-Nov-23."
+train_clean_v4_fixed_v2.csv,1278,uncertain_all_fields_no_hold,uncertain,,"A/c XX8810: Rs.2,500 charged, Rs.1,000 reversed on 14-Nov-23."
+train_clean_v4_fixed_v2.csv,1296,uncertain_all_fields_no_hold,uncertain,,"A/c XX3391: Rs.4,000 transferred, Rs.50 fee deducted on 11-Nov-23."
+train_clean_v4_fixed_v2.csv,1313,uncertain_all_fields_no_hold,uncertain,,"Card XX6610: Total spent Rs.9,000, reward points value Rs.100 on 14-Oct-23."
+train_clean_v4_fixed_v2.csv,1331,uncertain_all_fields_no_hold,uncertain,,"A/c XX4512: Rs.7,000 debited, correction of Rs.7,000 credited on 15-Nov-23."
+train_clean_v4_fixed_v2.csv,1340,uncertain_all_fields_no_hold,uncertain,,"A/c XX8219: Your transaction of Rs.12,400.00 is currently under NPCI deemed-approved status. Final confirmation will be sent shortly. Ref 99281734."
+train_clean_v4_fixed_v2.csv,1562,not_txn_with_amt_verb_acct,not_transaction,,कैशबैक ऑफर: ग्रॉसरी खर्च पर 30 तारीख तक XX2211 पर अधिकतम 500 रुपये तक 10% वापस पाएं।
+train_clean_v4_fixed_v2.csv,1593,uncertain_all_fields_no_hold,uncertain,,"आपका खाता XX6671 18-दिसंबर को 4,500 रुपये से जमा किया गया है"
+train_clean_v4_fixed_v2.csv,1673,uncertain_all_fields_no_hold,uncertain,,"कार्ड XX5512: लेन-देन Rs.6,000, कैश बैक Rs.200 दिनांक 02-नवंबर-23 को जमा किया गया।"
+train_clean_v4_fixed_v2.csv,1677,uncertain_all_fields_no_hold,uncertain,,"27-मई-24 को खाता 2234 में ₹ 675.00 का रिफंड जमा किया गया। संदर्भ 773829। वापसी प्रसंस्करण पूर्ण। शेष राशि रु. 11,200.50।"
+train_clean_v4_fixed_v2.csv,2197,uncertain_all_fields_no_hold,uncertain,,Update: Your account XX1122 debited INR 800 and INR
+train_clean_v4_fixed_v2.csv,2245,uncertain_all_fields_no_hold,uncertain,,Alert: Your a/c XX9988 was debited INR 4500 and INR
+train_clean_v4_fixed_v2.csv,2262,uncertain_all_fields_no_hold,uncertain,,Update: Your XX5566 debited INR 1100 or INR
+train_clean_v4_fixed_v2.csv,2270,uncertain_all_fields_no_hold,uncertain,,Update: Your account XX7788 debited INR 2100 and
+train_clean_v4_fixed_v2.csv,2274,uncertain_all_fields_no_hold,uncertain,,HDFC Bank: Your a/c XX7890 has been debited Rs 5000 or credited Rs 2000
+train_clean_v4_fixed_v2.csv,2299,uncertain_all_fields_no_hold,uncertain,,Update: Your card XX3344 debited INR 6000 and
+dev_v2.jsonl,91,uncertain_all_fields_no_hold,uncertain,,"A/c XX1092: Rs.500.00 spent at Starbucks or Rs.1,000.00 spent at Uber on 12-May-24. Please verify."
+dev_v2.jsonl,124,not_txn_with_amt_verb_acct,not_transaction,,Reminder: SIP of INR 2000 will be debited on 15-OCT from A/c XX5544. Ensure sufficient balance.
+dev_v2.jsonl,185,uncertain_all_fields_no_hold,uncertain,,"Rs.5,000.00 debited from A/c XX8812 or credited to A/c XX7712 on 10-May-24. Please check statement."
+dev_v2.jsonl,190,not_txn_with_amt_verb_acct,not_transaction,,"खाता 7712 में 1,000.00 रुपये जमा किए गए। हालाँकि, 1,000.00 रुपये के लिए विवाद उठाया गया है। संदर्भ: 4410293"
+dev_v2.jsonl,199,uncertain_all_fields_no_hold,uncertain,,"Your A/c 1102 debited Rs 500 or Rs 1,000 depending on the tax slab for the current quarter. Please check statement."
+dev_v2.jsonl,202,not_txn_with_amt_verb_acct,not_transaction,,"Reminder: Your EMI of Rs 8,200.00 for Loan A/c 771029384 will be debited on 01-Jan-24. Please ensure sufficient balance."
+dev_v2.jsonl,269,uncertain_all_fields_no_hold,uncertain,,"Your account XX2231 was credited with Rs 1,200 and Rs 1,500 via two separate refunds on 11-Nov. Final Bal: 4,500.00"
+dev2_v2.jsonl,32,parsed_no_currency_amount,parsed,failed,English: Uncertain amount: Debit of Rs.XXX from A/c 5533. Value missing. Check app for exact figure. Glitch.
+dev2_v2.jsonl,43,parsed_no_currency_amount,parsed,,Hinglish: Scam alert: Fake message saying account blocked. A/c 7711 se kuch nahi lena. Do not click links. Delete.

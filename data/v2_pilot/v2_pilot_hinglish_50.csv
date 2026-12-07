@@ -1,0 +1,2384 @@
+enhanced_prompt,enhanced_completion
+"Loan restructuring aur credit management ke context mein, borrowers ko aksar debit alerts aur due date reminders mix ho jaate hain. In Hinglish SMS messages ko parse karke clear karo ki kahan actual paisa kata hai aur kahan sirf notification hai:
+1. 'SBI: EMI of Rs.5000 debited from A/c XX1212. Bal Rs.1000. Ref: EMI2023.'
+2. 'HDFC: Your loan application is under review. No action needed.'
+3. 'ICICI: A/c XX3434 se Rs.200 UPI se tea shop ko gaya. Bal Rs.450.'
+4. 'Axis: Overlimit fee of Rs.600 charged on Card XX5656.'
+5. 'PNB: Rs.1500 refunded to A/c XX7878 for failed transaction. Bal Rs.8000.'
+6. 'BOB: Your credit card bill of Rs.10000 is generated. Pay by 25th.'
+7. 'Kotak: Transaction of Rs.3000 at Reliance Fresh declined.'
+8. 'Yes Bank: Auto-debit mandate activated for insurance premium.'
+Output JSON format mein hona chahiye jisme 'date' sirf tabhi YYYY-MM-DD ho jab saal message mein likha ho, warna null. Failed transactions jo decline ho gayi hain unhe bhi 'parsed' maana jaaye kyunki wo confirmed money-movement attempts hain (bhale hi fail huye hon).","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""EMI successfully account se debit ho gaya"",
+    ""txn_type"": ""debit"",
+    ""amount"": 5000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX1212"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""EMI2023"",
+    ""balance_after"": 1000
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Loan application review mein hai, koi transaction nahi hua"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se tea shop ko payment successfully hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 200,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX3434"",
+    ""counterparty"": ""tea shop"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card par overlimit fee charge ho gaya"",
+    ""txn_type"": ""fee"",
+    ""amount"": 600,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX5656"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Failed transaction ka refund account mein aa gaya"",
+    ""txn_type"": ""refund"",
+    ""amount"": 1500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX7878"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 8000
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card bill generate hua hai, sirf payment reminder hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction decline ho gaya par confirmed money-movement attempt tha"",
+    ""txn_type"": ""debit"",
+    ""amount"": 3000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Reliance Fresh"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Auto-debit mandate activate hua hai, actual debit nahi hua"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"HDFC Bank: Aapke card 4412 par Rs. 2,000 ka refund 'Flipkart' se credit hua hai. Date: 05-SEP. Ref ID: RF99102. Iska JSON format batao.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Confirmed refund transaction credited to card"",
+  ""txn_type"": ""refund"",
+  ""amount"": 2000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Flipkart"",
+  ""date"": null,
+  ""reference_id"": ""RF99102"",
+  ""balance_after"": null
+}"
+SBI ALERT: Aapka account aaj block ho jayega. Verify karne ke liye turant is link par click karein: hxxp://bit[dot]ly/sbi-secure-update,"{""result"":""not_transaction"",""reason"":""Yeh ek fake bank alert hai jo account block ka darr dikha kar phishing link par click karwane ki koshish kar raha hai. Isme koi actual transaction, balance update, ya mandate movement nahi hai."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+UPI Support: Aapka refund pending hai. Paise receive karne ke liye turant collect request approve karein.,"{""result"":""not_transaction"",""reason"":""Yeh ek fake UPI scam message hai jo refund ke bahane collect request approve karne ko bol raha hai; koi actual transaction confirm nahi hua."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":""UPI Support"",""date"":null,""reference_id"":null,""balance_after"":null}"
+UPI Transaction Pending: Rs.1500 sent to Rahul Sharma is under clearing. Please wait for confirmation. Txn ID: 998120034,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction is explicitly stated as pending/under clearing, not yet confirmed."",
+  ""txn_type"": ""transfer"",
+  ""amount"": 1500,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Rahul Sharma"",
+  ""date"": null,
+  ""reference_id"": ""998120034"",
+  ""balance_after"": null
+}"
+Your OTP for UPI payment is 592831. Use within 5 minutes. Do not share this OTP with anyone. Visit https://www.paytm.com/ for more details.,"{""result"":""not_transaction"",""reason"":""OTP alert, no money movement"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Main ek financial advisor hoon aur mere clients aksar confuse ho jaate hain jab unhe banks se alag-alag tarah ke SMS aate hain. Kya aap in sample Hinglish messages ko decode karke bata sakte hain ki paise actually move hue hain ya nahi? Data:
+1. 'SBI: A/c XX4455 debited Rs.1200 for LIC premium via NACH. Ref: NACH2023X.'
+2. 'HDFC: Available limit on Card XX8877 is Rs.45,000.'
+3. 'ICICI: Rs.500 credited as refund for cancelled order #998877. Bal Rs.8900.'
+4. 'Axis: Your request to activate international usage is received.'
+5. 'BOI: A/c XX2211 se Rs.3000 UPI se bheja gaya Ramesh ko. Bal Rs.150.'
+6. 'PNB: Suspicious login attempt detected. Please ignore if not you.'
+7. 'Kotak: EMI of Rs.2500 for Loan XX6655 is due tomorrow.'
+8. 'Yes Bank: Rs.100 cashback on first UPI transaction credited.'
+Output sirf JSON array mein chahiye jahan 'counterparty' sirf tab ho jab merchant ya person ka naam ho (ATM ya bank name nahi), aur 'date' null ho agar saal mention nahi hai. Failed transactions jo refund hone wali hain unhe 'parsed' maana jaaye.","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NACH ke zariye LIC premium ke paise debited ho gaye hain"",
+    ""txn_type"": ""mandate"",
+    ""amount"": 1200,
+    ""currency"": ""INR"",
+    ""channel"": ""NACH"",
+    ""account_last4"": ""XX4455"",
+    ""counterparty"": ""LIC"",
+    ""date"": null,
+    ""reference_id"": ""NACH2023X"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Credit card ki available limit ki jaankari hai, koi transaction nahi hua"",
+    ""txn_type"": ""balance_alert"",
+    ""amount"": null,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX8877"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Cancelled order ka refund account mein credit ho gaya hai"",
+    ""txn_type"": ""refund"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""998877"",
+    ""balance_after"": 8900
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""International usage activate karne ki request hai, koi payment nahi hui"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI ke through Ramesh ko paise bheje gaye hain"",
+    ""txn_type"": ""payment"",
+    ""amount"": 3000,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX2211"",
+    ""counterparty"": ""Ramesh"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 150
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Suspicious login attempt ka security alert hai, koi transaction nahi hua"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Loan EMI due hone ki reminder hai, abhi payment nahi hua"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX6655"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""First UPI transaction par cashback credit ho gaya hai"",
+    ""txn_type"": ""refund"",
+    ""amount"": 100,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"A/c XX7766 minimum balance Rs.1,000 maintain nahi kiya. Penalty Rs.50+GST lagaya gaya hai.","{""result"":""not_transaction"",""reason"":""Yeh message minimum balance maintain na karne par penalty ki warning aur uske lagne ki jaankari de raha hai, jo transaction parsing rules ke hisaab se 'not_transaction' category me aata hai."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""7766"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"HDFC Bank: Aapke A/c XX4412 se Rs. 1,200.00 UPI ke through 'Suresh Kirana Store' ko transfer kiya gaya hai. Ref Id: 329847102934. Balance: Rs. 4,500.10. Isse parse karo JSON mein.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Confirmed UPI transfer debit with explicit amount, counterparty, and balance."",
+  ""txn_type"": ""transfer"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Suresh Kirana Store"",
+  ""date"": null,
+  ""reference_id"": ""329847102934"",
+  ""balance_after"": 4500.10
+}"
+Axis Bank: Rs.2000 ka cashback aapke A/c XX1122 mein credit hua hai for shopping offer. Enjoy karein! Ref: CB99102,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Cashback promo notification, not a standard transaction alert"",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1122"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""CB99102"",
+  ""balance_after"": null
+}"
+"A/c XX7721: Rs. 4,000 ka mandate payment 'LIC India' ko successfully debit ho gaya hai. Ref: LIC882731. Balance after txn: Rs. 8,200. Parse this.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Executed mandate debit confirmed with specific amount and balance update"",
+  ""txn_type"": ""mandate"",
+  ""amount"": 4000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""XX7721"",
+  ""counterparty"": ""LIC India"",
+  ""date"": null,
+  ""reference_id"": ""LIC882731"",
+  ""balance_after"": 8200
+}"
+Important: Aapka Rs. 500 ka monthly mandate 'Netflix' ke liye activate ho gaya hai. Agla debit 01-NOV ko hoga. No money debited yet. Iska result kya hoga?,"```json
+{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh mandate activation notice hai, abhi koi paisa debit nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Netflix"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}
+```"
+"International trade finance mein small payments aur compliance ko manage karne ke liye, humein local transaction alerts ko sahi se interpret karna hoga. Neeche diye gaye Hinglish SMS messages ko parse karke JSON format mein output generate karein. Schema mein result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after fields hone chahiye. Rules: Failed transactions jo refund hone wali hain unhe 'parsed' maanein. Date field sirf tabhi YYYY-MM-DD ho jab saal explicitly ho, warna null. Channel sirf tabhi populate karein jab payment rail clear ho.
+Raw SMS List:
+1. A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+2. Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+3. Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+4. Your A/c XX5555 min balance penalty Rs.500 debited.
+5. OTP 4589 for UPI txn. Do not share.
+6. Mandate registered for Rs.999/month on A/c XX1122.
+7. Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+8. Transaction of Rs.2000 on hold at ATM Delhi.
+9. Cashback of Rs.50 credited on your card.
+10. Bill due date reminder for Credit Card XX7788.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Zomato ko payment successful hui aur balance update mila."",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT ke through Rahul Sharma se paise credit hue."",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction fail ho gaya, amount refund hone wala hai."",
+    ""txn_type"": ""failed"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum balance penalty ka warning hai, executed transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP message hai, koi financial transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice hai, abhi debit nahi hua."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST fee debited hui aur balance update mila."",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold par hai, status clear nahi."",
+    ""txn_type"": ""hold"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Cashback credit ho gaya hai, isliye refund type mana gaya."",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Bill due date ka reminder hai, koi transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Dear Customer, aapka minimum balance Rs. 5,000 se kam hai, isliye Rs. 250 penalty charge lag sakta hai. Please maintain balance to avoid charges. Iska parsed JSON generate karo.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek minimum balance penalty warning hai, actual transaction nahi hua hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX8821 se Rs.150 UPI se Zomato ko gaya. Balance Rs.4,200 hai. Ref: UPI2310019988.","{""result"":""parsed"",""reason"":""Confirmed UPI debit to merchant"",""txn_type"":""payment"",""amount"":150,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""8821"",""counterparty"":""Zomato"",""date"":null,""reference_id"":""UPI2310019988"",""balance_after"":4200}"
+"A/c XX3344 transaction Rs.1,200 Amazon ko 'on hold' hai clearing ke liye. Balance Rs.5,600.","{""result"":""uncertain"",""reason"":""Transaction is explicitly stated as 'on hold' (pending), not yet cleared or confirmed."",""txn_type"":""pending_hold"",""amount"":1200,""currency"":""INR"",""channel"":null,""account_last4"":""XX3344"",""counterparty"":""Amazon"",""date"":null,""reference_id"":null,""balance_after"":5600}"
+"Regulatory compliance ke tehat, humein ye ensure karna hai ki transaction alerts aur non-transactional notifications ke beech clear distinction ho. Neeche diye gaye Hinglish SMS samples ko classify karo using strict rules:
+1. 'SBI: A/c XX5566 se Rs.800 UPI se Starbucks ko gaya. Bal Rs.4200.'
+2. 'HDFC: Minimum balance not maintained. Penalty of Rs.500 applicable.'
+3. 'ICICI: Rs.2500 credited from UPI. A/c XX7788. Bal Rs.9000.'
+4. 'Axis: Your cheque XX9900 for Rs.10000 is under clearing.'
+5. 'BOB: Registered mobile number updated successfully.'
+6. 'PNB: A/c XX1100 debited Rs.300 for IMPS charges.'
+7. 'Kotak: Refund of Rs.600 processed for order cancel. Bal Rs.3400.'
+8. 'Yes Bank: Enjoy 10% cashback on weekends. Terms apply.'
+JSON output mein 'result' field ka use karke 'parsed' (money moved), 'not_transaction' (info/promo/penalty warning), aur 'uncertain' (holds/clearing) alag karo. Counterparty field mein ATM location ya bank name kabhi mat daalna, sirf merchant/payee ka naam daalna.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Starbucks ko UPI se confirmed debit transaction"",
+    ""txn_type"": ""debit"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX5566"",
+    ""counterparty"": ""Starbucks"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 4200
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Sirf minimum balance penalty ki warning hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI ke through confirmed credit hua hai"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 9000
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Cheque clearing abhi pending hai"",
+    ""txn_type"": null,
+    ""amount"": 10000,
+    ""currency"": ""INR"",
+    ""channel"": ""cheque"",
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""XX9900"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Profile update ki notification hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""IMPS charges deduct ho gaye hain"",
+    ""txn_type"": ""fee"",
+    ""amount"": 300,
+    ""currency"": ""INR"",
+    ""channel"": ""IMPS"",
+    ""account_last4"": ""XX1100"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Order cancel hone par refund process hua"",
+    ""txn_type"": ""refund"",
+    ""amount"": 600,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 3400
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Cashback promotional message hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"A/c XX4455 me Rs.2,000 credit hua GPay se Rahul Kumar se. Balance Rs.12,500. Ref: TXN998877.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Confirmed credit transaction received via UPI (GPay) from a specific counterparty."",
+  ""txn_type"": ""credit"",
+  ""amount"": 2000,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""XX4455"",
+  ""counterparty"": ""Rahul Kumar"",
+  ""date"": null,
+  ""reference_id"": ""TXN998877"",
+  ""balance_after"": 12500
+}"
+"ICICI Bank: Aapke account mein Rs. 15,000 ka credit hua hai via NEFT. Sender: Rahul Sharma. Date: 12-OCT. Balance check karne ke liye app download karein. Iska JSON output do.","{
+  ""result"": ""parsed"",
+  ""reason"": ""NEFT ke through confirmed credit transaction hai jo money-movement ko indicate karta hai."",
+  ""txn_type"": ""credit"",
+  ""amount"": 15000,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": null,
+  ""counterparty"": ""Rahul Sharma"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Congratulations! Aapko ₹4,999 cashback mila hai. Reward claim karne ke liye abhi verification complete karein.","{""result"":""not_transaction"",""reason"":""Cashback promo message requiring verification; no confirmed money movement"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Alert: A/c XX8834 se Rs.5000 ka ATM withdrawal hua hai at ATM NAGPUR. Agar yeh aapne nahi kiya toh turant call karein.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""ATM withdrawal confirmed with amount and account details"",
+  ""txn_type"": ""withdrawal"",
+  ""amount"": 5000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8834"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+SBI: Aapka account balance Rs.2500 se kam hai. Minimum balance maintain karein warna penalty lag sakti hai. XX7712,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek minimum balance penalty warning hai, koi actual transaction nahi."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""7712"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"A/c XX9900 se Rs.25 NACH mandate debit hua LIC Premium ke liye. Balance Rs.8,900. Ref: MND778899.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Executed NACH mandate debit for LIC Premium"",
+  ""txn_type"": ""mandate"",
+  ""amount"": 25,
+  ""currency"": ""INR"",
+  ""channel"": ""NACH"",
+  ""account_last4"": ""9900"",
+  ""counterparty"": ""LIC Premium"",
+  ""date"": null,
+  ""reference_id"": ""MND778899"",
+  ""balance_after"": 8900
+}"
+"Financial inclusion ke nazariye se, humein unbanked users ke liye aane wale banking SMS alerts ko samajhna zaroori hai jo aksar Romanised Hinglish mein aate hain. Neeche diye gaye sample messages ko analyze karke batao ki kaunsi transaction confirmed hai, kaunsi failed hai, aur kaunsi sirf informational hai. Messages:
+- 'Baroda: A/c XX7733 se Rs.100 nikala gaya ATM se. Bal Rs.450.'
+- 'SBI: Rs.2000 received from UPI ID rajesh@oksbi. A/c XX1290. Bal Rs.5600.'
+- 'HDFC: Your transaction of Rs.800 to Zomato failed. Amount will be refunded shortly.'
+- 'ICICI: Register your mobile number for UPI to start transacting.'
+- 'PNB: Bill due date reminder for Credit Card XX9900. Pay Rs.5000 by 25th.'
+- 'Axis: Rs.15 debited as SMS charges. A/c XX3322.'
+- 'Canara: Transaction pending for Rs.3000 at Flipkart. Under process.'
+- 'Union: Congratulations! You won a lucky draw of Rs.1000. Claim now.'
+Har message ke liye JSON object banao jisme 'result' field 'parsed', 'not_transaction', ya 'uncertain' ho, aur 'txn_type' sahi se classify kare. Yaad rakho ki cashback promos 'not_transaction' hain aur pending transactions 'uncertain' hain.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""ATM se paise nikalne ki confirmed transaction hai"",
+    ""txn_type"": ""debit"",
+    ""amount"": 100,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX7733"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI ke through paise aane ki confirmed transaction hai"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1290"",
+    ""counterparty"": ""rajesh@oksbi"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 5600
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction fail ho gaya hai par refund aayega, isliye parsed mana gaya"",
+    ""txn_type"": ""failed_debit"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Sirf registration ki reminder hai, koi paise ka len-den nahi"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Bill due date ki reminder hai, transaction nahi"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX9900"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""SMS charges katne ki confirmed transaction hai"",
+    ""txn_type"": ""fee"",
+    ""amount"": 15,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3322"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction pending hai, abhi confirm nahi hua"",
+    ""txn_type"": ""pending_debit"",
+    ""amount"": 3000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Flipkart"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh lucky draw promo hai, actual transaction nahi hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Mere paas ye mix SMS alerts hain jo maine apne clients ke liye collect kiye hain taaki hum unke cash flow ko track kar sakein. In messages ko parse karke mujhe structured JSON chahiye jisme result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after fields hon. Dhyan rakhna ki date sirf tabhi YYYY-MM-DD format mein ho jab saal explicitly mention ho, warna null rakho. ATM locations ya sirf bank ke naam ko counterparty mat maanna. Failed transactions aur refunds ko 'parsed' mark karo, lekin OTPs aur promos ko 'not_transaction'. Ye rahe messages:
+1. A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+2. Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+3. Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+4. Your A/c XX5555 min balance penalty Rs.500 debited.
+5. OTP 4589 for UPI txn. Do not share.
+6. Mandate registered for Rs.999/month on A/c XX1122.
+7. Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+8. Transaction of Rs.2000 on hold at ATM Delhi.
+9. Cashback of Rs.50 credited on your card.
+10. Bill due date reminder for Credit Card XX7788.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI ke through Zomato ko payment ho gayi"",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT ke zariye Rahul Sharma se amount credit hua"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Swiggy ke liye transaction fail ho gaya aur refund aayega"",
+    ""txn_type"": ""debit"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh minimum balance penalty ka warning hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh sirf ek OTP alert hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""4589"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh mandate registration ki confirmation hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""A/c se GST fee debit ho gayi hai"",
+    ""txn_type"": ""debit"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction abhi hold par hai"",
+    ""txn_type"": null,
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card par cashback credit ho gaya hai"",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh credit card bill ke due date ki reminder hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Digital banking security ke liye zaroori hai ki hum Pix jaise instant payment systems ke Indian equivalents (UPI) ke alerts ko sahi se interpret karein. Neeche diye gaye Romanised Hinglish SMS logs ko process karo aur har ek ke liye structured data nikalo:
+- 'SBI: A/c XX9090 se Rs.750 UPI se Zomato ko gaya. Bal Rs.3250. Ref: UPI1122.'
+- 'HDFC: Your Card XX1010 used for Rs.2200 at Shoppers Stop. Avl Bal null.'
+- 'ICICI: Rs.300 credited as cashback on fuel spend.'
+- 'Axis: Transaction of Rs.1800 pending at Myntra. Under verification.'
+- 'PNB: A/c XX2020 debited Rs.50 for GST on charges. Bal Rs.950.'
+- 'Canara: OTP 123456 for adding new beneficiary. Do not share.'
+- 'Union: Rs.4000 received from UPI ID priya@okaxis. A/c XX3030.'
+- 'Indian Bank: Standing instruction of Rs.1000 executed for RD. Ref: SI9988.'
+Strictly follow karo: 'counterparty' mein ATM ya bank name nahi aayega, 'channel' null hoga agar UPI/NEFT/RTGS explicitly na likha ho, aur 'balance_after' credit cards ke liye null hoga. Promos aur OTPs ko 'not_transaction' mark karo.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Zomato ko payment confirm hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 750,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX9090"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": ""UPI1122"",
+    ""balance_after"": 3250
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card se Shoppers Stop par purchase hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 2200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX1010"",
+    ""counterparty"": ""Shoppers Stop"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Fuel spend par cashback credit hua"",
+    ""txn_type"": ""refund"",
+    ""amount"": 300,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Myntra transaction pending hai aur verification ke liye hai"",
+    ""txn_type"": ""debit"",
+    ""amount"": 1800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Myntra"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST charges ke liye debit hua"",
+    ""txn_type"": ""fee"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX2020"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 950
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Beneficiary add karne ke liye OTP hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se paisa receive hua"",
+    ""txn_type"": ""credit"",
+    ""amount"": 4000,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX3030"",
+    ""counterparty"": ""priya@okaxis"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""RD ke liye standing instruction execute hua"",
+    ""txn_type"": ""mandate"",
+    ""amount"": 1000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""SI9988"",
+    ""balance_after"": null
+  }
+]"
+"A/c XX1102: Rs. 200.00 cashback credited to your account for using GPay. Ref: CB99201. Date: 2023-11-15. Balance: Rs. 12,400. Isse parse karo.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek cashback promotion alert hai, jo actual transaction nahi mana jata."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""GPay"",
+  ""date"": ""2023-11-15"",
+  ""reference_id"": ""CB99201"",
+  ""balance_after"": null
+}"
+"Yeh lo kuch Indian bank ke SMS messages jo Romanised Hinglish mein hain. Inhe parse karke ek structured report do jo bataye ki kaunsi entry actual money movement hai aur kaunsi nahi. Messages:
+- 'SBI: A/c XX1010 se Rs.550 UPI se Paytm ko gaya. Bal Rs.2300. Ref: UPI9988.'
+- 'HDFC: Your Card XX2020 charged Rs.1500 at Myntra. Avl Bal null.'
+- 'ICICI: Transaction of Rs.700 failed at BigBasket. Will be reversed.'
+- 'Axis: Mandate activation successful for Rs.499/month. Next debit on 1st.'
+- 'PNB: A/c XX3030 credited Rs.10000 from NEFT. Sender: Amit. Bal Rs.15000.'
+- 'Canara: OTP 582910 for transaction verification. Valid for 5 mins.'
+- 'Union: Rs.200 debited as annual maintenance charge. A/c XX4040.'
+- 'Indian Bank: Transaction of Rs.5000 is on hold due to technical issue.'
+Schema follow karte hue JSON banao: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Credit card limit alerts mein balance_after null rakho aur mandates jo abhi execute nahi hue unhe 'not_transaction' mark karo.","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Paytm ko payment successful hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 550,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1010"",
+    ""counterparty"": ""Paytm"",
+    ""date"": null,
+    ""reference_id"": ""UPI9988"",
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card se Myntra par charge kata"",
+    ""txn_type"": ""debit"",
+    ""amount"": 1500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX2020"",
+    ""counterparty"": ""Myntra"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction failed hua par refund hoga"",
+    ""txn_type"": ""failed"",
+    ""amount"": 700,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""BigBasket"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate activation ki jaankari hai, debit nahi"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT se Amit ka credit aaya"",
+    ""txn_type"": ""credit"",
+    ""amount"": 10000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX3030"",
+    ""counterparty"": ""Amit"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 15000
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP verification message hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Annual maintenance charge kata gaya"",
+    ""txn_type"": ""fee"",
+    ""amount"": 200,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX4040"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold pe hai technical issue se"",
+    ""txn_type"": ""hold"",
+    ""amount"": 5000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"Credit transparency aur responsible borrowing samajhne ke liye, in SMS notifications ko decode karna zaroori hai. Main chahta hoon ki aap in raw messages ko ek strict JSON schema mein convert karein jisme 11 fields hon: result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, balance_after. Rules follow karein: Failed transactions jo refund hone wali hain unhe 'parsed' maanein, lekin sirf reminder ya promo messages ko 'not_transaction'. Date format YYYY-MM-DD tabhi use karein jab saal clear ho, warna null. ATM withdrawals mein counterparty null rakhein.
+Sample Data:
+1. A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+2. Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+3. Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+4. Your A/c XX5555 min balance penalty Rs.500 debited.
+5. OTP 4589 for UPI txn. Do not share.
+6. Mandate registered for Rs.999/month on A/c XX1122.
+7. Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+8. Transaction of Rs.2000 on hold at ATM Delhi.
+9. Cashback of Rs.50 credited on your card.
+10. Bill due date reminder for Credit Card XX7788.","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Zomato ko payment successful hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT ke through credit successful hua"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction failed hai par refund aayega"",
+    ""txn_type"": ""failed_debit"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Min balance penalty account se debit hua"",
+    ""txn_type"": ""fee"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh ek OTP verification ka message hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration ki notification hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST charge account se debit hua"",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction abhi hold/pending par hai"",
+    ""txn_type"": ""hold"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card par cashback credit hua hai"",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card bill due date ki reminder hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"User experience aur data accuracy ke liye, humein in payment notifications ko sahi se categorize karna hai. Please in Hinglish SMS messages ko parse karke ek JSON array banayein jisme har object mein result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after fields hon. Strict rules follow karein: Executed mandates ko 'parsed' aur txn_type 'mandate' dein, lekin sirf registration notices ko 'not_transaction'. Credit card limits wale messages mein balance_after null hona chahiye. Date sirf tabhi format karein jab saal ho.
+Data Points:
+1. A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+2. Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+3. Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+4. Your A/c XX5555 min balance penalty Rs.500 debited.
+5. OTP 4589 for UPI txn. Do not share.
+6. Mandate registered for Rs.999/month on A/c XX1122.
+7. Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+8. Transaction of Rs.2000 on hold at ATM Delhi.
+9. Cashback of Rs.50 credited on your card.
+10. Bill due date reminder for Credit Card XX7788.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Zomato ko payment successful, balance update mila."",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT se credit hua, Rahul Sharma se paisa aaya."",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction fail hua par refund aa jayega."",
+    ""txn_type"": ""failed"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Min balance penalty warning hai, executed transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Sirf OTP hai, koi transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""4589"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice hai, debit nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST fee debit hui, balance update hai."",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold pe hai, confirm nahi."",
+    ""txn_type"": null,
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Cashback credit hua hai card pe."",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Bill due date reminder hai, payment nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Cross-border investments aur compliance ke context mein, domestic transaction alerts ko accurately track karna bhi zaroori hai. Main in Indian bank SMS messages ko structured data mein convert karna chahta hoon. Output JSON hona chahiye jisme result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after shamil hon. Yaad rakhein ki refunds aur reversals ko 'parsed' aur txn_type 'refund' maana jaye, jabki cashback promos ko 'not_transaction'. Agar counterparty sirf ek ATM location hai, toh usse null treat karein.
+Messages to Process:
+- A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+- Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+- Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+- Your A/c XX5555 min balance penalty Rs.500 debited.
+- OTP 4589 for UPI txn. Do not share.
+- Mandate registered for Rs.999/month on A/c XX1122.
+- Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+- Transaction of Rs.2000 on hold at ATM Delhi.
+- Cashback of Rs.50 credited on your card.
+- Bill due date reminder for Credit Card XX7788.","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI ke zariye Zomato ko payment successful rahi"",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Rahul Sharma se NEFT ke zariye paise prapt hue"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction fail hua aur amount refund hoga"",
+    ""txn_type"": ""refund"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh minimum balance penalty ka warning hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh ek OTP message hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh mandate registration ki notice hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST fee debited hui hai"",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold par rakha gaya hai"",
+    ""txn_type"": null,
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Yeh ek cashback promo hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card ka bill due date reminder hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+A/c XX1122 se Rs.500 UPI failed merchant Paytm ko. Amount will be refunded soon. Ref: FAIL554433.,"{""result"":""parsed"",""reason"":""Failed transaction with explicit refund confirmation"",""txn_type"":""failed_payment"",""amount"":500,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""1122"",""counterparty"":""Paytm"",""date"":null,""reference_id"":""FAIL554433"",""balance_after"":null}"
+"SBI Alert: Aapka transaction of Rs. 10,000 at ATM NAGPUR is currently pending and under clearing. Reference: 882716. Iska status kya hona chahiye?","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction pending aur clearing ke under hai, isliye status uncertain hai."",
+  ""txn_type"": ""pending"",
+  ""amount"": 10000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""882716"",
+  ""balance_after"": null
+}"
+"Mere paas Indian banks ke kuch raw SMS logs hain jo thode messy hain. In messages ko parse karke structured JSON output chahiye jo debit, credit, failed transactions, refunds, aur mandates ko identify kare, saath hi hard-negative cases like promos ya OTPs ko bhi handle kare. Yahan sample messages hain:
+1. 'SBI: A/c XX9988 se Rs.2500 UPI se Swiggy ko gaya. Bal Rs.12,450. Ref: UPI230910A'
+2. 'HDFC: Your a/c XX1122 credited by Rs.5000 from RAHUL KUMAR. Avl Bal Rs.20,100.'
+3. 'ICICI: Transaction of Rs.400 on Card XX5544 at Amazon declined due to insufficient funds.'
+4. 'AXIS: Mandate registered for Rs.999/month towards Netflix. No money deducted yet.'
+5. 'BOB: Minimum balance penalty of Rs.500 will be levied if not maintained.'
+6. 'PNB: Your OTP is 492010. Do not share.'
+7. 'Kotak: Transaction of Rs.1500 is under clearing. Balance on hold.'
+8. 'Yes Bank: Cashback of Rs.50 credited as part of festive offer.'
+In sabhi ko FROZEN v2 schema ke hisaab se process karo jisme result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after fields hon. Date sirf tabhi YYYY-MM-DD format mein ho agar message mein explicit year ho, warna null rakho. Counterparty ATM locations ya standalone bank names ke liye null hona chahiye.","```json
+{
+  ""results"": [
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""UPI se Swiggy ko payment confirm hua"",
+      ""txn_type"": ""debit"",
+      ""amount"": 2500,
+      ""currency"": ""INR"",
+      ""channel"": ""UPI"",
+      ""account_last4"": ""XX9988"",
+      ""counterparty"": ""Swiggy"",
+      ""date"": null,
+      ""reference_id"": ""UPI230910A"",
+      ""balance_after"": 12450
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""Account mein Rahul Kumar se amount credited hua"",
+      ""txn_type"": ""credit"",
+      ""amount"": 5000,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": ""XX1122"",
+      ""counterparty"": ""RAHUL KUMAR"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": 20100
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""Insufficient funds ki wajah se card transaction decline ho gaya"",
+      ""txn_type"": ""debit"",
+      ""amount"": 400,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": ""XX5544"",
+      ""counterparty"": ""Amazon"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Mandate register hua hai par abhi paise cut nahi hue"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": ""Netflix"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Minimum balance penalty ki warning hai"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""OTP message hai, koi transaction nahi hai"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""uncertain"",
+      ""reason"": ""Transaction abhi clearing phase mein hai"",
+      ""txn_type"": null,
+      ""amount"": 1500,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""Festive offer ke under cashback credited hua"",
+      ""txn_type"": ""refund"",
+      ""amount"": 50,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    }
+  ]
+}
+```"
+"Digital banking aur instant payments ke security aspects ko samajhne ke liye, humein in transaction alerts ko accurately parse karna hoga. Neeche diye gaye Hinglish SMS messages ko process karke JSON format mein output do. Har entry mein result, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after hona chahiye. Note karein ki 'pending' ya 'on hold' transactions ko 'uncertain' mark karein, aur OTPs ya phishing links ko 'not_transaction'. Agar message mein channel (jaise UPI, NEFT) mention nahi hai toh channel null rakhein.
+Input Messages:
+- A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+- Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+- Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+- Your A/c XX5555 min balance penalty Rs.500 debited.
+- OTP 4589 for UPI txn. Do not share.
+- Mandate registered for Rs.999/month on A/c XX1122.
+- Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+- Transaction of Rs.2000 on hold at ATM Delhi.
+- Cashback of Rs.50 credited on your card.
+- Bill due date reminder for Credit Card XX7788.","```json
+{
+  ""transactions"": [
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""UPI ke through Zomato ko payment successful rahi"",
+      ""txn_type"": ""debit"",
+      ""amount"": 500,
+      ""currency"": ""INR"",
+      ""channel"": ""UPI"",
+      ""account_last4"": ""XX1234"",
+      ""counterparty"": ""Zomato"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": 12450
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""NEFT ke zariye Rahul Sharma se amount credit hua"",
+      ""txn_type"": ""credit"",
+      ""amount"": 2000,
+      ""currency"": ""INR"",
+      ""channel"": ""NEFT"",
+      ""account_last4"": ""XX9876"",
+      ""counterparty"": ""Rahul Sharma"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": 45000
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""Swiggy ke liye transaction fail ho gaya, amount refund hoga"",
+      ""txn_type"": ""failed"",
+      ""amount"": 800,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": ""Swiggy"",
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Yeh minimum balance penalty ka warning alert hai"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": ""XX5555"",
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Yeh ek OTP message hai, koi transaction nahi hua"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Yeh sirf mandate registration ki notice hai"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": ""XX1122"",
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""A/c se GST fee debit hua hai"",
+      ""txn_type"": ""fee"",
+      ""amount"": 150,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": ""XX3344"",
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": 2300
+    },
+    {
+      ""result"": ""uncertain"",
+      ""reason"": ""Transaction abhi hold/pending state mein hai"",
+      ""txn_type"": ""hold"",
+      ""amount"": 2000,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""parsed"",
+      ""reason"": ""Card par cashback credit ho gaya hai"",
+      ""txn_type"": ""refund"",
+      ""amount"": 50,
+      ""currency"": ""INR"",
+      ""channel"": null,
+      ""account_last4"": null,
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    },
+    {
+      ""result"": ""not_transaction"",
+      ""reason"": ""Yeh credit card bill ke due date ka reminder hai"",
+      ""txn_type"": null,
+      ""amount"": null,
+      ""currency"": null,
+      ""channel"": null,
+      ""account_last4"": ""XX7788"",
+      ""counterparty"": null,
+      ""date"": null,
+      ""reference_id"": null,
+      ""balance_after"": null
+    }
+  ]
+}
+```"
+A/c XX3341 se Rs.800 ka UPI payment Zomato ko gaya. Balance: Rs.4120. Ref: 1002394812,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Confirmed UPI payment debit with balance update"",
+  ""txn_type"": ""payment"",
+  ""amount"": 800,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3341"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""1002394812"",
+  ""balance_after"": 4120
+}"
+"Financial literacy badhane ke liye humein real-world examples chahiye jo common logon ko samajh aayein. Neeche diye gaye Indian bank aur UPI SMS messages ko analyze karke ek JSON output generate karo. Har message ke liye result ('parsed', 'not_transaction', ya 'uncertain'), txn_type, amount, aur baaki details nikalo. Yaad rahe ki 'Available limit' wale messages mein balance_after null hona chahiye, aur agar date mein saal nahi hai toh date field null rakho. Counterparty sirf tabhi ho jab koi specific merchant ya person ka naam ho, ATM location nahi.
+Messages:
+- A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+- Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+- Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+- Your A/c XX5555 min balance penalty Rs.500 debited.
+- OTP 4589 for UPI txn. Do not share.
+- Mandate registered for Rs.999/month on A/c XX1122.
+- Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+- Transaction of Rs.2000 on hold at ATM Delhi.
+- Cashback of Rs.50 credited on your card.
+- Bill due date reminder for Credit Card XX7788.","```json
+[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se Zomato ko payment successful hai."",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""NEFT se Rahul Sharma ka credit aaya hai."",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Transaction fail hua, refund aayega."",
+    ""txn_type"": ""failed"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum balance penalty warning hai."",
+    ""txn_type"": null,
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP message hai, transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""4589"",
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration notice hai."",
+    ""txn_type"": null,
+    ""amount"": 999,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""GST fee debit hui hai."",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""Transaction hold pe hai."",
+    ""txn_type"": ""hold"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Cashback credit hua hai."",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Bill due date reminder hai."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]
+```"
+"Namaste! Aapke Paytm wallet me ₹250 cashback credit ho gaya hai. Use it abhi shopping ke liye use karein. Details: RefID PYM7894521, valid till 30 Sep.","{""result"":""not_transaction"",""reason"":""Cashback promo message"",""txn_type"":null,""amount"":null,""currency"":""INR"",""channel"":null,""account_last4"":null,""counterparty"":""Paytm"",""date"":null,""reference_id"":""PYM7894521"",""balance_after"":null}"
+"Personal credit optimization aur debt restructuring ke analysis ke liye, humein in transaction alerts se accurate data extract karna hoga. Please in Indian bank aur UPI SMS messages ko parse karke ek JSON object banayein jisme result, reason, txn_type, amount, currency, channel, account_last4, counterparty, date, reference_id, aur balance_after fields hon. Strictly follow karein: Balance info alerts ko 'parsed' aur txn_type 'balance_alert' maanein jahan amount null ho. Pending transactions ko 'uncertain' mark karein. Agar message mein koi specific payee/payer nahi hai (jaise sirf 'ATM withdrawal'), toh counterparty null rakhein.
+Input Data:
+- A/c XX1234 se Rs.500 UPI se Zomato ko gaya. Bal Rs.12,450.
+- Rs.2000 credited in A/c XX9876 via NEFT from Rahul Sharma. Avl Bal Rs.45,000.
+- Transaction failed for Rs.800 to Swiggy. Amount will be refunded shortly.
+- Your A/c XX5555 min balance penalty Rs.500 debited.
+- OTP 4589 for UPI txn. Do not share.
+- Mandate registered for Rs.999/month on A/c XX1122.
+- Rs.150 debited as GST on A/c XX3344. Bal Rs.2,300.
+- Transaction of Rs.2000 on hold at ATM Delhi.
+- Cashback of Rs.50 credited on your card.
+- Bill due date reminder for Credit Card XX7788.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Zomato ko UPI se payment successful hua"",
+    ""txn_type"": ""debit"",
+    ""amount"": 500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX1234"",
+    ""counterparty"": ""Zomato"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 12450
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Rahul Sharma se NEFT ke through credit mila"",
+    ""txn_type"": ""credit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": ""NEFT"",
+    ""account_last4"": ""XX9876"",
+    ""counterparty"": ""Rahul Sharma"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 45000
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Swiggy ke liye transaction fail ho gaya, refund aayega"",
+    ""txn_type"": ""debit"",
+    ""amount"": 800,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": ""Swiggy"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Minimum balance penalty ki warning hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX5555"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""OTP verification ka message hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate registration ki notice hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX1122"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""A/c se GST fee debit hui hai"",
+    ""txn_type"": ""fee"",
+    ""amount"": 150,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX3344"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": 2300
+  },
+  {
+    ""result"": ""uncertain"",
+    ""reason"": ""ATM transaction hold par hai"",
+    ""txn_type"": null,
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Card par cashback credit hua hai"",
+    ""txn_type"": ""refund"",
+    ""amount"": 50,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Credit card bill due date ki reminder hai"",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX7788"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Dear user, aapka payment issue unresolved hai. Turant help ke liye UPI customer care 98XXXXXXXX par call karein.","{""result"":""not_transaction"",""reason"":""Fake customer care alert urging a call; no actual transaction or balance info"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+A/c XX4412 se Rs.1200 ka UPI payment failed ho gaya hai for Swiggy. Amount aapke account mein 5-7 din mein wapas aa jayega. Ref: 3298102231,"{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed UPI payment with explicit refund promise"",
+  ""txn_type"": ""failed_payment"",
+  ""amount"": 1200,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4412"",
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": ""3298102231"",
+  ""balance_after"": null
+}"
+"KYC aur account verification processes ke dauran aksar clients ko genuine transaction alerts aur fake/phishing messages mein fark samajhne mein dikkat hoti hai. In sample Romanised Hinglish messages ko analyze karke batao ki kaunsi real banking updates hain:
+- 'SBI: A/c XX6677 se Rs.1500 UPI se bheja gaya. Bal Rs.5000. Ref: UPI7766.'
+- 'HDFC: Click here to verify your account details immediately.'
+- 'ICICI: Rs.400 debited for SMS alerts. A/c XX8899.'
+- 'Axis: Transaction of Rs.2000 failed. Insufficient balance.'
+- 'PNB: Your A/c XX2233 credited Rs.5000 via RTGS. Sender: Corp Ltd.'
+- 'Canara: Bill payment reminder: Electricity bill Rs.1200 due on 20th.'
+- 'Union: Card XX4455 blocked due to suspicious activity.'
+- 'Indian Bank: Mandate of Rs.999 registered for mutual fund SIP.'
+Har message ke liye JSON object generate karo jisme 'txn_type' sahi ho (jaise 'mandate', 'refund', 'balance_alert') aur 'channel' null ho agar payment rail explicitly mention na ho. Cashback promos ko 'not_transaction' mark karna na bhoolen.","[
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""UPI se paise bheje gaye, transaction confirm hai aur balance update hua."",
+    ""txn_type"": ""debit"",
+    ""amount"": 1500,
+    ""currency"": ""INR"",
+    ""channel"": ""UPI"",
+    ""account_last4"": ""XX6677"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": ""UPI7766"",
+    ""balance_after"": 5000
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Ye account verify karne ka phishing link hai, koi financial transaction nahi."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""SMS alerts ke liye fee kata gaya, ye valid debit transaction hai."",
+    ""txn_type"": ""fee"",
+    ""amount"": 400,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": ""XX8899"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""Insufficient balance ki wajah se transaction fail hua, par alert parsed hai."",
+    ""txn_type"": ""failed_debit"",
+    ""amount"": 2000,
+    ""currency"": ""INR"",
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""parsed"",
+    ""reason"": ""RTGS ke through credit hua hai, sender company ka naam hai."",
+    ""txn_type"": ""credit"",
+    ""amount"": 5000,
+    ""currency"": ""INR"",
+    ""channel"": ""RTGS"",
+    ""account_last4"": ""XX2233"",
+    ""counterparty"": ""Corp Ltd"",
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Bill payment ka reminder hai, abhi koi payment nahi hui."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Suspicious activity ki wajah se card block hua, ye security alert hai."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": ""XX4455"",
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  },
+  {
+    ""result"": ""not_transaction"",
+    ""reason"": ""Mandate register hua hai mutual fund ke liye, abhi debit nahi hua."",
+    ""txn_type"": null,
+    ""amount"": null,
+    ""currency"": null,
+    ""channel"": null,
+    ""account_last4"": null,
+    ""counterparty"": null,
+    ""date"": null,
+    ""reference_id"": null,
+    ""balance_after"": null
+  }
+]"
+"Dear Customer, aapka Rs.500 ka monthly mandate for Netflix active ho gaya hai for A/c XX5567. Agli payment 05-NOV ko hogi.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh sirf mandate activation ki jaankari hai, actual paisa abhi kata nahi hai."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""5567"",
+  ""counterparty"": ""Netflix"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"HDFC Bank Alert: Aapke A/c XX9012 mein Rs.45,000 credit hue hain via NEFT from 'Suresh Kumar' on 12-OCT. Bal: Rs.1,20,500.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Confirmed credit transaction via NEFT with explicit amount and counterparty."",
+  ""txn_type"": ""credit"",
+  ""amount"": 45000,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""XX9012"",
+  ""counterparty"": ""Suresh Kumar"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 120500
+}"
+"Alert! Aapka Rs. 2,500 ka UPI transaction 'Amazon India' ko fail ho gaya hai. Paisa 3-5 working days mein wapas aa jayega. Txn ID: 99102348. Please check your account XX9012.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Failed UPI transaction with confirmation of refund"",
+  ""txn_type"": ""failed_payment"",
+  ""amount"": 2500,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""Amazon India"",
+  ""date"": null,
+  ""reference_id"": ""99102348"",
+  ""balance_after"": null
+}"
+"Dear User, aapka KYC update pending hai. Account block hone se bachane ke liye is link pe click karein: bit.ly/bank-kyc-update","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Yeh ek KYC update reminder aur phishing link hai, koi actual transaction ya balance alert nahi."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Dear Customer, your SBI account KYC is due for periodic updation. Please visit your nearest SBI branch with original PAN and Aadhaar to avoid service restriction. -State Bank of India","{""result"":""not_transaction"",""reason"":""KYC reminder notice, no money movement"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":""State Bank of India"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Mere phone pe yeh SMS aaya hai BHIM AutoPay mandate execution ka: '[JD-NOTIFY]: Your scheduled BHIM AutoPay mandate of Rs 22,000 for utility/OTT was executed.' Is message ko parse karke batao ki yeh transaction hai ya sirf notice? Amount, counterparty aur account last 4 digits nikal ke strict JSON format mein do.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Executed mandate debit confirmed in message"",
+  ""txn_type"": ""mandate"",
+  ""amount"": 22000,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"UPI Verification Desk: Aapka account secure karne ke liye turant OTP share karein, warna services band ho sakti hain.","{""result"":""not_transaction"",""reason"":""Message is a phishing attempt requesting OTP, which is not a valid transaction alert."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":""UPI Verification Desk"",""date"":null,""reference_id"":null,""balance_after"":null}"
+URGENT: SBI YONO account block hone wala hai aaj raat 12 baje. Apna PAN update aur verify karein turant visit: http://sbikyc-update-portal91.net,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Phishing alert attempting to steal credentials via fake KYC link; no money movement or balance info."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"

@@ -1,0 +1,247 @@
+enhanced_prompt,enhanced_completion
+Canara Bank: Your KYC is pending. Update details for A/c XX6654 to avoid restriction. Visit branch.,"{""result"":""not_transaction"",""reason"":""KYC notice"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""6654"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Canara Bank: Your UPI transfer of Rs.1,200.00 to Anita M on 19-Oct-26 failed. Ref CAN7732. If amount left A/c XX5590, it will return. Check statement before resending.","{""result"":""parsed(failed)"",""reason"":""Transaction explicitly stated as failed with refund notice"",""txn_type"":""failed"",""amount"":1200.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""5590"",""counterparty"":""Anita M"",""date"":""2026-10-19"",""reference_id"":""CAN7732"",""balance_after"":null}"
+Yes Bank: UPI payment of Rs.450.00 failed to Merchant XYZ on 10-Jun-24. Ref YES3321. Amount will be refunded.,"{""result"": ""parsed(failed)"", ""reason"": ""Transaction explicitly stated as failed with refund pending"", ""txn_type"": ""failed"", ""amount"": 450.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": null, ""counterparty"": ""Merchant XYZ"", ""date"": ""2024-06-10"", ""reference_id"": ""YES3321"", ""balance_after"": null}"
+"Canara Bank: A/c XX5541 balance is Rs.4,200.00 as of 22-Sep-23. Please maintain the minimum balance to avoid charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Message contains balance information and a minimum balance warning, which are classified as non-transactional alerts."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""5541"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 4200.00
+}"
+"Yes Bank: Your A/c XX4412 is debited by Rs.500.00 on 12-Oct-23 towards Annual Maintenance Charges. Ref YS99210. Bal Rs.12,400.00.","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""debit"",
+""amount"": 500.00,
+""currency"": ""INR"",
+""channel"": null,
+""account_last4"": ""4412"",
+""counterparty"": null,
+""date"": ""2023-10-12"",
+""reference_id"": ""YS99210"",
+""balance_after"": 12400.00
+}"
+"PNB: A/c XX9012 credited with Rs.25,000.00 on 05-Jan via UPI from Amit Sharma. Ref PNB00192. Bal Rs.45,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""9012"",
+  ""counterparty"": ""Amit Sharma"",
+  ""date"": null,
+  ""reference_id"": ""PNB00192"",
+  ""balance_after"": 45200.00
+}"
+"Paytm: Rs.2,500.00 sent to Rahul Sharma via UPI. Ref No. 329910023110. Date 15-Nov. Transaction successful. Check balance in app.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""Rahul Sharma"",
+  ""date"": null,
+  ""reference_id"": ""329910023110"",
+  ""balance_after"": null
+}"
+"PNB: A/c XX8821 debited Rs.4,500.00 on 15-Oct-26 via UPI to rajesh.k@oksbi. Ref PNB9921. Avl Bal Rs.12,300.50. Not you? SMS BLOCK 8821 to 9XXXXXXXXX.","{""result"":""parsed"",""reason"":null,""txn_type"":""debit"",""amount"":4500.00,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""8821"",""counterparty"":""rajesh.k@oksbi"",""date"":""2026-10-15"",""reference_id"":""PNB9921"",""balance_after"":12300.50}"
+"PhonePe: Payment of Rs.1,200.00 to Zomato failed. Amount will be refunded to your bank account within 3-5 business days. Ref TXN881209.","{
+  ""result"": ""parsed(failed)"",
+  ""reason"": ""Transaction explicitly stated as failed with refund pending"",
+  ""txn_type"": ""payment"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""wallet"",
+  ""account_last4"": null,
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": ""TXN881209"",
+  ""balance_after"": null
+}"
+"PNB: A/c XX4429 debited Rs.1,250.00 on 12-Mar-24 via UPI to Kirana Store. Ref PNB9921. Bal Rs.45,200.00.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 1250.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4429"", ""counterparty"": ""Kirana Store"", ""date"": ""2024-03-12"", ""reference_id"": ""PNB9921"", ""balance_after"": 45200.0}"
+"IDFC FIRST Bank: Transaction of Rs.12,000.00 on Card XX8812 at Apple Store failed due to insufficient funds on 05-Dec-23. Ref IDFC771.","{""result"":""parsed(failed)"",""reason"":""Transaction failed due to insufficient funds"",""txn_type"":""failed"",""amount"":12000.0,""currency"":""INR"",""channel"":null,""account_last4"":""8812"",""counterparty"":""Apple Store"",""date"":""2023-12-05"",""reference_id"":""IDFC771"",""balance_after"":null}"
+"Yes Bank: Your A/c XX4412 is debited by Rs.450.00 on 12-Oct-23 for Annual Maintenance Charges. Ref YES99210. Bal Rs.12,400.00.","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""debit"",
+""amount"": 450.00,
+""currency"": ""INR"",
+""channel"": null,
+""account_last4"": ""4412"",
+""counterparty"": null,
+""date"": ""2023-10-12"",
+""reference_id"": ""YES99210"",
+""balance_after"": 12400.00
+}"
+"PNB: A/c XX4421 debited Rs.2,500.00 on 12-Mar-24 via UPI to Rajesh Stores. Ref PNB9921. Bal Rs.14,200.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""4421"",
+  ""counterparty"": ""Rajesh Stores"",
+  ""date"": ""2024-03-12"",
+  ""reference_id"": ""PNB9921"",
+  ""balance_after"": 14200.00
+}"
+"PhonePe: Rs.1,500.00 sent to 9876543210@ybl on 20-Dec-24. UPI Ref: 88776655. Bal Rs.9,800.00.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 1500.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": null, ""counterparty"": ""9876543210@ybl"", ""date"": ""2024-12-20"", ""reference_id"": ""88776655"", ""balance_after"": 9800.0}"
+"IDFC FIRST: Card XX6654 spent Rs.2,100.00 at Big Bazaar on 20-May-24. Avail limit Rs.47,900.00. Ref IDFC881.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 2100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""6654"",
+  ""counterparty"": ""Big Bazaar"",
+  ""date"": ""2024-05-20"",
+  ""reference_id"": ""IDFC881"",
+  ""balance_after"": null
+}"
+"Yes Bank: A/c XX3329 debited Rs.500.00 on 21-Oct-26 as SMS alert charge. Ref YES441. Avl Bal Rs.9,800.00. Not you? SMS HELP to 9XXXXXXXXX.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 500.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""3329"", ""counterparty"": null, ""date"": ""2026-10-21"", ""reference_id"": ""YES441"", ""balance_after"": 9800.0}"
+"Canara Bank: UPI payment of Rs.1,200.00 failed for A/c XX9911 on 18-Apr-24 to Milk Booth. Ref CAN7720. Tech error.","{""result"":""parsed(failed)"",""reason"":""Transaction failed due to tech error"",""txn_type"":""debit"",""amount"":1200.0,""currency"":""INR"",""channel"":""UPI"",""account_last4"":""9911"",""counterparty"":""Milk Booth"",""date"":""2024-04-18"",""reference_id"":""CAN7720"",""balance_after"":null}"
+"IDFC FIRST Bank: UPI debit of Rs.450.00 from A/c XX3322 on 22-May-24 to Zomato. Ref IDFC5591. Bal Rs.8,900.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""3322"",
+  ""counterparty"": ""Zomato"",
+  ""date"": ""2024-05-22"",
+  ""reference_id"": ""IDFC5591"",
+  ""balance_after"": 8900.00
+}"
+"Canara Bank: AutoPay Rs.599.00 debited from XX2291 on 01-Apr-24 for Netflix. Ref CAN7732. Bal Rs.8,900.00.","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""debit"",
+""amount"": 599.00,
+""currency"": ""INR"",
+""channel"": ""AutoPay"",
+""account_last4"": ""2291"",
+""counterparty"": ""Netflix"",
+""date"": ""2024-04-01"",
+""reference_id"": ""CAN7732"",
+""balance_after"": 8900.00
+}"
+"Bank of Baroda: A/c XX4412 credited Rs.25,000.00 on 18-Oct-26 by NEFT from Sunrise Foods Pvt Ltd. UTR BOB2610180055. Avl Bal Rs.48,200.00. Not you? Call 1800 XXX XXXX.","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""credit"",
+""amount"": 25000.00,
+""currency"": ""INR"",
+""channel"": ""NEFT"",
+""account_last4"": ""4412"",
+""counterparty"": ""Sunrise Foods Pvt Ltd"",
+""date"": ""2026-10-18"",
+""reference_id"": ""BOB2610180055"",
+""balance_after"": 48200.00
+}"
+"Canara Bank: A/c XX3341 balance is Rs.1,200.00. Please maintain the minimum average balance to avoid non-maintenance charges.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a minimum balance warning and informational alert, not a record of a specific financial transaction."",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3341"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 1200.00
+}"
+"PNB: Min balance warning. A/c XX3312 below Rs.1,000. Current bal Rs.450.00 on 18-Nov-24.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""Minimum balance warning message"",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": null,
+  ""date"": ""2024-11-18"",
+  ""reference_id"": null,
+  ""balance_after"": 450.00
+}"
+"Bank of Baroda: Rs.850.00 credited to A/c XX7788 on 05-Feb-24 from Suresh via UPI. Ref BOB3341. Bal Rs.22,100.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": ""7788"",
+  ""counterparty"": ""Suresh"",
+  ""date"": ""2024-02-05"",
+  ""reference_id"": ""BOB3341"",
+  ""balance_after"": 22100.00
+}"
+"PhonePe: Received Rs.1,200.00 from Sneha Gupta on 18-Jan. Ref TXN9918273. Your linked account XX1102 has been credited.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""credit"",
+  ""amount"": 1200.00,
+  ""currency"": ""INR"",
+  ""channel"": ""wallet"",
+  ""account_last4"": ""1102"",
+  ""counterparty"": ""Sneha Gupta"",
+  ""date"": null,
+  ""reference_id"": ""TXN9918273"",
+  ""balance_after"": null
+}"
+"IDFC First Bank: Your credit card XX8810 has a pending payment of Rs.5,600.00 due on 15-Nov. Please pay to avoid late fees.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a bill due reminder for a pending payment, not a record of a completed transaction."",
+  ""txn_type"": ""not_transaction"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8810"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Bank of Baroda: Rs.3,400.00 credited to A/c XX8812 on 15-Feb-24 from Rajesh Gupta via IMPS. Ref BOB5543. Bal Rs.12,800.00.","{
+""result"": ""parsed"",
+""reason"": null,
+""txn_type"": ""credit"",
+""amount"": 3400.00,
+""currency"": ""INR"",
+""channel"": ""IMPS"",
+""account_last4"": ""8812"",
+""counterparty"": ""Rajesh Gupta"",
+""date"": ""2024-02-15"",
+""reference_id"": ""BOB5543"",
+""balance_after"": 12800.00
+}"
+"PNB: A/c XX4492 debited Rs.1,250.00 on 26-JAN via UPI to Swiggy. Ref PNB9921. Bal Rs.45,300.00.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 1250.0, ""currency"": ""INR"", ""channel"": ""UPI"", ""account_last4"": ""4492"", ""counterparty"": ""Swiggy"", ""date"": null, ""reference_id"": ""PNB9921"", ""balance_after"": 45300.0}"
+"IDFC FIRST Bank Credit Card XX7741: Spent Rs.8,900.00 at Reliance Digital on 20-Oct-26. Available limit: Rs.41,100.00. Ref IDFC882. Not you? Call 1800-XXX-XXXX.","{""result"": ""parsed"", ""reason"": null, ""txn_type"": ""debit"", ""amount"": 8900.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""7741"", ""counterparty"": ""Reliance Digital"", ""date"": ""2026-10-20"", ""reference_id"": ""IDFC882"", ""balance_after"": null}"
+"Bank of Baroda: OTP 482910 for txn of Rs.5,000.00 on Card XX9921. Do not share. Valid 5 mins.","{""result"":""not_transaction"",""reason"":""OTP notification for a transaction, not a transaction confirmation"",""txn_type"":""not_transaction"",""amount"":null,""currency"":""INR"",""channel"":null,""account_last4"":""9921"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Bank of Baroda: Rs.4,500.00 debited from A/c XX9001 on 14-Feb-24 via NEFT to Global Tech Pvt Ltd. Ref BOB5521. Bal Rs.55,000.00.","{
+  ""result"": ""parsed"",
+  ""reason"": null,
+  ""txn_type"": ""debit"",
+  ""amount"": 4500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""NEFT"",
+  ""account_last4"": ""9001"",
+  ""counterparty"": ""Global Tech Pvt Ltd"",
+  ""date"": ""2024-02-14"",
+  ""reference_id"": ""BOB5521"",
+  ""balance_after"": 55000.00
+}"
