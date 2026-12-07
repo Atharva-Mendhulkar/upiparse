@@ -28,9 +28,10 @@ Frozen on `2026-12-05`. Do not modify `data/test.jsonl`, `data/dev.jsonl`, `mode
 | `results/test_final_v4_fixed_runA.jsonl` | `ee111366d0c4b3c27a49634f520625ac3909ea700beb849c11b3b77ef1dbd6e4` |
 | `results/risk_coverage.md` | `05f4f510ae02a24e7bae76f9265121ec85654c5fe44b0159bf1e70adcb79c24a` |
 
-## v2 Frozen Datasets (`v2-train-frozen`, `2026-12-07`)
+## v2 Frozen Datasets (`v2-train-frozen` & `v2-eval-frozen`, `2026-12-07`)
 
 | File | SHA-256 |
 |------|---------|
 | `data/train_v2_final.csv` | `4c87d37d95e15e3a1e7d8119895e39a367d8d2c9abfea174d681d1b741641c8d` |
-| `data/dev_new.jsonl` | `06171bfb41f7cbd22a87a0d559797732ce05e62ddbc590efaffc0d21efccd5c6` |
+| `data/dev_new.jsonl` | `44aeee9cc6eaf8425e749d9e573367f59a530da4d31ca9c0b7524b5f811cd5ea` |
+| `data/test_v2.jsonl` | `a828b13b4da0cf0570a072047dab9a5928dd9d0326585a10a69e0bdccdc672a4` |

@@ -25,6 +25,7 @@ Maximise record-level exact match on the dev set, with JSON schema validity of a
 | v4-fixed s101 (`c34b84a5-...`) | 2026-12-05 | 2,331 clean v4-fixed (seed 101) | `Qwen/Qwen3.5-2B` | none visible | 72.7% (dev) / 82.2% (test) | Replicate of `Run A` recipe (`win=0.6551`) for 3-seed variance only |
 | v4-fixed s202 (`1c877f7d-...`) | 2026-12-05 | 2,331 clean v4-fixed (seed 202) | `Qwen/Qwen3.5-2B` | none visible | 70.7% (dev) / 81.8% (test) | Replicate of `Run A` recipe (`win=0.6518`) for 3-seed variance only |
 | v2a (`a2223f04-...`) | 2026-12-05 | 2,331 `train_clean_v4_fixed_v2.csv` | `Qwen/Qwen3.5-2B` | none visible | **81.5%** (`dev_v2+dev2_v2`) | Label-normalized ablation of `Run A` recipe (`win=0.6777`, `+8.0%` vs `Run A`, `p=8.963e-06`) |
+| v2b (`7cad3c93-...`) | 2026-12-07 | 4,163 `train_v2_final.csv` | `Qwen/Qwen3.5-2B` | none visible | _Pending dev eval_ | `Run A` recipe on `v2-train-frozen` (`win=0.6899`) |
 
 ## Chosen Recipe
 

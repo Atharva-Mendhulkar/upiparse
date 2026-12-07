@@ -1,0 +1,709 @@
+enhanced_prompt,enhanced_completion
+"Jupiter: We noticed a transaction of ₹5,000.00 on your account ••1029 that is currently under clearing. It will reflect in your balance shortly.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is described as 'under clearing' and 'will reflect shortly', indicating a pending or competing amount rather than a finalized posted transaction."",
+  ""txn_type"": null,
+  ""amount"": 5000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1029"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+NETC FASTag: Your tag for vehicle KA01MN1234 has a low balance of ₹110.00. Please recharge to avoid blacklisting at toll plazas.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a low balance warning/alert and does not indicate a specific financial transaction occurred."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"IndusInd: A/c *8890 transfer Rs.4,400.00 uncertain. Duplicate entry found. Verify status.","{""result"": ""uncertain"", ""reason"": ""SMS explicitly states the transfer is uncertain due to a duplicate entry."", ""txn_type"": ""transfer"", ""amount"": 4400.00, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""8890"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Tata Capital: Foreclosure charge 4.5% + GST applicable on principal outstanding for Loan XX3321.,"{""result"": ""not_transaction"", ""reason"": ""The message is an informational notice about applicable foreclosure charges and does not indicate a completed transaction, debit, or credit event."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""3321"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"IndusInd Bank: Payment of Rs.12,400.00 to Amazon Pay is currently under clearing. Please allow 2-3 business days for confirmation. Ref: IND99210.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is described as 'under clearing' and pending confirmation, indicating a competing or hold amount rather than a finalized posted transaction."",
+  ""txn_type"": null,
+  ""amount"": 12400.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Amazon Pay"",
+  ""date"": null,
+  ""reference_id"": ""IND99210"",
+  ""balance_after"": null
+}"
+IndusInd Bank: Your account *4410 has been flagged for KYC update. Please upload documents at bit.ly/IndusKYC to avoid account freeze.,"{""result"": ""not_transaction"", ""reason"": ""The SMS is a KYC update notice and warning about potential account freeze, not a record of a financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""4410"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Bajaj Finserv: Your loan account XX1190 has a pending processing fee of Rs. 999.00. Please pay via the app to avoid overdue status.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a notice regarding a pending processing fee and a request to pay via the app to avoid overdue status. It does not confirm that a transaction has occurred, nor does it state a debit or credit has been processed yet."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1190"",
+  ""counterparty"": ""Bajaj Finserv"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+GPay: Refund of ₹780.00 initiated. Txn failed at ShopDEF. Credit in 3-5 days.,"{""result"":""parsed"",""reason"":""The message indicates a transaction failure ('Txn failed'), so it is categorized as a failed transaction. The amount is specified as ₹780.00."",""txn_type"":""failed"",""amount"":780.00,""currency"":""INR"",""channel"":""wallet"",""account_last4"":null,""counterparty"":""ShopDEF"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Jupiter: Transfer of ₹3,900.00 or ₹4,200.00 to sunil@okhdfc. Verify exact amount before sending.","{""result"": ""uncertain"", ""reason"": ""The SMS presents two competing amounts (₹3,900.00 or ₹4,200.00) and requests verification, indicating the transaction is not yet finalized or the exact value is ambiguous."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""sunil@okhdfc"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+NETC FASTag: Low balance alert for Vehicle MH02AB1234. Current balance INR 45. Recharge now to avoid penalty at plaza.,"{""result"": ""not_transaction"", ""reason"": ""The SMS is a low balance warning and recharge reminder, not a record of a completed debit or credit transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+IndusInd Bank: Your A/c *1102 is flagged for KYC update. Please upload documents at https://indusind-kyc.net to avoid account freeze.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a KYC update notice and does not describe a financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""1102"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Tata Capital: Your EMI amount for Loan AC 9921 is scheduled for debit on 12-NOV. Please maintain a balance of Rs.5,500.00.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a future EMI debit notice and a request to maintain balance, not a confirmation of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""9921"", ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Tata Capital: AMC of Rs.1,000 + GST will be deducted from limit on 13th month. Loan XX7710.","{""result"": ""not_transaction"", ""reason"": ""The message is an informational notice about a future Annual Maintenance Charge (AMC) deduction and mandate details, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""7710"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"IndusInd Bank: A/c *4921 transfer of Rs.12,500.00 is under clearing. Funds will be credited upon realization. Ref IND9921.","{""result"": ""uncertain"", ""reason"": ""The transaction is described as 'under clearing' and 'funds will be credited upon realization', indicating a pending or competing amount rather than a completed credit."", ""txn_type"": null, ""amount"": 12500.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""4921"", ""counterparty"": null, ""date"": null, ""reference_id"": ""IND9921"", ""balance_after"": null}"
+"slice: Payment of ₹3,200.00 to your slice account is under processing. This will reflect in your available limit once cleared.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a payment is 'under processing' and not yet cleared, representing a pending or competing amount rather than a finalized transaction."",
+  ""txn_type"": null,
+  ""amount"": 3200.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""slice"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Federal Bank: KYC update required for Acct XX7712. Click http://fed-bank-secure.com to avoid account freeze.,"{""result"": ""not_transaction"", ""reason"": ""The SMS is a KYC update notice and does not represent a financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""7712"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"IndusInd Bank: Suspicious login attempt detected. If not you, block card ending *8821 immediately via app.","{""result"":""not_transaction"",""reason"":""The message is a security alert regarding a suspicious login attempt and does not describe a completed financial transaction, fee, or balance update."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""8821"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+NETC FASTag: Payment hold. Vehicle GJ01UV8899. Toll Rs.85.00 pending. Recharge now.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a payment hold and a pending toll amount, which represents a competing or pending transaction rather than a finalized posting."",
+  ""txn_type"": null,
+  ""amount"": 85.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""GJ01UV8899"",
+  ""balance_after"": null
+}"
+"Jupiter: Transaction of ₹5,000 or ₹20,000 from A/c ••3041 to merchant@okaxis is pending verification. Please confirm the correct amount.","{""result"": ""uncertain"", ""reason"": ""The SMS indicates a transaction amount is pending verification with competing values (₹5,000 or ₹20,000), making the exact amount and status uncertain."", ""txn_type"": null, ""amount"": null, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""3041"", ""counterparty"": ""merchant@okaxis"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Hi Rohan, your pay-later bill of ₹5,420 is due today. Pay before midnight to avoid a late fee.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill due reminder and mandate notice, not a record of a completed financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Federal Bank: Use OTP 449102 for your transaction of INR 12,500.00 at Amazon.in. Valid for 10 mins. Do not share this with anyone.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is an OTP verification message for a transaction, not a confirmation of the transaction status, completion, or failure. It lacks details on whether the transaction was successful, declined, or pending, and does not provide a post-transaction balance or specific transaction ID."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Amazon.in"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"IndusInd Bank: Your A/c *9912 is currently below the required average monthly balance. To avoid a penalty of INR 500, please credit funds immediately.","{""result"":""not_transaction"",""reason"":""The message is a minimum balance warning and penalty notice, not a record of a specific transaction event."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""9912"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Jupiter Alert: Txn of ₹2,400 or ₹2,900 from A/c ••8821 to merchant Zomato is pending. Please verify amount.","{""result"": ""uncertain"", ""reason"": ""competing_amounts"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""8821"", ""counterparty"": ""Zomato"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Jupiter: Competing requests found. Send ₹500 or ₹600 to priya@paytm? Reply with exact amount to proceed.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates competing requests and asks for user confirmation before proceeding, meaning no transaction has been executed yet."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""priya@paytm"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fi Money: OTP 556789 for payment INR 22,000.00. Valid for 5 mins. Do not share.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is an OTP notification for a payment, not a confirmation of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"FedBank: A/c XX6612 credit INR 12,000.00 under clearing. Ref FDB5543. Funds by evening.","{""result"": ""uncertain"", ""reason"": ""Transaction is marked as 'under clearing' and funds are expected 'by evening', indicating a pending or competing amount rather than a finalized posting."", ""txn_type"": null, ""amount"": 12000.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""6612"", ""counterparty"": null, ""date"": null, ""reference_id"": ""FDB5543"", ""balance_after"": null}"
+NETC FASTag: Toll deduction of INR 65 failed due to low balance. Penalty notice issued. Recharge ASAP.,"{
+  ""result"": ""parsed(failed)"",
+  ""reason"": ""The SMS explicitly states the toll deduction failed due to low balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 65,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""NETC FASTag"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"FedBank: A/c XX9956 credit INR 6,500.00 under clearing. Ref FDB7765. Funds by 16:00.","{""result"": ""uncertain"", ""reason"": ""Transaction is marked as 'under clearing' and 'Funds by 16:00', indicating a pending or competing amount rather than a finalized posted transaction."", ""txn_type"": null, ""amount"": 6500.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""9956"", ""counterparty"": null, ""date"": null, ""reference_id"": ""FDB7765"", ""balance_after"": null}"
+"Bajaj Finserv: EMI of ₹4,500 for Loan XX1122 is due today. Arrange funds to avoid bounce charges.","{""result"": ""not_transaction"", ""reason"": ""The message is a payment due reminder and mandate notice, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Bajaj Finserv"", ""date"": null, ""reference_id"": ""XX1122"", ""balance_after"": null}"
+"Bajaj Finserv: EMI Due. Rs.6,300.00 for Loan XX4432. Debit date 22-Nov-24. Ensure balance.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a reminder notice about an upcoming EMI due date and does not confirm that a transaction has occurred or failed."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4432"",
+  ""counterparty"": ""Bajaj Finserv"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Tata Capital: Transfer of ₹4,500 or ₹5,000 from A/c ••8821 to merchant. Please verify amount.","{""result"":""uncertain"",""reason"":""The message requests verification of a transfer amount (either ₹4,500 or ₹5,000) rather than confirming a completed transaction, indicating a pending or ambiguous state."",""txn_type"":null,""amount"":null,""currency"":""INR"",""channel"":null,""account_last4"":""8821"",""counterparty"":""merchant"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Jupiter: ₹20,000 credited to A/c ••8821 on 02-Mar is under review. Funds are on hold pending chargeback resolution. Ref JUP9921.","{""result"": ""uncertain"", ""reason"": ""The SMS indicates funds are on hold pending chargeback resolution, which represents a competing or pending amount rather than a finalized transaction."", ""txn_type"": null, ""amount"": 20000, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""8821"", ""counterparty"": null, ""date"": null, ""reference_id"": ""JUP9921"", ""balance_after"": null}"
+Federal Bank: Warning: Your account XX9910 has been deactivated due to pending KYC. Visit the nearest branch or use the FedMobile app.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a KYC compliance warning regarding account deactivation and does not describe a financial transaction, balance update, or fee debit."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""9910"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Tata Capital: Reminder! Your EMI of Rs. 7,200 for Loan AC XX4412 is due on 12-OCT. Please ensure sufficient funds to avoid bounce charges.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a payment due reminder and mandate notice, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""4412"", ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Federal Bank: A/c XX8812: The mandate for EMI of INR 3,100.00 is registered. This amount will be debited on the 7th of every month.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a mandate registration notice and does not indicate an actual transaction has occurred yet."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8812"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Tata Capital: EMI of Rs.9,200 for Loan XX3321 is pending confirmation. Payment initiated but not yet debited. Ref TAT882.","{""result"": ""uncertain"", ""reason"": ""The SMS indicates a payment has been initiated but is not yet debited, representing a pending or competing amount rather than a confirmed transaction."", ""txn_type"": null, ""amount"": 9200, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""3321"", ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": ""TAT882"", ""balance_after"": null}"
+"Tata Capital: Your EMI Rs. 6,200 is due today for A/c XX5543. Pay immediately to maintain credit score.","{""result"": ""not_transaction"", ""reason"": ""The message is a payment due reminder and mandate notice, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""5543"", ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Tata Capital: EMI of Rs.8,200.00 for Loan XX1123 is due on 28th. Auto-debit mandate active. Ensure sufficient balance.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a payment due reminder and mandate notice, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": ""XX1123"", ""balance_after"": null}"
+NETC FASTag: Low balance alert. Wallet XX4455 has ₹40 only. Recharge now to avoid penalty at plaza.,"{""result"":""parsed(balance_alert)"",""reason"":""The message is a low balance warning for a FASTag wallet, which qualifies as a balance alert. No specific transaction amount, date, or reference ID is provided."",""txn_type"":""balance_alert"",""amount"":null,""currency"":null,""channel"":null,""account_last4"":""4455"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":40}"
+NETC FASTag: Low balance warning. Vehicle AP01ST6677. Balance INR 25. Recharge immediately.,"{
+""result"": ""not_transaction"",
+""reason"": ""The SMS is a low balance warning and recharge reminder, not a record of a specific financial transaction."",
+""txn_type"": null,
+""amount"": null,
+""currency"": null,
+""channel"": null,
+""account_last4"": null,
+""counterparty"": null,
+""date"": null,
+""reference_id"": null,
+""balance_after"": null
+}"
+Bajaj Finserv: Pre-EMI interest of Rs.450.00 debited. Main EMI starts next month. Ref BF8821.,"{
+  ""result"": ""parsed"",
+  ""reason"": ""The SMS explicitly states a debit of Rs.450.00 for pre-EMI interest with a specific reference ID, indicating a completed fee transaction."",
+  ""txn_type"": ""debit"",
+  ""amount"": 450.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Bajaj Finserv"",
+  ""date"": null,
+  ""reference_id"": ""BF8821"",
+  ""balance_after"": null
+}"
+"FedBank: Min balance breach. Acct XX7745 charged INR 250. Current bal INR 4,750. Maintain 5k.","{
+  ""result"": ""parsed"",
+  ""reason"": ""The SMS indicates a specific fee debit of INR 250 due to a minimum balance breach, with a resulting balance provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": 250,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""7745"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 4750
+}"
+"IndusInd Bank: Mandate debit of ₹3,300 scheduled today for A/c XX7788. Ensure sufficient balance.","{""result"": ""not_transaction"", ""reason"": ""The message is a mandate notice regarding a scheduled debit, not a confirmation of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""7788"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Jupiter: Transfer to anita@okicici of ₹5,100.00 pending. OTP verification needed.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""Transaction is marked as pending and requires OTP verification, indicating the transfer is not yet finalized."",
+  ""txn_type"": null,
+  ""amount"": 5100.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""anita@okicici"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"slice: Your bill for the month ending 30-SEP is ₹4,120.00. Please pay by 05-OCT to avoid late fees and impact on your credit score.","{""result"":""not_transaction"",""reason"":""The message is a bill due notice and payment reminder, not a record of a completed financial transaction."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Jupiter: Outgoing transfer ₹8,300.00 from A/c ••1123 on hold. Security check required.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is explicitly marked as 'on hold' and requires a security check, indicating it is a competing or pending amount rather than a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": 8300.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""1123"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Simpl Alert: Your BNPL bill of ₹2,150 is due today. Pay now to avoid late fees on A/c XX9921.","{""result"": ""not_transaction"", ""reason"": ""The message is a payment due reminder for a BNPL bill, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""9921"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Simpl: Reminder: Pay ₹2,850.00 by 29th. Late fees apply. Pay now to maintain account.","{""result"":""not_transaction"",""reason"":""The message is a payment reminder and due date notice, not a confirmation of a completed transaction."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+Tata Capital: Late payment charge 2% per month applied on overdue EMI for Loan XX4455.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is an informational notice about late payment charges and policy, not a record of a specific transaction with an amount or date."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4455"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"IndusInd Bank: IMPS transfer of Rs.7,500.00 failed. Beneficiary bank down. Try again later.","{""result"":""parsed(failed)"",""reason"":""The SMS explicitly states that the IMPS transfer failed due to the beneficiary bank being down."",""txn_type"":""transfer"",""amount"":7500.0,""currency"":""INR"",""channel"":""IMPS"",""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"slice: Payment of ₹3,800 for your monthly bill is due today. Due date crossed will attract penalty.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill due reminder and not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Simpl: Your total outstanding of ₹1,850.00 is due today. Pay now to continue using your 1-tap checkout. Link: simpl.co/pay","{""result"":""not_transaction"",""reason"":""The message is a bill due reminder and payment request, not a record of a completed transaction."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":""Simpl"",""date"":null,""reference_id"":null,""balance_after"":null}"
+Federal Bank Alert: Acct XX8821 balance below min limit. INR 250 penalty applies soon. Maintain INR 5k to avoid charges.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a minimum balance warning and notice of a potential future penalty, not a record of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""8821"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+GPay: Refund of ₹560.00 initiated. Txn failed at MartXYZ. Credit in 3-5 days.,"{
+  ""result"": ""parsed(failed)"",
+  ""reason"": ""The SMS explicitly states 'Txn failed', indicating a failed transaction status despite the mention of a refund initiation."",
+  ""txn_type"": ""refund"",
+  ""amount"": 560.00,
+  ""currency"": ""INR"",
+  ""channel"": ""wallet"",
+  ""account_last4"": null,
+  ""counterparty"": ""MartXYZ"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter Alert: Due to an unsolicited credit transaction, ₹20,000 from your balance is on hold. Respond to inchargeback@jupiter.money to resolve.","{""result"": ""not_transaction"", ""reason"": ""The SMS indicates a hold placed on funds due to an unsolicited credit transaction and requests user action via email. It does not represent a completed debit, credit, or fee transaction, but rather a status update regarding restricted funds."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Tata Capital: Your EMI Rs.15,000 for Loan XX9921 is pending confirmation. Please verify.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a notice regarding a pending EMI confirmation and does not represent a completed financial transaction with a specific amount debited or credited."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": ""XX9921"", ""balance_after"": null}"
+"Federal Bank: OTP 5592 for transaction of INR 15,400.00. Do not share this code. Valid for 5 mins only.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is an OTP notification for a potential transaction, not a confirmation of a completed transaction. Per instructions, OTP messages are classified as not_transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter: Transaction of ₹2,100.00 to RentHome is incomplete. Please check your internet connection and retry the payment.","{""result"":""uncertain"",""reason"":""The SMS indicates a transaction attempt that is incomplete due to a connection issue, representing a pending or competing state rather than a confirmed success or explicit failure declaration."",""txn_type"":null,""amount"":2100.0,""currency"":""INR"",""channel"":null,""account_last4"":null,""counterparty"":""RentHome"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Google Pay: Transaction of ₹1,500.00 to sharma@upi is on hold due to a technical glitch at the receiver's bank. Ref GPay7721.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is explicitly stated to be 'on hold' due to a technical glitch, indicating the status is pending or competing and not yet finalized."",
+  ""txn_type"": null,
+  ""amount"": 1500.00,
+  ""currency"": ""INR"",
+  ""channel"": ""UPI"",
+  ""account_last4"": null,
+  ""counterparty"": ""sharma@upi"",
+  ""date"": null,
+  ""reference_id"": ""GPay7721"",
+  ""balance_after"": null
+}"
+"GPay: Payment pending. Merchant sent ₹1,800.00 and ₹1,950.00 requests. Confirm correct bill.","{""result"": ""uncertain"", ""reason"": ""Payment pending with multiple competing amount requests requiring confirmation"", ""txn_type"": null, ""amount"": null, ""currency"": ""INR"", ""channel"": null, ""account_last4"": null, ""counterparty"": ""Merchant"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Federal Bank Alert: Acct XX8821 balance is below minimum required INR 5,000. INR 300 penalty may apply immediately. Maintain balance to avoid charges.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a minimum balance warning and notice of potential penalty, not a confirmed transaction or fee debit."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""8821"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Fi Money: Transaction of ₹4,000.00 from A/c ••8812 to Zomato is on hold due to a security check. It will be processed shortly.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is explicitly stated as 'on hold' and pending a security check, meaning the final status is not yet confirmed."",
+  ""txn_type"": null,
+  ""amount"": 4000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""8812"",
+  ""counterparty"": ""Zomato"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter: Transfer of ₹800.00 or ₹1,200.00 from A/c ••7721 to amit@okicici. Amount unclear. Please verify details.","{""result"":""uncertain"",""reason"":""Competing amounts stated and explicit uncertainty noted in SMS"",""txn_type"":""transfer"",""amount"":null,""currency"":""INR"",""channel"":null,""account_last4"":""7721"",""counterparty"":""amit@okicici"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"Simpl Reminder: Pay-later amount ₹1,250 due in 5 days on 12-Aug-2025 for user Amit. Avoid late fees. Ref SIM8821.","{""result"": ""not_transaction"", ""reason"": ""The message is a payment due reminder and mandate notice, not a record of an actual transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Bajaj Finserv: Reminder: Your EMI of Rs.6,200.00 for Loan XX4412 is due on 05-OCT. Ensure sufficient funds in your registered bank account.","{
+""result"": ""not_transaction"",
+""reason"": ""The SMS is a reminder notice about an upcoming EMI due date and does not indicate that a transaction has occurred, failed, or is pending. It lacks explicit confirmation of fund movement."",
+""txn_type"": null,
+""amount"": null,
+""currency"": null,
+""channel"": null,
+""account_last4"": ""4412"",
+""counterparty"": ""Bajaj Finserv"",
+""date"": null,
+""reference_id"": null,
+""balance_after"": null
+}"
+"Fi Money: Alert! A payment of ₹800.00 or ₹1,200.00 to swiggy@okaxis is being processed. Please confirm the exact amount in the app.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a payment is being processed with two possible amounts (₹800.00 or ₹1,200.00) and requests user confirmation, meaning the final transaction amount is not yet determined or settled."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""swiggy@okaxis"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fi Money: Balance alert. Acct XX9923 has INR 1,500. Min req INR 3000. Fee warning issued.","{
+  ""result"": ""parsed"",
+  ""reason"": ""Message contains a balance alert with an explicit amount and account identifier, despite the min-balance warning."",
+  ""txn_type"": ""balance_alert"",
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9923"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": 1500
+}"
+GPay: Transaction failed for ₹990.00 to ShopKart. Amount will be refunded to source account within 5-7 working days.,"{""result"": ""parsed"", ""reason"": ""Transaction explicitly stated as failed with refund notice"", ""txn_type"": ""failed"", ""amount"": 990.0, ""currency"": ""INR"", ""channel"": ""wallet"", ""account_last4"": null, ""counterparty"": ""ShopKart"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+NETC FASTag: Vehicle MH12AB5678: Your tag balance is ₹85.00. Minimum recharge required is ₹200.00 to reactivate your FASTag.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a balance alert and a warning about minimum recharge required to reactivate the FASTag, not a record of a completed financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Google Pay: Payment of ₹2,400.00 to Zomato is pending confirmation from the bank. We will notify you once the status is updated. Ref GPay99102.","{
+""result"": ""uncertain"",
+""reason"": ""The transaction is explicitly stated as pending confirmation, which classifies it as an uncertain or competing amount rather than a completed transaction."",
+""txn_type"": null,
+""amount"": 2400.00,
+""currency"": ""INR"",
+""channel"": null,
+""account_last4"": null,
+""counterparty"": ""Zomato"",
+""date"": null,
+""reference_id"": ""GPay99102"",
+""balance_after"": null
+}"
+"Jupiter: We noticed a payment of ₹1,200.00 or ₹1,300.00 initiated to amit@okaxis. Please confirm the exact amount in the app.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a payment with conflicting or unconfirmed amounts ('₹1,200.00 or ₹1,300.00') and requests user confirmation, meaning the transaction status and exact value are not yet finalized."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""amit@okaxis"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Slice: Payment due. Bill ₹1,600.00. Pay by 22nd to avoid penalty. Use app for payment.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill payment reminder and due date notice, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Simpl: Your BNPL bill of Rs.2,400 is due on 28-Jan. Pay now to avoid late fees and impact on credit score. Login to app to pay.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a bill due reminder and not a record of a completed financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Simpl"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Jupiter: Your UPI limit is reduced to ₹5,000 for 48hrs due to device change. Pending transfer of ₹20,000 is on hold.","{""result"":""not_transaction"",""reason"":""The message is a notification about a reduced UPI limit and a pending hold on funds, not a completed transaction entry with a specific date, counterparty, or reference ID."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Simpl: Payment pending for order #9921. Amount ₹1,550.00 held until delivery confirmation. Check app for status.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a pending payment hold rather than a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": 1550.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""9921"",
+  ""balance_after"": null
+}"
+Federal Bank: Your A/c XX9012 is below the required average monthly balance. Please deposit funds to avoid a penalty fee of INR 250.,"{
+""result"": ""not_transaction"",
+""reason"": ""The SMS is a warning about minimum balance requirements and a potential future penalty, not a record of an actual transaction occurring."",
+""txn_type"": null,
+""amount"": null,
+""currency"": null,
+""channel"": null,
+""account_last4"": ""9012"",
+""counterparty"": null,
+""date"": null,
+""reference_id"": null,
+""balance_after"": null
+}"
+"IndusInd Bank: Cheque *4421 for Rs.12,000.00 deposited. Status: Under Clearing. Expected credit date not available.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is a cheque deposit currently under clearing, meaning the funds are pending and not yet credited to the account balance. Per instructions, holds or pending amounts are classified as uncertain."",
+  ""txn_type"": ""credit"",
+  ""amount"": 12000.00,
+  ""currency"": ""INR"",
+  ""channel"": ""cheque"",
+  ""account_last4"": ""4421"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter Alert: Transfer of ₹20,000 to friend@oksbi is under clearing. Funds will be released upon confirmation. Ref IND7732.","{""result"":""uncertain"",""reason"":""The SMS indicates funds are 'under clearing' and 'on hold', representing a pending or competing amount rather than a finalized transaction."",""txn_type"":null,""amount"":20000,""currency"":""INR"",""channel"":null,""account_last4"":null,""counterparty"":""friend@oksbi"",""date"":null,""reference_id"":""IND7732"",""balance_after"":null}"
+Federal Bank: Minimum balance warning. A/c XX3321 is below limit. Penalty of ₹500 may apply today.,"{""result"": ""not_transaction"", ""reason"": ""The message is a minimum balance warning and potential penalty notice, not a confirmed transaction record."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""3321"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Tata Capital: Your request to change the EMI date for Loan XX8821 is under process. No payment is due for the current cycle.,"{""result"":""not_transaction"",""reason"":""The message is a status update regarding an EMI date change request and a notice that no payment is due; it does not report a completed financial transaction, balance, or fee."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""8821"",""counterparty"":""Tata Capital"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"slice: Bill due tomorrow! Pay ₹2,100.00 for BNPL account ending 4421 to avoid late fees and service interruption.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a bill due reminder and payment instruction, not a record of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4421"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+GPay: Request money from Rahul for ₹350.00? Or split bill of ₹700.00? Select action to continue.,"{""result"":""not_transaction"",""reason"":""The SMS is a prompt to select an action (request money or split bill) and does not confirm that a transaction has occurred."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"slice: Payment of ₹2,000.00 received but is under verification. Your available limit will be updated once processed.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is explicitly stated as 'under verification' and pending, meaning the amount has not been finally settled or posted to the account yet."",
+  ""txn_type"": null,
+  ""amount"": 2000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter Notice: Unsolicited credit of ₹20,000 detected. Amount held. Salary credit of ₹8,000 also blocked. Contact support immediately.","{""result"": ""not_transaction"", ""reason"": ""The input describes a hold placed on funds due to an unsolicited credit and a blocked salary credit, which represents a pending or competing amount rather than a completed transaction. Per the rules, holds and pending amounts are classified as uncertain/not_transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Jupiter Fi: Reminder! Your Simpl bill amounting to ₹1,200 is due today. Please pay before 11:59 PM.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill due reminder and mandate notice, not a record of an actual transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Simpl"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"IndusInd Bank: Your request to transfer Rs.25,000.00 to A/c *9910 is currently being processed. Ref: IND7721. Status: Pending.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction status is explicitly stated as 'Pending' and 'currently being processed', indicating a competing or hold amount rather than a finalized debit or credit."",
+  ""txn_type"": null,
+  ""amount"": 25000.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": ""9910"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": ""IND7721"",
+  ""balance_after"": null
+}"
+"Tata Capital: Mandate for EMI of Rs.4,100.00 for Loan XX1029 has been successfully registered. Next debit date: 15-DEC.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a mandate registration notice and not a record of an actual financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": ""XX1029"", ""balance_after"": null}"
+"Fi Money: Min balance warning. Acct XX3345 has INR 1,100. Required INR 2500. Charges apply.","{""result"":""not_transaction"",""reason"":""The message is a minimum balance warning and notice of potential charges, not a record of a completed transaction."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""3345"",""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Slice: Bill due alert. Pay ₹1,750.00 before 05th. Avoid late fees and credit impact.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a bill due alert and reminder to pay, not a record of an actual transaction occurring."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Bajaj Finserv: Mandate registered for Loan A/c XX9910 EMI Rs.6,500.00. Next debit scheduled for 12-Oct-24. No action needed.","{""result"": ""not_transaction"", ""reason"": ""The SMS is a mandate registration notice and future debit schedule, not a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""9910"", ""counterparty"": ""Bajaj Finserv"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"slice: Your bill of ₹2,450.00 is due in 2 days. Pay now to avoid late fees and impact on your credit score. Visit app to pay.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill due reminder and does not indicate a completed financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Jupiter: A payment of ₹900.00 to rahul@okaxis is pending. We are awaiting confirmation from the beneficiary bank.,"{""result"":""uncertain"",""reason"":""The SMS indicates a pending payment awaiting confirmation, which falls under the rule for holds/pending/competing amounts."",""txn_type"":null,""amount"":900.0,""currency"":""INR"",""channel"":null,""account_last4"":null,""counterparty"":""rahul@okaxis"",""date"":null,""reference_id"":null,""balance_after"":null}"
+"slice Alert: Hi Rohan, your pay-later bill of ₹5,420 is due on 05-Jun-2026. Pay early to keep your credit profile healthy. Ref SLX992.","{""result"": ""not_transaction"", ""reason"": ""The message is a bill due date reminder for a pay-later service, not a record of a completed financial transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": ""SLX992"", ""balance_after"": null}"
+Tata Capital: NACH mandate rejection charge Rs.550 + GST debited from A/c ••3041. Ref TC8812.,"{""result"": ""parsed(debit)"", ""reason"": ""The SMS explicitly states a debit of a mandate rejection charge from the account."", ""txn_type"": ""debit"", ""amount"": 550, ""currency"": ""INR"", ""channel"": ""NACH"", ""account_last4"": ""3041"", ""counterparty"": ""Tata Capital"", ""date"": null, ""reference_id"": ""TC8812"", ""balance_after"": null}"
+NETC FASTag: Toll payment of ₹120.00 at Jaipur Toll failed due to insufficient balance. Please recharge your FASTag account immediately.,"{
+  ""result"": ""parsed(failed)"",
+  ""reason"": ""The SMS indicates a failed toll payment transaction due to insufficient balance."",
+  ""txn_type"": ""debit"",
+  ""amount"": 120.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Jaipur Toll"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fi Money: A/c ••4412: Your balance is INR 1,200.00, which is below the minimum requirement. A fee of ₹100 may be debited on the next cycle.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a minimum balance warning and a notice about a potential future fee, not a record of a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""4412"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+NETC FASTag: Low Balance Alert! Your tag linked to vehicle KA01MJ1234 has a balance of ₹142.00. Please recharge to avoid blacklisting.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is a low balance alert and warning to recharge, not a record of a specific financial transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+NETC FASTag: Recharge of INR 500 received. Balance updated but tag status shows 'Under Verification' at toll.,"{""result"": ""parsed"", ""reason"": ""FASTag recharge of INR 500 confirmed as received; balance updated although tag status is under verification"", ""txn_type"": ""credit"", ""amount"": 500, ""currency"": ""INR"", ""channel"": null, ""account_last4"": null, ""counterparty"": ""NETC FASTag"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+GPay: Payment of ₹450.00 to Merchant XYZ is pending confirmation. Please verify OTP 8821 to complete transaction.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS indicates a pending payment requiring OTP verification, which classifies as a hold or competing amount rather than a completed transaction."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Jupiter: Transfer of ₹1,200.00 or ₹1,500.00 from A/c ••3041 to rahul@okaxis. Amount mismatch detected. Please verify transaction details.","{""result"": ""uncertain"", ""reason"": ""The SMS indicates an amount mismatch and requests verification, implying the transaction is pending, on hold, or competing rather than definitively completed or failed."", ""txn_type"": null, ""amount"": null, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""3041"", ""counterparty"": ""rahul@okaxis"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Google Pay: Transaction of ₹500.00 to merchant 'Coffee House' is incomplete. The amount may be debited and refunded within 48 hours.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is marked as incomplete with a pending hold status, indicating the amount may be debited and refunded, so the final outcome is uncertain."",
+  ""txn_type"": null,
+  ""amount"": 500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""Coffee House"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+Google Pay: Bill due today for ₹990. Pay via UPI before midnight to avoid late fee on merchant invoice.,"{""result"": ""not_transaction"", ""reason"": ""The message is a bill due reminder and not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Simpl: Your total outstanding of ₹1,120.00 is due today. Avoid late charges by clearing your dues now via the Simpl app.","{""result"":""not_transaction"",""reason"":""The SMS is a bill due reminder and mandate notice, not a transaction record."",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Bajaj Finserv: Mandate registered for Loan A/c XX7710 EMI Rs.4,850.00. Next debit scheduled for 05-Sep-24. Ensure sufficient funds.","{""result"": ""not_transaction"", ""reason"": ""The message is a mandate registration notice and advance notification for a future EMI debit, not a record of a completed transaction."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""7710"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Tata Capital: Part prepayment charge 2.5% applicable on amount over 25% of principal for Loan XX6654.,"{""result"": ""not_transaction"", ""reason"": ""The message is an informational notice explaining the part prepayment charge policy and does not report a specific transaction event, debit, or credit."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""6654"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"FedBank Alert: Acct XX4812 balance is below minimum. INR 300 penalty may apply. Maintain INR 5,000.","{""result"": ""not_transaction"", ""reason"": ""minimum_balance_warning"", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": ""4812"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+"Federal Bank: OTP 449201 for txn of INR 15,000.00 at Myntra. Do not share this OTP with anyone. Valid for 10 mins.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The SMS is an OTP notification for a transaction, not a confirmation of the transaction status itself."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Slice: Payment of Rs.1,800 for order #SL992 is on hold due to bank response pending. Amount not yet deducted. Check status in app.","{""result"": ""uncertain"", ""reason"": ""The SMS indicates the payment is on hold and the amount has not yet been deducted, representing a pending or competing amount rather than a completed transaction."", ""txn_type"": null, ""amount"": 1800, ""currency"": ""INR"", ""channel"": null, ""account_last4"": null, ""counterparty"": null, ""date"": null, ""reference_id"": ""SL992"", ""balance_after"": null}"
+"IndusInd Bank: Your transfer of Rs. 15,000 to AC *1102 is pending. The funds will be credited after the clearing house settles the txn.","{""result"": ""uncertain"", ""reason"": ""The transaction is explicitly stated as 'pending' and awaiting clearing house settlement, which classifies it as a competing or hold amount rather than a finalized transaction."", ""txn_type"": null, ""amount"": 15000, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""1102"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Google Pay: OTP 849201 for UPI payment of Rs.550 to Merchant Store. Valid for 5 mins. DO NOT share with anyone. -GPay,"{""result"": ""not_transaction"", ""reason"": ""The SMS is an OTP authentication message for a UPI payment, not a confirmation of a completed transaction. Per guidelines, OTP messages are classified as non-transactional notifications."", ""txn_type"": null, ""amount"": null, ""currency"": null, ""channel"": null, ""account_last4"": null, ""counterparty"": ""Merchant Store"", ""date"": null, ""reference_id"": null, ""balance_after"": null}"
+Google Pay: Your payment of ₹850.00 to Swiggy is pending. We are waiting for the bank to confirm the transaction. Check GPay for status.,"{
+  ""result"": ""uncertain"",
+  ""reason"": ""The transaction is explicitly marked as pending and awaiting bank confirmation, indicating the final status is not yet determined."",
+  ""txn_type"": null,
+  ""amount"": 850.00,
+  ""currency"": ""INR"",
+  ""channel"": ""wallet"",
+  ""account_last4"": null,
+  ""counterparty"": ""Swiggy"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+IndusInd: Transaction incomplete. A/c *3356 debit Rs... system glitch. Check app for update.,"{
+  ""result"": ""parsed(failed)"",
+  ""reason"": ""The SMS explicitly states 'Transaction incomplete' and cites a 'system glitch', indicating a failed transaction attempt. No specific amount, date, or counterparty is provided."",
+  ""txn_type"": ""debit"",
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3356"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+NETC FASTag: Low balance warning for Vehicle MH02AB1234. Recharge now to avoid penalty at next plaza. Current bal: INR 40.,"{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a low balance warning and does not represent a specific financial transaction event."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"IndusInd Bank: A/c *3921 transfer of Rs.4,500.00 is under clearing. Ref IND8821.","{""result"":""uncertain"",""reason"":""hold_or_pending"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":null,""counterparty"":null,""date"":null,""reference_id"":null,""balance_after"":null}"
+"Tata Capital: A/c *7710 transfer of Rs.8,200.00 is under clearing. Ref TC4455.","{""result"":""uncertain"",""reason"":""The SMS indicates a transfer amount is 'under clearing', which represents a pending or competing amount rather than a completed transaction."",""txn_type"":null,""amount"":8200.00,""currency"":""INR"",""channel"":null,""account_last4"":""7710"",""counterparty"":""Tata Capital"",""date"":null,""reference_id"":""TC4455"",""balance_after"":null}"
+"Fi Money Alert: Your account XX3312 has insufficient funds for upcoming SIP of INR 2,000. Please deposit immediately.","{
+  ""result"": ""not_transaction"",
+  ""reason"": ""The message is a warning about insufficient funds for an upcoming SIP and does not confirm that a transaction has occurred, failed, or been declined yet."",
+  ""txn_type"": null,
+  ""amount"": null,
+  ""currency"": null,
+  ""channel"": null,
+  ""account_last4"": ""3312"",
+  ""counterparty"": null,
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Federal Bank: Alert! Your A/c XX4001 has been debited INR 150.00 towards Annual Maintenance Charges. Bal: INR 12,400.00.","{""result"": ""parsed"", ""reason"": ""The SMS indicates a successful debit transaction for Annual Maintenance Charges with a specific amount and resulting balance."", ""txn_type"": ""debit"", ""amount"": 150.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""4001"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": 12400.0}"
+"IndusInd Bank Alert: A/c *3921 transfer of Rs.4,500.00 is under clearing. Ref IND8821.","{""result"":""uncertain"",""reason"":""hold_or_pending"",""txn_type"":null,""amount"":null,""currency"":null,""channel"":null,""account_last4"":""3921"",""counterparty"":null,""date"":null,""reference_id"":""IND8821"",""balance_after"":null}"
+"Fi Money: A transfer of ₹2,500.00 to a new contact is pending confirmation. Please verify the recipient's details in the app.","{
+  ""result"": ""uncertain"",
+  ""reason"": ""The SMS indicates a transfer is pending confirmation and not yet completed, representing a competing or hold amount rather than a finalized transaction."",
+  ""txn_type"": null,
+  ""amount"": 2500.00,
+  ""currency"": ""INR"",
+  ""channel"": null,
+  ""account_last4"": null,
+  ""counterparty"": ""a new contact"",
+  ""date"": null,
+  ""reference_id"": null,
+  ""balance_after"": null
+}"
+"Fi Money: A/c ••9912 debit of INR 150.00 as GST charges for card usage. Available balance INR 2,300.00. Not you? Call us.","{""result"": ""parsed"", ""reason"": ""The SMS indicates a successful debit transaction for GST charges with a specific amount and updated available balance."", ""txn_type"": ""debit"", ""amount"": 150.0, ""currency"": ""INR"", ""channel"": null, ""account_last4"": ""9912"", ""counterparty"": null, ""date"": null, ""reference_id"": null, ""balance_after"": 2300.0}"

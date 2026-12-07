@@ -58,3 +58,9 @@ All data is synthetic. No real personal or financial information.
 ## Licence
 
 CC BY 4.0 _(placeholder — to be confirmed by me that no source material or platform terms carry restrictive conditions)_.
+
+## v2 Benchmark (`data/test_v2.jsonl`, `500` rows, 7 held-out families)
+
+- **Composition:** `276` Adaption-generated (`216` `adaption_invent` + `60` `adaption_expand`) + `224` `author_approximation` (`168` `template` + `56` `hand_authored`) across 7 held-out families (`federal_bank_sms`, `indusind_bank_sms`, `gpay_app_notif`, `fastag_toll`, `emi_loan_alert`, `slice_simpl_bnpl`, `jupiter_fi_neobank`), `384` `en`, `88` `hi`, `28` `hinglish`.
+- **Shared-author caveat:** The `224` `template` / `hand_authored` rows in `test_v2.jsonl` are `author_approximation` (never real SMS) and **share an author with the training templates**.
+- **Reporting rule:** `test_v2.jsonl` results must always be reported broken down by `source` (`template`/`hand_authored`, `adaption_generated`, `real`) and by `family`, never only pooled.
