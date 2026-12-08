@@ -34,3 +34,4 @@ date,step,tool,credits_before,credits_used,credits_after,notes
 2026-12-07,v2 test_v2 held-out (Invent 420 + Expand 70),Invent + Expand,825.8,42.7 (est 420x0.10 + 70x0.01; verify on dashboard),783.1,Datasets 68065988 (test_heldout_420: 391/420 clean) + test_v2_expand_hi_70.
 2026-12-07,v2b AutoScientist (1 iter on train_v2_final),AutoScientist,783.1,none visible (unverified on dashboard),783.1,Exp ID 7cad3c93-886e-4a3e-a4da-f95e3e7c4fd7 (4163 rows on b18084f7; succeeded win=0.6899).
 2026-12-07,v2 Abstention Imbalance Fix (Invent 100 dev_new + 120 test_v2),Invent a Dataset,783.1,22.0 (est 220x0.10; verify on dashboard),761.1,Datasets e9ab0c15 (dev_new_abst_100: 98/100) + 5aa691fd (test_v2_abst_120: 119/120).
+2026-12-07,v2b_s101 & v2b_s202 AutoScientist (1 iter each),AutoScientist,761.1,none visible (unverified on dashboard),761.1,Exp IDs d4b0b295 (s101: win=0.7005) & 89b30426 (s202: win=0.7462) on train_v2_final.csv replicates.

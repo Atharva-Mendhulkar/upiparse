@@ -1,0 +1,31 @@
+row_idx,field,gold,regex,language,source,message
+3,txn_type,debit,balance_alert,en,template,"Jupiter: ₹1,172.00 sent to dmart@okaxis from your Federal Bank A/c ••1940 on 09-Jul-24. UTR REF410238. Updated balance: ₹16,340.00."
+5,txn_type,debit,balance_alert,en,adaption_invent,"Jupiter: INR 250.00 sent to Priya via UPI on 03-Mar-24. Current balance: INR 8,450.00. Ref JUP772819."
+7,txn_type,debit,balance_alert,hinglish,hand_authored,"Jupiter: A/c ••8812 se blinkit@okaxis ko ₹2,048.00 bheja on 09-Jul-24. UTR REF410442. Updated balance: ₹20,060.00."
+10,txn_type,mandate,debit,en,template,"Tata Capital: EMI of Rs. 1,464.00 for Loan A/c XX8812 on 09-Jul-24 has been debited via NACH. Ref NACHREF410306."
+20,result,parsed,not_transaction,en,adaption_invent,"Tata Capital: EMI of Rs. 12,400.00 for Loan A/c XX1109 due on 01-Feb-2024 debited via NACH. Ref NACH229100."
+26,txn_type,debit,balance_alert,hinglish,hand_authored,"Jupiter: A/c ••4812 se zomato@okaxis ko ₹1,902.00 bheja on 18-May-24. UTR REF410408. Updated balance: ₹19,440.00."
+28,result,parsed,not_transaction,en,adaption_invent,"Bajaj Finserv: EMI of Rs. 12,400.00 for Loan A/c XX4490 due on 10-Oct-24 debited via NACH. Ref NACH992811. Outstanding principal: INR 1,45,000."
+32,txn_type,credit,balance_alert,en,adaption_invent,NETC FASTag: Recharge of INR 500.00 received for MH01AB9988. Updated balance INR 545.00. Ref FTRch99210.
+42,result,not_transaction,parsed,en,adaption_invent,"Tata Capital: EMI mandate registration successful for Loan XX3321. First debit of Rs. 8,900.00 will occur on 05-Aug-24 via NACH."
+42,amount,,8900.0,en,adaption_invent,"Tata Capital: EMI mandate registration successful for Loan XX3321. First debit of Rs. 8,900.00 will occur on 05-Aug-24 via NACH."
+42,txn_type,,mandate,en,adaption_invent,"Tata Capital: EMI mandate registration successful for Loan XX3321. First debit of Rs. 8,900.00 will occur on 05-Aug-24 via NACH."
+47,result,uncertain,parsed,en,adaption_invent,"Jupiter: Your request for ₹3,000.00 to Swiggy is under clearing. Current available balance: ₹5,400.00. Ref PND8821."
+47,txn_type,,balance_alert,en,adaption_invent,"Jupiter: Your request for ₹3,000.00 to Swiggy is under clearing. Current available balance: ₹5,400.00. Ref PND8821."
+48,txn_type,debit,balance_alert,en,template,"Jupiter: ₹442.00 sent to amazon@okaxis from your Federal Bank A/c ••3041 on 18-May-24. UTR REF410068. Updated balance: ₹13,240.00."
+50,txn_type,debit,balance_alert,en,template,"Jupiter: ₹1,391.00 sent to swiggy@okaxis from your Federal Bank A/c ••3921 on 22-Jun-24. UTR REF410289. Updated balance: ₹17,270.00."
+52,txn_type,mandate,debit,hinglish,hand_authored,"HDFC Credila: Loan A/c XX3921 ki Rs. 1,975.00 EMI 22-Jun-24 ko NACH se debit hui. Ref NACHREF410425."
+58,txn_type,debit,balance_alert,en,template,"Jupiter: ₹1,099.00 sent to uber@okaxis from your Federal Bank A/c ••6629 on 22-Jun-24. UTR REF410221. Updated balance: ₹16,030.00."
+62,txn_type,mandate,debit,hinglish,hand_authored,"L&T Finance: Loan A/c XX7710 ki Rs. 2,121.00 EMI 14-Aug-24 ko NACH se debit hui. Ref NACHREF410459."
+67,txn_type,debit,balance_alert,en,template,"Jupiter: ₹296.00 sent to blinkit@okaxis from your Federal Bank A/c ••8812 on 09-Jul-24. UTR REF410034. Updated balance: ₹12,620.00."
+69,txn_type,mandate,debit,en,template,HDFC Credila: EMI of Rs. 515.00 for Loan A/c XX6629 on 22-Jun-24 has been debited via NACH. Ref NACHREF410085.
+87,txn_type,debit,balance_alert,hinglish,hand_authored,"Jupiter: A/c ••7710 se bigbasket@okaxis ko ₹2,121.00 bheja on 14-Aug-24. UTR REF410459. Updated balance: ₹20,370.00."
+99,txn_type,debit,balance_alert,en,template,"Jupiter: ₹953.00 sent to bigbasket@okaxis from your Federal Bank A/c ••7710 on 14-Aug-24. UTR REF410187. Updated balance: ₹15,410.00."
+101,result,parsed,not_transaction,en,adaption_invent,"Bajaj Finserv: EMI of Rs. 3,200.00 for Loan A/c XX8812 due on 05-May-2024 debited via NACH. Ref NACH112233."
+102,result,uncertain,parsed,en,adaption_invent,Google Pay: Request money of ₹800.00 sent to Priya. Waiting for acceptance. Ref GP992816.
+102,amount,,800.0,en,adaption_invent,Google Pay: Request money of ₹800.00 sent to Priya. Waiting for acceptance. Ref GP992816.
+102,txn_type,,debit,en,adaption_invent,Google Pay: Request money of ₹800.00 sent to Priya. Waiting for acceptance. Ref GP992816.
+103,txn_type,mandate,debit,en,template,HDFC Credila: EMI of Rs. 223.00 for Loan A/c XX3921 on 22-Jun-24 has been debited via NACH. Ref NACHREF410017.
+106,result,uncertain,parsed,en,adaption_invent,"IndusInd Bank: Your A/c *4410 is under clearing for a cheque deposit of INR 15,000.00 dated 11-Jan-2024. Ref CHQ99102."
+106,amount,,15000.0,en,adaption_invent,"IndusInd Bank: Your A/c *4410 is under clearing for a cheque deposit of INR 15,000.00 dated 11-Jan-2024. Ref CHQ99102."
+106,txn_type,,credit,en,adaption_invent,"IndusInd Bank: Your A/c *4410 is under clearing for a cheque deposit of INR 15,000.00 dated 11-Jan-2024. Ref CHQ99102."
