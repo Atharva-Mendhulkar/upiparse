@@ -1,6 +1,12 @@
-# v2 Model & Verification Selection (`v2-selection-frozen`, `2026-12-08`)
+# v2 Model & Verification Selection (`v2-selection-frozen-b`, `2026-12-10`)
 
 > Selected exclusively on `data/dev_new.jsonl` (`max 5-gram Jaccard <= 0.5`, `n=520`) + `data/dev_v2.jsonl` + `data/dev2_v2.jsonl` (`n=362`). `data/test_v2.jsonl` and `data/test.jsonl` were never used for selection.
+
+## Metric Definitions
+- **EM overall (`record_exact_match`):** Fraction of all rows (`N`) whose predicted JSON matches gold on `result` and all transaction fields. Abstentions (`pred.result == "uncertain"`) on non-`uncertain` gold rows are **counted wrong**; abstentions on `uncertain` gold rows are counted right.
+- **EM among answered:** Exact-match rate computed only over rows where `pred.result == "parsed"`.
+- **Critical WbC of parsed (`wrong_but_confident_rate`):** Among rows where `pred.result == "parsed"`, fraction where `gold.result != "parsed"`, `pred.txn_type != gold.txn_type`, or `|pred.amount - gold.amount| >= 0.01`.
+- **Critical WbC of all (`wrong_but_confident_rate_all`):** Same critical-error count divided by all `N` rows.
 
 ## Chosen Model
 - **Model:** `models/v2b` (`Qwen/Qwen3.5-2B` + LoRA trained on `data/train_v2_final.csv`, `4,163` rows, Exp ID `7cad3c93-886e-4a3e-a4da-f95e3e7c4fd7`, AutoScientist `best_win_rate = 0.6899`).
@@ -20,9 +26,7 @@
 - `dev_v2 + dev2_v2` (`n=362`): EM **84.0%–84.3%** (mean `84.2%`), Crit-WbC **4.8%–4.9%** (mean `4.9%`).
 - `dev_new <= 0.5` (`n=520`): EM **69.0%–70.4%** (mean `69.7%`), Crit-WbC **6.5%–8.6%** (mean `7.3%`).
 
-## Chosen Verification Layer (`scripts/verify.py`, Combined Selection Set `n=882`)
-- Target (`Crit-WbC <= 1.0%`) was not reached in `[-99.00, -0.05]`.
-- **Lowest Crit-WbC achieved:** **`grounding+logprob` at `thr = -0.05`** → Crit-WbC **1.7%** `[0.7%, 3.9%]`, Coverage **33.6%** (`296/882`), Record EM **57.1%**, Any-Field Error **16.9%**.
-- **Reference operating points (same `grounding+logprob` pipeline):**
-  - `thr = -99.00` (grounding checks only): Cov `68.0%` (`600/882`), Crit-WbC `5.8% [4.2%, 8.0%]`, Record EM `76.0%`.
-  - `thr = -0.50`: Cov `61.5%` (`542/882`), Crit-WbC `4.4% [3.0%, 6.5%]`, Record EM `73.2%`.
+## Three Frozen Verification Operating Points (`scripts/verify.py`, Combined Selection Set `n=882`, `grounding+logprob`)
+1. **`strict` (`thr = -0.05`):** Lowest Crit-WbC achieved (`<= 1%` not reached in `[-99.00, -0.05]`): Crit-WbC **1.7%** `[0.7%, 3.9%]`, Coverage **33.6%** (`296/882`), EM overall **57.1%**, Any-Field Error **16.9%**.
+2. **`balanced` (`thr = -0.50`):** Crit-WbC **4.4%** `[3.0%, 6.5%]`, Coverage **61.5%** (`542/882`), EM overall **73.2%**, Any-Field Error **27.9%**.
+3. **`grounding-only` (`thr = -99.00`):** Deterministic schema + string/amount/yearless-date grounding only: Crit-WbC **5.8%** `[4.2%, 8.0%]`, Coverage **68.0%** (`600/882`), EM overall **76.0%**, Any-Field Error **30.5%**.
